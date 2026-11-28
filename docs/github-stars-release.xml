@@ -5,8 +5,89 @@
   <link>https://github.rkunihiro.dev/</link>
   <description>Recent releases from repositories starred by rkunihiro</description>
   <language>ja</language>
-  <lastBuildDate>Fri, 27 Nov 2026 22:01:37 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 28 Nov 2026 22:01:19 GMT</lastBuildDate>
   <atom:link href="https://github.rkunihiro.dev/feed/github-stars-release.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>[TanStack/router] Release 2026-11-28 19:23 (release-2026-11-28-1923)</title>
+    <link>https://github.com/TanStack/router/releases/tag/release-2026-11-28-1923</link>
+    <guid isPermaLink="true">https://github.com/TanStack/router/releases/tag/release-2026-11-28-1923</guid>
+    <description><![CDATA[Release 2026-11-28 19:23
+
+## Changes
+
+### Features
+
+- start: run Start's Vite plugin in Vitest test runs (#8965) (611b364f8d) by @schiller-manuel
+
+
+## Packages
+
+- @tanstack/react-start@1.170.0
+- @tanstack/react-start-rsc@0.1.69
+- @tanstack/router-cli@1.168.1
+- @tanstack/router-generator@1.169.0
+- @tanstack/router-plugin@1.170.0
+- @tanstack/router-vite-plugin@1.167.50
+- @tanstack/solid-start@1.170.0
+- @tanstack/start-plugin-core@1.173.0
+- @tanstack/vue-start@1.170.0]]></description>
+    <pubDate>Sat, 28 Nov 2026 19:23:40 GMT</pubDate>
+  </item>
+  <item>
+    <title>[tauri-apps/tauri] tauri-driver v2.2.0 (tauri-driver-v2.2.0)</title>
+    <link>https://github.com/tauri-apps/tauri/releases/tag/tauri-driver-v2.2.0</link>
+    <guid isPermaLink="true">https://github.com/tauri-apps/tauri/releases/tag/tauri-driver-v2.2.0</guid>
+    <description><![CDATA[<details>
+<summary><em><h4>Cargo Audit</h4></em></summary>
+
+```
+Fetching advisory database from `
+ Loaded 1571 security advisories (from /home/runner/.cargo/advisory-db)
+ Updating crates.io index
+ Scanning Cargo.lock for vulnerabilities (1066 crate dependencies)
+Crate: chrono
+Version: 0.4.41
+Warning: unmaintained
+Title: chrono is unmaintained
+Date: 2026-09-14
+ID: RUSTSEC-2026-0543
+URL: 
+Solution: No fixed upgrade is available!
+
+Crate: fxhash
+Version: 0.2.1
+Warning: unmaintained
+Title: fxhash - no longer maintained
+Date: 2025-09-05
+ID: RUSTSEC-2025-0057
+URL: 
+Solution: No fixed upgrade is available!
+
+Crate: paste
+Version: 1.0.15
+Warning: unmaintained
+Title: paste - no longer maintained
+Date: 2024-10-07
+ID: RUSTSEC-2024-0436
+URL: 
+Solution: No fixed upgrade is available!
+
+Crate: zbus_names
+Version: 4.3.5
+Warning: unmaintained
+Title: `zbus_names` is unmaintained
+Date: 2026-10-16
+ID: RUSTSEC-2026-0371
+URL: 
+Solution: No fixed upgrade is available!
+
+Crate: zvariant
+Version: 5.15.1
+Warning: 
+
+... (truncated)]]></description>
+    <pubDate>Sat, 28 Nov 2026 13:33:56 GMT</pubDate>
+  </item>
   <item>
     <title>[nodejs/undici] v8.14.0</title>
     <link>https://github.com/nodejs/undici/releases/tag/v8.14.0</link>
@@ -736,35 +817,6 @@ See GitHub
     <pubDate>Thu, 19 Nov 2026 21:33:45 GMT</pubDate>
   </item>
   <item>
-    <title>[TanStack/router] Release 2026-11-19 10:24 (release-2026-11-19-1024)</title>
-    <link>https://github.com/TanStack/router/releases/tag/release-2026-11-19-1024</link>
-    <guid isPermaLink="true">https://github.com/TanStack/router/releases/tag/release-2026-11-19-1024</guid>
-    <description><![CDATA[Release 2026-11-19 10:24
-
-## Changes
-
-### Features
-
-- router-devtools: add a trustedTypesPolicy option (#8959) (bb11d90332) by @schiller-manuel
-
-### Fix
-
-- router-devtools-core: replace goober with a static stylesheet (#8954) (e75f0ffb2d) by @schiller-manuel
-- react-start-rsc: bump RSC bundler deps for RSC (#8919) (e7358c36d8) by @DogPawHat
-- start-plugin-core: restore the build of the Rsbuild virtual modules (#8907) (70bbd11025) by @Sheraff
-- start-plugin-core: Rsbuild manifests list only a route's own chunks (#8876) (c156097786) by @Sheraff
-- start-plugin-core: write Rsbuild virtual modules under the app's root, not the working directory (#8868) (df6ac30406) by @Sheraff
-- start-plugin-core: refuse custom server-fn ids that never worked over HTTP, deprecate the rest outside the unreserved set (#8858) (2ebc0f3586) by @Sheraff
-- start-plugin-core: find Start libraries from Vite's root, not the working directory (#8866) (3cc054c374) by @Sheraff
-
-### Performance
-
-- start-plugin-core: coun
-
-... (truncated)]]></description>
-    <pubDate>Thu, 19 Nov 2026 10:24:59 GMT</pubDate>
-  </item>
-  <item>
     <title>[remix-run/remix] ui v0.14.0 (ui@0.14.0)</title>
     <link>https://github.com/remix-run/remix/releases/tag/ui%400.14.0</link>
     <guid isPermaLink="true">https://github.com/remix-run/remix/releases/tag/ui%400.14.0</guid>
@@ -1003,30 +1055,6 @@ See GitHub
 
 ##### &nbsp;&nbsp;&nbsp;&nbsp;View changes on GitHub]]></description>
     <pubDate>Sun, 15 Nov 2026 14:46:51 GMT</pubDate>
-  </item>
-  <item>
-    <title>[floci-io/floci-gcp] 0.13.0</title>
-    <link>https://github.com/floci-io/floci-gcp/releases/tag/0.13.0</link>
-    <guid isPermaLink="true">https://github.com/floci-io/floci-gcp/releases/tag/0.13.0</guid>
-    <description><![CDATA[# 0.13.0 (2026-11-15)
-
-
-### Bug Fixes
-
-* **bigquery:** check job location against the datasets a job writes to (#611) (3aa0ce5)
-* **bigquery:** coerce a STRING or bare NULL value of FORMAT_* to the function's type (#598) (b6a74e5)
-* **bigquery:** coerce a STRING parameter with a time zone name to TIMESTAMP (#617) (906c61f)
-* **bigquery:** evaluate constant expressions as ALTER ... SET OPTIONS values (#563) (7751aa7)
-* **bigquery:** expand STRUCT alias fields from SELECT AS STRUCT and in QUALIFY, and only once (#606) (3eb7166)
-* **bigquery:** fail a missing STRUCT alias field in ORDER BY like BigQuery (#618) (a93d027)
-* **bigquery:** name a set operation's STRUCT fields after its first query like BigQuery (#651) (4a800ec)
-* **bigquery:** print years before 1000 without leading zeros in FORMAT_* (#571) (6866dbc)
-* **bigquery:** read a bare subscript on a visible array as OFFSET (#554) (de88239)
-* **bigquery:** read a bare subscript on a written CAST to ARRAY as OFFSET (#614) (60ad93a)
-* 
-
-... (truncated)]]></description>
-    <pubDate>Sun, 15 Nov 2026 14:12:09 GMT</pubDate>
   </item>
 </channel>
 </rss>
