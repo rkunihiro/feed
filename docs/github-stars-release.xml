@@ -5,8 +5,102 @@
   <link>https://github.rkunihiro.dev/</link>
   <description>Recent releases from repositories starred by rkunihiro</description>
   <language>ja</language>
-  <lastBuildDate>Sat, 28 Nov 2026 22:01:19 GMT</lastBuildDate>
+  <lastBuildDate>Sun, 29 Nov 2026 22:01:37 GMT</lastBuildDate>
   <atom:link href="https://github.rkunihiro.dev/feed/github-stars-release.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>[aws/aws-sdk-js-v3] v3.1180.0</title>
+    <link>https://github.com/aws/aws-sdk-js-v3/releases/tag/v3.1180.0</link>
+    <guid isPermaLink="true">https://github.com/aws/aws-sdk-js-v3/releases/tag/v3.1180.0</guid>
+    <description><![CDATA[#### 3.1180.0(2026-11-29)
+
+##### New Features
+
+* **clients:** update client endpoints as of 2026-11-29 (a3401bf4)
+* **client-efs:** Amazon EFS file systems supports mounting from outside your virtual private cloud (VPC). (795274b9)
+* **client-appconfigcloudextension:** Initial release of SDK for Cloud Extension support (74e51f2d)
+* **client-s3files:** Amazon S3 file systems supports mounting from outside your virtual private cloud (VPC). (7804746d)
+* **client-mwaa-serverless:** Add support of Onbehalf of scheduling (58411dcc)
+* **client-backup:** AWS Backup adds support for on-premises and self-managed workloads. (09bba5e8)
+* **client-networkmanager:** This release adds Amazon VPC SSE connect, which connects your AWS Transit Gateway or AWS Cloud WAN network to a Security Service Edge (SSE) provider. Use the new SSE connect operations to create and manage SSE connects and their attachments. (5a882359)
+* **client-cloudextensions:** Initial release of Cloud Extensions. Cloud Extensions ex
+
+... (truncated)]]></description>
+    <pubDate>Sun, 29 Nov 2026 22:00:33 GMT</pubDate>
+  </item>
+  <item>
+    <title>[aws/aws-sdk-go-v2] Release (2026-11-29) (release-2026-11-29)</title>
+    <link>https://github.com/aws/aws-sdk-go-v2/releases/tag/release-2026-11-29</link>
+    <guid isPermaLink="true">https://github.com/aws/aws-sdk-go-v2/releases/tag/release-2026-11-29</guid>
+    <description><![CDATA[## General Highlights
+* **Dependency Update**: Updated to the latest SDK module versions
+
+## Module Highlights
+* `github.com/aws/aws-sdk-go-v2/service/acm`: [v1.53.0](service/acm/CHANGELOG.md#v1530-2026-11-29)
+ * **Feature**: AWS Certificate Manager (ACM) now offers ACM plans, Essentials and Pro. With Certificate inventory for organizations and Certificate actions for organizations, you can view and manage certificates across your AWS organization.
+* `github.com/aws/aws-sdk-go-v2/service/appconfigcloudextension`: [v1.0.0](service/appconfigcloudextension/CHANGELOG.md#v100-2026-11-29)
+ * **Release**: New AWS service client module
+ * **Feature**: Initial release of SDK for Cloud Extension support
+* `github.com/aws/aws-sdk-go-v2/service/appmonetization`: [v1.0.0](service/appmonetization/CHANGELOG.md#v100-2026-11-29)
+ * **Release**: New AWS service client module
+ * **Feature**: Initial release of AWS AppMonetization, a service that helps developers charge for applications built on AWS. Defi
+
+... (truncated)]]></description>
+    <pubDate>Sun, 29 Nov 2026 22:00:17 GMT</pubDate>
+  </item>
+  <item>
+    <title>[OpenHands/OpenHands] v1.47.0</title>
+    <link>https://github.com/OpenHands/OpenHands/releases/tag/v1.47.0</link>
+    <guid isPermaLink="true">https://github.com/OpenHands/OpenHands/releases/tag/v1.47.0</guid>
+    <description><![CDATA[## 1.47.0 (2026-11-29)
+
+<!-- Release notes generated using configuration in .github/release.yml at main -->
+
+## What's Changed
+### Features
+* feat(sidebar): swipe right from the chat edge to open the mobile drawer by @ErOr-0 in 
+### Bug Fixes
+* fix(canvas): isolate corrupted conversations in history by @simonrosenberg in 
+* fix(frontend): make usage-panel cost transparent and attributable by @seberatolmez in 
+* fix(security): guard loopback servers against DNS rebinding and CSWSH (#20060) by @tahabehzad in 
+* fix(files): throttle auto-refresh invalidations by @simonrosenberg in 
+* fix(diff-viewer): drop the empty gutter menu that outlives the editor by @enyst in 
+### Documentation
+* docs(verify-openhands): map maintenance 2026-11-24 by @enyst in 
+* docs(verify-openhands): map maintenance 2026-11-26 by @enyst in 
+* docs(verify-openhands): map maintenance 2026-11-27 by @enyst in 
+* docs(verify-openhands): map maintenance 2026-11-29 by @enyst in 
+### Maintenance
+* chore(deps): bump postho
+
+... (truncated)]]></description>
+    <pubDate>Sun, 29 Nov 2026 21:48:06 GMT</pubDate>
+  </item>
+  <item>
+    <title>[pnpm/pnpm] pnpm 12.25 (v12.25.0)</title>
+    <link>https://github.com/pnpm/pnpm/releases/tag/v12.25.0</link>
+    <guid isPermaLink="true">https://github.com/pnpm/pnpm/releases/tag/v12.25.0</guid>
+    <description><![CDATA[This release lets `pnpm add -g crate:<name>` and `pnx crate:<name>` build and run Rust crates, lets `pnpm pack` take package specs, and adds dotted keys to `pnpm config set`. `pnpm patch-commit` now records changes to binary files. The release carries security fixes. pnpm now refuses a tarball, git, or directory dependency whose `package.json` has an invalid `name`. On Unix, it opens store lock files relative to a verified directory handle.
+
+### Minor Changes
+
+- `pnpm add -g crate:<name>` builds the executables of a crate and links them into the global bin directory, such as `pnpm add -g crate:ripgrep@14`. `pnpm list -g` lists the crate as `crate:<name>`. `pnpm update -g` and `pnpm remove -g` take the same selector.
+
+ A crate installed globally can run with a rustup that pnpm installs for it. `pnpm add -g crate:cargo-dylint,rustup` downloads rustup into the store and runs the commands of the crate with it. That rustup keeps its toolchains in the store and leaves `~/.rustup` alone
+
+... (truncated)]]></description>
+    <pubDate>Sun, 29 Nov 2026 19:50:14 GMT</pubDate>
+  </item>
+  <item>
+    <title>[cloudflare/workers-sdk] @cloudflare/codemods@0.11.0</title>
+    <link>https://github.com/cloudflare/workers-sdk/releases/tag/%40cloudflare/codemods%400.11.0</link>
+    <guid isPermaLink="true">https://github.com/cloudflare/workers-sdk/releases/tag/%40cloudflare/codemods%400.11.0</guid>
+    <description><![CDATA[### Minor Changes
+
+- #17222 `89bc2d5` Thanks @edmundhung! - Move the `convertWranglerConfig` entry point to `@cloudflare/autoconfig/wrangler-to-cf`
+
+ Import `convertWranglerConfig` from `@cloudflare/autoconfig/wrangler-to-cf` instead of `@cloudflare/codemods/wrangler-to-cf`. The `wrangler-to-cf` codemod works as before.]]></description>
+    <pubDate>Sun, 29 Nov 2026 08:29:36 GMT</pubDate>
+  </item>
   <item>
     <title>[TanStack/router] Release 2026-11-28 19:23 (release-2026-11-28-1923)</title>
     <link>https://github.com/TanStack/router/releases/tag/release-2026-11-28-1923</link>
@@ -143,42 +237,6 @@ following medium-severity security issue:
     <pubDate>Fri, 27 Nov 2026 21:17:46 GMT</pubDate>
   </item>
   <item>
-    <title>[aws/aws-sdk-go-v2] Release (2026-11-27) (release-2026-11-27)</title>
-    <link>https://github.com/aws/aws-sdk-go-v2/releases/tag/release-2026-11-27</link>
-    <guid isPermaLink="true">https://github.com/aws/aws-sdk-go-v2/releases/tag/release-2026-11-27</guid>
-    <description><![CDATA[## General Highlights
-* **Dependency Update**: Update smithy-go to v1.28.11
-* **Dependency Update**: Updated to the latest SDK module versions
-
-## Module Highlights
-* `github.com/aws/aws-sdk-go-v2/service/cloudwatch`: [v1.77.0](service/cloudwatch/CHANGELOG.md#v1770-2026-11-27)
- * **Feature**: CloudWatch OTel enrichment supports a free basic option and a paid tag enrichment option, using the EnableTagEnrichment flag. Set it to true (default) to enrich vended metrics with resource ARN and tag labels for PromQL queries. Set it to false to get the free basic option without resource tags.
-* `github.com/aws/aws-sdk-go-v2/service/elasticsearchservice`: [v1.53.0](service/elasticsearchservice/CHANGELOG.md#v1530-2026-11-27)
- * **Feature**: Catalog APIs for Optimized engine domains
-* `github.com/aws/aws-sdk-go-v2/service/marketplaceagreement`: [v1.33.0](service/marketplaceagreement/CHANGELOG.md#v1330-2026-11-27)
- * **Feature**: This release adds per-Region pricing to AWS Marketplace usage-based p
-
-... (truncated)]]></description>
-    <pubDate>Fri, 27 Nov 2026 20:55:06 GMT</pubDate>
-  </item>
-  <item>
-    <title>[aws/aws-sdk-js-v3] v3.1179.0</title>
-    <link>https://github.com/aws/aws-sdk-js-v3/releases/tag/v3.1179.0</link>
-    <guid isPermaLink="true">https://github.com/aws/aws-sdk-js-v3/releases/tag/v3.1179.0</guid>
-    <description><![CDATA[#### 3.1179.0(2026-11-27)
-
-##### New Features
-
-* **client-marketplace-agreement:** This release adds per-Region pricing to AWS Marketplace usage-based pricing terms. Rate card items can now include Region-specific price overrides. When a Regional price is present for an AWS Region, it replaces the default price for that dimension. (3a8c56ff)
-* **client-cloudwatch:** CloudWatch OTel enrichment supports a free basic option and a paid tag enrichment option, using the EnableTagEnrichment flag. Set it to true (default) to enrich vended metrics with resource ARN and tag labels for PromQL queries. Set it to false to get the free basic option without resource tags. (285094c9)
-* **client-elasticsearch-service:** Catalog APIs for Optimized engine domains (0138a34c)
-* **client-opensearch:** Catalog APIs for Optimized engine domains (859fa699)
-* **client-rds:** Aurora PostgreSQL and Aurora MySQL now let you delete a DB cluster and all its instances in a single API call or console action, without d
-
-... (truncated)]]></description>
-    <pubDate>Fri, 27 Nov 2026 19:41:16 GMT</pubDate>
-  </item>
-  <item>
     <title>[bluesky-social/atproto] @atproto-labs/opentelemetry-node@0.7.0</title>
     <link>https://github.com/bluesky-social/atproto/releases/tag/%40atproto-labs/opentelemetry-node%400.7.0</link>
     <guid isPermaLink="true">https://github.com/bluesky-social/atproto/releases/tag/%40atproto-labs/opentelemetry-node%400.7.0</guid>
@@ -208,29 +266,6 @@ following medium-severity security issue:
 
 ... (truncated)]]></description>
     <pubDate>Fri, 27 Nov 2026 16:20:20 GMT</pubDate>
-  </item>
-  <item>
-    <title>[cloudflare/workers-sdk] wrangler@4.169.0</title>
-    <link>https://github.com/cloudflare/workers-sdk/releases/tag/wrangler%404.169.0</link>
-    <guid isPermaLink="true">https://github.com/cloudflare/workers-sdk/releases/tag/wrangler%404.169.0</guid>
-    <description><![CDATA[### Minor Changes
-
-- #17183 `ebc7b50` Thanks @gpanders! - Accept `linux/arm64` images in `wrangler containers push` and `wrangler containers build`
-
- `wrangler containers push` now accepts local images built for `linux/amd64` or `linux/arm64`. `wrangler containers build --platform` accepts the same two platforms. The default platform is still `linux/amd64`.
-
-- #17088 `43da328` Thanks @efalcao! - Add the `oidc_tokens` binding
-
- An OIDC token binding issues short-lived OpenID Connect tokens for the Worker's own identity, for one audience. Exchange them for cloud credentials, or send them to an API as a bearer token, instead of storing long-lived credentials as secrets:
-
- ```jsonc
- "oidc_tokens": [{ "binding": "API_TOKEN", "audience": "" }]
- ```
-
- `env.API_TOKEN.getToken` returns a newly signed JWT. Set `"alg": "RS256"` for verifiers that don't accept the default, ES256. Wrangler validates the audience (1 to 2048 printable ASCII characters, no whitespace), uploads the binding, generates i
-
-... (truncated)]]></description>
-    <pubDate>Fri, 27 Nov 2026 14:35:16 GMT</pubDate>
   </item>
   <item>
     <title>[go-sql-driver/mysql] v1.11.0</title>
@@ -287,21 +322,6 @@ docker pull ghcr.io/project-tsurugi/tsurugidb:1.14.0
 > [!WARNING] 
 The `Source code (zip)` or `Source code (tar.gz)` in `Assets` are automatically generated links by GitHub, and these archives does not contain files needed for installation.]]></description>
     <pubDate>Thu, 26 Nov 2026 23:49:52 GMT</pubDate>
-  </item>
-  <item>
-    <title>[pnpm/pnpm] pnpm 12.24 (v12.24.0)</title>
-    <link>https://github.com/pnpm/pnpm/releases/tag/v12.24.0</link>
-    <guid isPermaLink="true">https://github.com/pnpm/pnpm/releases/tag/v12.24.0</guid>
-    <description><![CDATA[This release adds `pnpm audit deprecations` and `pnpm audit engines`, moves install warnings into a checks footer above `Done in`, and lets global installs link approved agent skills. It carries a security fix: pnpm now reads every package tarball the way npm does, or refuses it. `pnpm approve <pkg>` also no longer grants every permission to a package that has no pending request.
-
-### Minor Changes
-
-- Added `pnpm audit deprecations`, which lists the installed packages that their registry marks as deprecated, with the projects or packages that bring each one in. It exits with code `1` if any package is deprecated. The deprecated line at the end of an install now points to this command.
-
-- Added `pnpm audit engines`, which lists the installed packages that don't support the current Node.js version or platform, with what each one wants and the projects or packages that bring it in. It exits with code `1` if any package is incompatible. The lines about unsupported Node.js versions an
-
-... (truncated)]]></description>
-    <pubDate>Thu, 26 Nov 2026 14:31:19 GMT</pubDate>
   </item>
   <item>
     <title>[cloudflare/vinext] @vinext/cloudflare@1.5.0</title>
@@ -439,30 +459,6 @@ See for more information.
 
 ... (truncated)]]></description>
     <pubDate>Wed, 25 Nov 2026 18:14:11 GMT</pubDate>
-  </item>
-  <item>
-    <title>[OpenHands/OpenHands] v1.46.0</title>
-    <link>https://github.com/OpenHands/OpenHands/releases/tag/v1.46.0</link>
-    <guid isPermaLink="true">https://github.com/OpenHands/OpenHands/releases/tag/v1.46.0</guid>
-    <description><![CDATA[## 1.46.0 (2026-11-25)
-
-<!-- Release notes generated using configuration in .github/release.yml at main -->
-
-## What's Changed
-### Features
-* feat(conversation): list and unshare the conversations shared with a team org (OHE-4205) by @hieptl in 
-* feat: add Feedback button and submission flow by @DevinVinson in 
-* feat(automations): add a Git Sync switch to keep activation status local (OHE-3927) by @hieptl in 
-### Maintenance
-* chore: bump agent-server to 1.63.1, automation to 1.35.1, extensions to 0.44.0 by @openhands-release-bot[bot] in 
-* chore(deps): bump @tanstack/react-virtual from 3.11.3 to 3.14.26 in the tanstack group across 1 directory by @dependabot[bot] in 
-* chore(deps-dev): bump electron from 45.3.2 to 45.3.3 by @dependabot[bot] in 
-* chore(deps-dev): bump the eslint group with 2 updates by @dependabot[bot] in 
-* chore(deps): bump the i18next group with 2 updates by @dependabot[bot] in 
-* chore: bump agent-server to 1.64.0, automation to 1.35.2, extensions to 0.44.0 by @
-
-... (truncated)]]></description>
-    <pubDate>Wed, 25 Nov 2026 14:13:07 GMT</pubDate>
   </item>
   <item>
     <title>[microsoft/apm] v0.39.0</title>
