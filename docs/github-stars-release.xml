@@ -5,47 +5,185 @@
   <link>https://github.rkunihiro.dev/</link>
   <description>Recent releases from repositories starred by rkunihiro</description>
   <language>ja</language>
-  <lastBuildDate>Sun, 29 Nov 2026 22:01:37 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 22:01:43 GMT</lastBuildDate>
   <atom:link href="https://github.rkunihiro.dev/feed/github-stars-release.xml" rel="self" type="application/rss+xml" />
   <item>
-    <title>[aws/aws-sdk-js-v3] v3.1180.0</title>
-    <link>https://github.com/aws/aws-sdk-js-v3/releases/tag/v3.1180.0</link>
-    <guid isPermaLink="true">https://github.com/aws/aws-sdk-js-v3/releases/tag/v3.1180.0</guid>
-    <description><![CDATA[#### 3.1180.0(2026-11-29)
+    <title>[bluesky-social/atproto] @atproto/syntax@0.8.0</title>
+    <link>https://github.com/bluesky-social/atproto/releases/tag/%40atproto/syntax%400.8.0</link>
+    <guid isPermaLink="true">https://github.com/bluesky-social/atproto/releases/tag/%40atproto/syntax%400.8.0</guid>
+    <description><![CDATA[### Minor Changes
+
+- #6031 `209184e` Thanks @matthieusieben! - Support AT URIs that address permissioned space data: `at:space/{spaceDid}/{spaceType}/{skey}` for a space, followed by `/{authorDid}/{collection}/{rkey}` for a record within it.
+ 
+ - `parseAtUriString`, `isAtUriString` and the other AT URI validators accept space URIs, whose authority and author must be DIDs. `AtUriString` is now `PublicAtUriString | SpaceAtUriString`, and `AtUriParts` is now `PublicAtUriParts | SpaceAtUriParts`, discriminated by `isSpace`. The `AtUriStringBase` type is no longer exported.
+ - `ParseAtUriStringOptions` gains `type: 'public' | 'space'`, which rejects the other kind of URI and narrows the result type of `parseAtUriString`, `isAtUriString`, `ifAtUriString`, `asAtUriString` and `assertAtUriString` accordingly.
+ - Add `isSpaceAtUriString` (`SpaceAtUriString`), `isPublicAtUriString`, `isSpaceRefString` (`SpaceRefString`), the `SPACE_URI_PREFIX` constant, and the `SpaceRef` class: `SpaceRef.parse`
+
+... (truncated)]]></description>
+    <pubDate>Mon, 30 Nov 2026 21:24:17 GMT</pubDate>
+  </item>
+  <item>
+    <title>[microsoft/windows-rs] 101</title>
+    <link>https://github.com/microsoft/windows-rs/releases/tag/101</link>
+    <guid isPermaLink="true">https://github.com/microsoft/windows-rs/releases/tag/101</guid>
+    <description><![CDATA[All crates now share the same version. This release brings simpler binding generation, new text and picker APIs, and fixes across COM ownership and the UI crates.
+
+`windows` and `windows-sys` retain the previous metadata baseline; the newer header-generated metadata ships in `windows-default`. Both umbrella crates now require Rust 1.85.
+
+## Core and runtime
+
+| Crate | What's new |
+| --- | --- |
+| **windows** | Updated COM/WinRT generation and shared `DateTime`, `TimeSpan`, and `IReference` types. `VARIANT` and `PROPVARIANT` no longer clear themselves on drop. |
+| **windows-sys** | Regenerated raw bindings with updated linking support and Rust 2024. |
+| **windows-core** | Adds `init_sta`, `create_instance`, and borrowed `as_interface` conversions. Fixes COM, array, and downcast ownership. `Weak` is no longer `Send` or `Sync`. |
+| **windows-result** | Adds const `HRESULT::from_components`. `Error` now implements the standard error trait without requiring `std`. |
+| **windows-
+
+... (truncated)]]></description>
+    <pubDate>Mon, 30 Nov 2026 18:12:42 GMT</pubDate>
+  </item>
+  <item>
+    <title>[markedjs/marked] v18.4.0</title>
+    <link>https://github.com/markedjs/marked/releases/tag/v18.4.0</link>
+    <guid isPermaLink="true">https://github.com/markedjs/marked/releases/tag/v18.4.0</guid>
+    <description><![CDATA[# 18.4.0 (2026-11-30)
+
+
+### Bug Fixes
+
+* allow lazy continuation after a list item with four spaces after the marker (#4270) (4a8402d)
+* allow zero-padded ordered lists starting at 1 to interrupt paragraphs (#4291) (8193cf0)
+* don't treat a backtick fence with a backtick in its info string as a fence opener (#4268) (9fb076a)
+* ignore undefined renderer, tokenizer, hooks, and extension methods in use (#4266) (7916f9f)
+* keep --option=value values attached to their option and check own defaults in CLI (#4265) (dd9fbbe)
+* keep strong after a word when it contains emphasis (#4285) (52ebce7)
+* keep text after a nested list tight inside a list item (#4269) (b1e75d6)
+* keep Unicode-only content lines in setext headings (#4251) (6d51a1b)
+* normalize line endings for inline parsing (#4283) (f3bfaf6)
+* normalize non-Error extension failures (#4147) (aff65af)
+* preserve distinct internal whitespace in reference labels (#4259) (d46a17d)
+* preserve lexer state when re-lexing quoted list continuatio
+
+... (truncated)]]></description>
+    <pubDate>Mon, 30 Nov 2026 17:03:42 GMT</pubDate>
+  </item>
+  <item>
+    <title>[e2e-inc/e2e] @e2e-dev/mobile@0.13.0</title>
+    <link>https://github.com/e2e-inc/e2e/releases/tag/%40e2e-dev/mobile%400.13.0</link>
+    <guid isPermaLink="true">https://github.com/e2e-inc/e2e/releases/tag/%40e2e-dev/mobile%400.13.0</guid>
+    <description><![CDATA[### Minor Changes
+
+- #2367 `b70181b` Thanks @okwasniewski! - **Breaking:** `getByText` on a device or a desktop app no longer matches a node by its accessible name when the node shows text of its own. It matches the text the node shows, and the name only of a node that shows none, such as an icon button. Replace `getByText(name)` with `getByLabel(name)`, or query the text the node shows. This affects a text an app names otherwise, an Android text or filled field with a content description (`<Text accessibilityLabel="Total price">$5</Text>` answers `getByText('$5')` and `getByLabel('Total price')`), and an empty Android field with a description, which `getByText` finds by its hint. A value named by the label beside it (a `5` named `Words`) no longer makes `getByText('Words')` ambiguous. `filter({ hasText })` still reads names, text, and values. `resolveExpression` from `@e2e-dev/core/engine` follows the same rule, and `shownText(node)` is exported beside it for an engine that matches te
+
+... (truncated)]]></description>
+    <pubDate>Mon, 30 Nov 2026 16:48:23 GMT</pubDate>
+  </item>
+  <item>
+    <title>[floci-io/floci-gcp] 0.14.0</title>
+    <link>https://github.com/floci-io/floci-gcp/releases/tag/0.14.0</link>
+    <guid isPermaLink="true">https://github.com/floci-io/floci-gcp/releases/tag/0.14.0</guid>
+    <description><![CDATA[# 0.14.0 (2026-11-30)
+
+
+### Bug Fixes
+
+* **bigquery:** average a NUMERIC value as NUMERIC like BigQuery (#754) (edd4296)
+* **bigquery:** cast a STRUCT to a STRUCT type by field position like BigQuery (#733) (286ad32)
+* **bigquery:** check ORDER BY struct paths in a parenthesized query and not inside a subquery (#705) (eea2b8c)
+* **bigquery:** choose the REGEXP_EXTRACT capture group at run time for a computed pattern like BigQuery (#657) (aea2e00)
+* **bigquery:** close the scripting deviations from #632 (#660) (b48ffb9)
+* **bigquery:** coerce a lowercase t or z STRING parameter where compared with a TIMESTAMP like BigQuery (#670) (dbd70c9), closes #625
+* **bigquery:** coerce a lowercase timestamp parameter in IN, IS DISTINCT FROM and USING joins like BigQuery (#728) (196688a)
+* **bigquery:** coerce numeric results for float variables (#681) (cb01c3f)
+* **bigquery:** group by the select alias before a source column of the same name like BigQuery (#711) (316e643), closes #565
+* **bigquery
+
+... (truncated)]]></description>
+    <pubDate>Mon, 30 Nov 2026 16:02:44 GMT</pubDate>
+  </item>
+  <item>
+    <title>[oxc-project/oxc] oxlint v1.96.0 (oxlint_v1.96.0)</title>
+    <link>https://github.com/oxc-project/oxc/releases/tag/oxlint_v1.96.0</link>
+    <guid isPermaLink="true">https://github.com/oxc-project/oxc/releases/tag/oxlint_v1.96.0</guid>
+    <description><![CDATA[### 💥 BREAKING CHANGES
+
+- b7dd935 ast: [**BREAKING**] Split object methods into `ObjectMethodProperty` (#29951) (Cameron)
+- 2947286 parser: [**BREAKING**] Record source-phase imports as source bindings in module records (#30295) (Cameron)
+
+### 🚀 Features
+
+- 1ca8aaa linter/jsdoc/require-template-description: Require descriptions for template tags (#30279) (Jonghyeon Ko)
+- f0094e6 linter: Add jest/vitest padding-around-all (#30035) (Cameron)
+- 0178451 linter: Add jest/vitest padding-around-expect-groups (#30034) (Cameron)
+- 3f85897 linter: Add jest/vitest padding-around-describe-blocks (#30033) (Cameron)
+- 56ad0d2 linter: Add jest/vitest padding-around-before-each-blocks (#30032) (Cameron)
+- 1f6bbcc linter: Add jest/vitest padding-around-before-all-blocks (#30031) (Cameron)
+- c6bf936 linter: Add jest/vitest padding-around-after-each-blocks (#30030) (Cameron)
+
+### 🐛 Bug Fixes
+
+- d3b83d8 ast/estree: Type `TSModuleDeclaration.body` as optional `TSModuleBlock` (#30511) (oxc-captain[bot])
+
+
+... (truncated)]]></description>
+    <pubDate>Mon, 30 Nov 2026 12:55:42 GMT</pubDate>
+  </item>
+  <item>
+    <title>[aws/aws-sdk-js-v3] v3.1181.0</title>
+    <link>https://github.com/aws/aws-sdk-js-v3/releases/tag/v3.1181.0</link>
+    <guid isPermaLink="true">https://github.com/aws/aws-sdk-js-v3/releases/tag/v3.1181.0</guid>
+    <description><![CDATA[#### 3.1181.0(2026-11-30)
 
 ##### New Features
 
-* **clients:** update client endpoints as of 2026-11-29 (a3401bf4)
-* **client-efs:** Amazon EFS file systems supports mounting from outside your virtual private cloud (VPC). (795274b9)
-* **client-appconfigcloudextension:** Initial release of SDK for Cloud Extension support (74e51f2d)
-* **client-s3files:** Amazon S3 file systems supports mounting from outside your virtual private cloud (VPC). (7804746d)
-* **client-mwaa-serverless:** Add support of Onbehalf of scheduling (58411dcc)
-* **client-backup:** AWS Backup adds support for on-premises and self-managed workloads. (09bba5e8)
-* **client-networkmanager:** This release adds Amazon VPC SSE connect, which connects your AWS Transit Gateway or AWS Cloud WAN network to a Security Service Edge (SSE) provider. Use the new SSE connect operations to create and manage SSE connects and their attachments. (5a882359)
-* **client-cloudextensions:** Initial release of Cloud Extensions. Cloud Extensions ex
+* **client-ecr:** ECR Pull Through Cache Support for ECR Public release (23d4b6a6)
+* **client-bedrock-agentcore:** Amazon Bedrock AgentCore payments now supports traditional commerce. Your shopping agent or app can take buyer-approved payments through your own Payment Service Provider, with AgentCore handling credentials, buyer approval, and the audit trail. (49c0a676)
+* **client-customer-profiles:** Amazon Connect Customer Profiles now supports PredictiveIntent, AI-powered model delivering four real-time customer intent Web Session Summary, Price Sensitivity, Upgrade,Upsell Propensity, and Last Search Intent enabling personalized customer interactions. (168a9e91)
+* **client-ecr-public:** ECR Public now supports premium content. (055db8fa)
+* **client-qconnect:** Adding support for Context reuse (fdbc8a74)
+* **client-cloudformation:** AWS CloudFormation ListHookResults adds a HookCategory filter. MANAGED for results from Hooks managed by AW
 
 ... (truncated)]]></description>
-    <pubDate>Sun, 29 Nov 2026 22:00:33 GMT</pubDate>
+    <pubDate>Mon, 30 Nov 2026 06:55:38 GMT</pubDate>
   </item>
   <item>
-    <title>[aws/aws-sdk-go-v2] Release (2026-11-29) (release-2026-11-29)</title>
-    <link>https://github.com/aws/aws-sdk-go-v2/releases/tag/release-2026-11-29</link>
-    <guid isPermaLink="true">https://github.com/aws/aws-sdk-go-v2/releases/tag/release-2026-11-29</guid>
-    <description><![CDATA[## General Highlights
-* **Dependency Update**: Updated to the latest SDK module versions
-
-## Module Highlights
-* `github.com/aws/aws-sdk-go-v2/service/acm`: [v1.53.0](service/acm/CHANGELOG.md#v1530-2026-11-29)
- * **Feature**: AWS Certificate Manager (ACM) now offers ACM plans, Essentials and Pro. With Certificate inventory for organizations and Certificate actions for organizations, you can view and manage certificates across your AWS organization.
-* `github.com/aws/aws-sdk-go-v2/service/appconfigcloudextension`: [v1.0.0](service/appconfigcloudextension/CHANGELOG.md#v100-2026-11-29)
- * **Release**: New AWS service client module
- * **Feature**: Initial release of SDK for Cloud Extension support
-* `github.com/aws/aws-sdk-go-v2/service/appmonetization`: [v1.0.0](service/appmonetization/CHANGELOG.md#v100-2026-11-29)
- * **Release**: New AWS service client module
- * **Feature**: Initial release of AWS AppMonetization, a service that helps developers charge for applications built on AWS. Defi
+    <title>[aws/aws-sdk-go-v2] Release (2026-11-30) (release-2026-11-30)</title>
+    <link>https://github.com/aws/aws-sdk-go-v2/releases/tag/release-2026-11-30</link>
+    <guid isPermaLink="true">https://github.com/aws/aws-sdk-go-v2/releases/tag/release-2026-11-30</guid>
+    <description><![CDATA[## Module Highlights
+* `github.com/aws/aws-sdk-go-v2/service/bedrockagentcore`: [v1.62.0](service/bedrockagentcore/CHANGELOG.md#v1620-2026-11-30)
+ * **Feature**: Amazon Bedrock AgentCore payments now supports traditional commerce. Your shopping agent or app can take buyer-approved payments through your own Payment Service Provider, with AgentCore handling credentials, buyer approval, and the audit trail.
+* `github.com/aws/aws-sdk-go-v2/service/bedrockagentcorecontrol`: [v1.85.0](service/bedrockagentcorecontrol/CHANGELOG.md#v1850-2026-11-30)
+ * **Feature**: Amazon Bedrock AgentCore payments now supports traditional commerce. Your shopping agent or app can take buyer-approved payments through your own Payment Service Provider, with AgentCore handling credentials, buyer approval, and the audit trail. The CPU configurations for Runtime now have x86
+* `github.com/aws/aws-sdk-go-v2/service/cloudformation`: [v1.87.0](service/cloudformation/CHANGELOG.md#v1870-2026-11-30)
+ * **Feature**: AWS Cl
 
 ... (truncated)]]></description>
-    <pubDate>Sun, 29 Nov 2026 22:00:17 GMT</pubDate>
+    <pubDate>Mon, 30 Nov 2026 06:55:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>[floci-io/floci] 2.6.0</title>
+    <link>https://github.com/floci-io/floci/releases/tag/2.6.0</link>
+    <guid isPermaLink="true">https://github.com/floci-io/floci/releases/tag/2.6.0</guid>
+    <description><![CDATA[# 2.6.0 (2026-11-30)
+
+### Features
+
+* **account:** implement GetAccountInformation and PutAccountName (#8725) (93c1d39)
+* **apigateway:** generate REST and WebSocket model templates (#9089) (33d873b), closes #TODO #foreach
+* **athena:** check the Glue permissions a DDL statement needs as the caller (#8657) (ef07bfd)
+* **athena:** query and write S3 Tables catalogs (s3tablescatalog/<bucket>) (#8549) (35b03c6)
+* **athena:** run Iceberg CREATE TABLE, DML and VACUUM through Glue's Iceberg REST catalog (#8488) (8206115)
+* **bedrock:** add enforced guardrail configurations (#9449) (7c9382f), closes #7311
+* **bedrock:** include Nova Pro in the foundation model catalog (#9426) (fbbaee3), closes #9078
+* **cloudformation:** apply DynamoDB table ProvisionedThroughput and WarmThroughput (#9113) (f3c2189)
+* **cloudformation:** create and update AWS::EKS::Cluster with EKS Auto Mode (#9284) (ad65187)
+* **cloudformation:** forward ECS task volumes and mounts (#8601) (a35fcfd)
+* **cloudformation:** pro
+
+... (truncated)]]></description>
+    <pubDate>Mon, 30 Nov 2026 06:51:37 GMT</pubDate>
   </item>
   <item>
     <title>[OpenHands/OpenHands] v1.47.0</title>
@@ -235,15 +373,6 @@ following medium-severity security issue:
 
 ... (truncated)]]></description>
     <pubDate>Fri, 27 Nov 2026 21:17:46 GMT</pubDate>
-  </item>
-  <item>
-    <title>[bluesky-social/atproto] @atproto-labs/opentelemetry-node@0.7.0</title>
-    <link>https://github.com/bluesky-social/atproto/releases/tag/%40atproto-labs/opentelemetry-node%400.7.0</link>
-    <guid isPermaLink="true">https://github.com/bluesky-social/atproto/releases/tag/%40atproto-labs/opentelemetry-node%400.7.0</guid>
-    <description><![CDATA[### Minor Changes
-
-- #6051 `88bf64a` Thanks @matthieusieben! - Drop the `@opentelemetry/auto-instrumentations-node` dependency. Resource detection now only uses `@opentelemetry/sdk-node`'s local detectors plus the `container` one, so the cloud provider detectors (`alibaba`, `aws`, `azure`, `gcp`) no longer probe metadata endpoints at startup, and `OTEL_NODE_RESOURCE_DETECTORS` ignores their names with a warning.]]></description>
-    <pubDate>Fri, 27 Nov 2026 18:26:00 GMT</pubDate>
   </item>
   <item>
     <title>[eslint/eslint] v10.16.0</title>
@@ -448,19 +577,6 @@ See for more information.
     <pubDate>Wed, 25 Nov 2026 20:51:21 GMT</pubDate>
   </item>
   <item>
-    <title>[e2e-inc/e2e] @e2e-dev/web@0.17.0</title>
-    <link>https://github.com/e2e-inc/e2e/releases/tag/%40e2e-dev/web%400.17.0</link>
-    <guid isPermaLink="true">https://github.com/e2e-inc/e2e/releases/tag/%40e2e-dev/web%400.17.0</guid>
-    <description><![CDATA[### Minor Changes
-
-- #1621 `a06b931` Thanks @Varshith-Kali! - **Release:** Chromium launches with its OS sandbox on by default on macOS and Windows, which helps contain a renderer exploit on a page the agent reaches. `web({ chromiumSandbox })` turns it on for Linux, where it stays off by default, or off elsewhere.
-
-- #2217 `e36bdd2` Thanks @KrzysztofMoch! - **Breaking:** `browser.route`, `unroute`, and `waitForResponse` now read a string pattern as a Playwright URL glob, so some existing patterns match different requests. `?` is literal instead of one character, `{a,b}` matches either instead of the literal text, `''` matches every URL (so `route('')` intercepts every request), a relative pattern such as `'/api/orders'` resolves against the app URL instead of never matching, and a pattern ending in `**` right after the host, such as `route('')`, matches only URLs that end in `/`. A pattern is normalized like a URL, so `''` matches ` its scheme and host match in any case, and `/a/../b` 
-
-... (truncated)]]></description>
-    <pubDate>Wed, 25 Nov 2026 18:14:11 GMT</pubDate>
-  </item>
-  <item>
     <title>[microsoft/apm] v0.39.0</title>
     <link>https://github.com/microsoft/apm/releases/tag/v0.39.0</link>
     <guid isPermaLink="true">https://github.com/microsoft/apm/releases/tag/v0.39.0</guid>
@@ -639,38 +755,6 @@ diff にも直すべき所がありました。3.3.0 で足した入れ子の主
     <pubDate>Tue, 24 Nov 2026 06:22:02 GMT</pubDate>
   </item>
   <item>
-    <title>[markedjs/marked] v18.3.0</title>
-    <link>https://github.com/markedjs/marked/releases/tag/v18.3.0</link>
-    <guid isPermaLink="true">https://github.com/markedjs/marked/releases/tag/v18.3.0</guid>
-    <description><![CDATA[# 18.3.0 (2026-11-24)
-
-
-### Bug Fixes
-
-* allow trailing tabs after closing code fences (#4241) (1e11902)
-* avoid quadratic scan on adjacent inline links (#4274) (f5ffd22)
-* avoid quadratic time on long local part before @ in GFM text (#4225) (c6b22e8)
-* check own properties on extensions.renderers in Parser (#4271) (c572307)
-* honor the CLI end-of-options marker (#4230) (a1ddc72)
-* keep an indented code block after a list item paragraph (#4198) (b9e3824)
-* preserve literal entities in image alt text (#4232) (04f1c6e)
-* reject CLI options missing their values (#4261) (502e658)
-* skip missing optional childTokens properties in walkTokens (#4262) (283f74f)
-* wait for CLI error output before exiting (#4263) (6c2a5ab)
-
-
-### Features
-
-* add inBlockquote to lexer state (#4222) (201bfce), closes #4184 #4221
-
-
-### Performance Improvements
-
-* avoid scanning table bodies for header-only decisions (#4213) (a0925cc)
-* skip paragraph lookahead for initial quoted code (#4233) (171f177)]]></description>
-    <pubDate>Tue, 24 Nov 2026 02:51:23 GMT</pubDate>
-  </item>
-  <item>
     <title>[typescript-eslint/typescript-eslint] v8.74.0</title>
     <link>https://github.com/typescript-eslint/typescript-eslint/releases/tag/v8.74.0</link>
     <guid isPermaLink="true">https://github.com/typescript-eslint/typescript-eslint/releases/tag/v8.74.0</guid>
@@ -705,27 +789,6 @@ See GitHub
 
 ... (truncated)]]></description>
     <pubDate>Mon, 23 Nov 2026 17:04:20 GMT</pubDate>
-  </item>
-  <item>
-    <title>[oxc-project/oxc] oxlint v1.95.0 (oxlint_v1.95.0)</title>
-    <link>https://github.com/oxc-project/oxc/releases/tag/oxlint_v1.95.0</link>
-    <guid isPermaLink="true">https://github.com/oxc-project/oxc/releases/tag/oxlint_v1.95.0</guid>
-    <description><![CDATA[### 🚀 Features
-
-- a96e2bd linter/typescript/no-unsafe-class-instance-assignment: Add rule (#29982) (Cameron)
-
-### 🐛 Bug Fixes
-
-- 11d16bd linter/eslint/prefer-object-spread: Prefix semicolon when the fix could merge with the previous statement (#30080) (oxc-captain[bot])
-- 106d301 linter/unicorn/prefer-math-trunc: Report `parseInt(String(...), 10)` (#30067) (Lê Văn Xuân Hoàn)
-- 226ba04 linter/unicorn/prefer-import-meta-properties: Stop flagging `fileURLToPath(new URL('.', import.meta.url))` (#30041) (oxc-captain[bot])
-- 04cdaec linter/unicorn/no-useless-spread: Replace holes with `undefined` in spread array literals (#30042) (oxc-captain[bot])
-- 7141c26 linter/eslint/no-implicit-coercion: Skip autofix when coercion constructor is shadowed (#30043) (oxc-captain[bot])
-- f22709d linter/eslint/no-unused-vars: Fixes remove a whole CRLF after an unused import (#30047) (Nicholas Rayburn)
-- 6998259 linter/eslint/max-lines: Report diagnostic at the start of the last character (#300
-
-... (truncated)]]></description>
-    <pubDate>Mon, 23 Nov 2026 16:10:56 GMT</pubDate>
   </item>
   <item>
     <title>[anomalyco/opencode] v2.4.0</title>
@@ -984,73 +1047,6 @@ See GitHub
 
 @FredAmartey,@antfu @antfubot,@sivraamkrishnankv @yashh1323]]></description>
     <pubDate>Mon, 16 Nov 2026 10:28:13 GMT</pubDate>
-  </item>
-  <item>
-    <title>[googleapis/google-cloud-go] storage: v1.71.0 (storage/v1.71.0)</title>
-    <link>https://github.com/googleapis/google-cloud-go/releases/tag/storage/v1.71.0</link>
-    <guid isPermaLink="true">https://github.com/googleapis/google-cloud-go/releases/tag/storage/v1.71.0</guid>
-    <description><![CDATA[## 1.71.0 (2026-11-14)
-
-
-### Features
-
-* **storage:** Add default buffer pool for gRPC parallel uploads (#20719) (69a9ad3)
-* **storage:** Add error.type and gcp.errors.domain to operation spans (#20705) (50cd4a3)
-* **storage:** Add gcp.client.retry.attempt_number to gRPC attempt spans (#20716) (5528a50)
-* **storage:** Add gcp.storage.payload.offset/size_bytes to attempt spans (#20757) (56721d1)
-* **storage:** Add gcp.storage.upload.id attribute for resumable uploads (#20687) (1259592)
-* **storage:** Add gcp.storage.uri trace attribute to object and bucket operation spans (#20606) (dfdddde)
-* **storage:** Add OpenTelemetry tracing for auth credential refreshes (#20677) (3ec4bb2)
-* **storage:** Add RetryBackoff spans for retry backoffs (#20715) (edca405)
-* **storage:** Add rpc.system.name attribute to trace spans (#20655) (7d238ad)
-* **storage:** Add Storage.UploadChunk spans for resumable uploads (#20750) (22c9ad5)
-* **storage:** Align metric names, units, and base labels (#20796) (9e83
-
-... (truncated)]]></description>
-    <pubDate>Mon, 16 Nov 2026 06:39:47 GMT</pubDate>
-  </item>
-  <item>
-    <title>[sindresorhus/eslint-plugin-unicorn] v80.0.0</title>
-    <link>https://github.com/sindresorhus/eslint-plugin-unicorn/releases/tag/v80.0.0</link>
-    <guid isPermaLink="true">https://github.com/sindresorhus/eslint-plugin-unicorn/releases/tag/v80.0.0</guid>
-    <description><![CDATA[## Breaking
-
-- Require Node.js 22.13 (#3988) 6ae42511
-- `no-async-promise-finally`: Remove it from the `recommended` and `unopinionated` presets (#3989) b6708414
-	- The rule also reports async cleanup that handles its own errors, so it is now opt-in.
-
-## New rules
-
-- `require-spread-parentheses` (#3999) b665c827
-- `prefer-options-parameter` (#3991) d9ddedd7
-- `prefer-regexp-exec` (#3978) d267d614
-
-## Improvements
-
-- Improve import performance by loading rules lazily (#3988) 6ae42511
-- Keep JSDoc type inference when an ESLint directive comment is between the JSDoc comment and the code (#3973) e1b5f7ca
-- `no-immediate-mutation`: Add `checkCollections` option (#3995) d17cfc0a
-- `prefer-smaller-scope`: Add `checkTypeAliases` option (#3955) a6c2fdf9
-- `prefer-ternary`: Add `checkNestedTernaries` option (#3965) 08de7889
-- `prefer-uint8array-base64`, `prefer-uint8array-hex`: Add `checkBufferDecoding` option, and autofix `Buffer.fromBase64` and `Buffer.fromHex` (#3980) d8e24
-
-... (truncated)]]></description>
-    <pubDate>Sun, 15 Nov 2026 16:04:53 GMT</pubDate>
-  </item>
-  <item>
-    <title>[azat-io/eslint-plugin-perfectionist] v5.14.0</title>
-    <link>https://github.com/azat-io/eslint-plugin-perfectionist/releases/tag/v5.14.0</link>
-    <guid isPermaLink="true">https://github.com/azat-io/eslint-plugin-perfectionist/releases/tag/v5.14.0</guid>
-    <description><![CDATA[### &nbsp;&nbsp;&nbsp;🚀 Features
-
-- **sort-modules**: Allow sorting arrow functions &nbsp;-&nbsp; by @azat-io <samp>(17f6a)</samp>
-
-### &nbsp;&nbsp;&nbsp;🐞 Bug Fixes
-
-- **sort-modules**: Detect dependencies in decorators &nbsp;-&nbsp; by @azat-io <samp>(f6636)</samp>
-
-##### &nbsp;&nbsp;&nbsp;&nbsp;View changes on GitHub]]></description>
-    <pubDate>Sun, 15 Nov 2026 14:46:51 GMT</pubDate>
   </item>
 </channel>
 </rss>
