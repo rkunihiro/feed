@@ -5,22 +5,183 @@
   <link>https://github.rkunihiro.dev/</link>
   <description>Recent releases from repositories starred by rkunihiro</description>
   <language>ja</language>
-  <lastBuildDate>Mon, 30 Nov 2026 22:01:43 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 01 Dec 2026 22:02:02 GMT</lastBuildDate>
   <atom:link href="https://github.rkunihiro.dev/feed/github-stars-release.xml" rel="self" type="application/rss+xml" />
   <item>
-    <title>[bluesky-social/atproto] @atproto/syntax@0.8.0</title>
-    <link>https://github.com/bluesky-social/atproto/releases/tag/%40atproto/syntax%400.8.0</link>
-    <guid isPermaLink="true">https://github.com/bluesky-social/atproto/releases/tag/%40atproto/syntax%400.8.0</guid>
-    <description><![CDATA[### Minor Changes
+    <title>[withastro/astro] @astrojs/vercel@12.0.0</title>
+    <link>https://github.com/withastro/astro/releases/tag/%40astrojs/vercel%4012.0.0</link>
+    <guid isPermaLink="true">https://github.com/withastro/astro/releases/tag/%40astrojs/vercel%4012.0.0</guid>
+    <description><![CDATA[### Major Changes
 
-- #6031 `209184e` Thanks @matthieusieben! - Support AT URIs that address permissioned space data: `at:space/{spaceDid}/{spaceType}/{skey}` for a space, followed by `/{authorDid}/{collection}/{rkey}` for a record within it.
+- #18555 `ebcaf69` Thanks @ali-vercel! - Marks Node.js 20 as deprecated
  
- - `parseAtUriString`, `isAtUriString` and the other AT URI validators accept space URIs, whose authority and author must be DIDs. `AtUriString` is now `PublicAtUriString | SpaceAtUriString`, and `AtUriParts` is now `PublicAtUriParts | SpaceAtUriParts`, discriminated by `isSpace`. The `AtUriStringBase` type is no longer exported.
- - `ParseAtUriStringOptions` gains `type: 'public' | 'space'`, which rejects the other kind of URI and narrows the result type of `parseAtUriString`, `isAtUriString`, `ifAtUriString`, `asAtUriString` and `assertAtUriString` accordingly.
- - Add `isSpaceAtUriString` (`SpaceAtUriString`), `isPublicAtUriString`, `isSpaceRefString` (`SpaceRefString`), the `SPACE_URI_PREFIX` constant, and the `SpaceRef` class: `SpaceRef.parse`
+ Vercel deprecated Node.js 20 for builds and functions on October 1, 2026. Building with Node.js 20 now logs a deprecation warning that suggests upgrading to Node.js 26. Functions built with Node.js 20 still target `nodejs20.x`.
+
+- #18555 `ebcaf69` Thanks @ali-vercel! - Makes Node.js 26 the default runtime for Vercel functions
+ 
+ Building with Node.js 26 now deploys functions on `nodejs26.x`. Previously, the adapter warned that Node.js 26 is unsupported and deployed functions on `nodejs24.x`. This includes Vercel builds that run on Node.js 26 because of an open `engines.node` range, such as `>=22`.
+ 
+ Building with a Node.js version the adapter does not list, such as 23, 25 or 27, now falls back to `nodejs26.x` instead of `nodejs24.x`.
+ 
+ Builds on Node.js 22 and 24 are unchanged. To keep functions on Node.js 24, build with Node.js 24, for example by setting `"engines": { "node": "24.x" }` in y
 
 ... (truncated)]]></description>
-    <pubDate>Mon, 30 Nov 2026 21:24:17 GMT</pubDate>
+    <pubDate>Tue, 01 Dec 2026 18:51:16 GMT</pubDate>
+  </item>
+  <item>
+    <title>[aws/aws-sdk-js-v3] v3.1183.0</title>
+    <link>https://github.com/aws/aws-sdk-js-v3/releases/tag/v3.1183.0</link>
+    <guid isPermaLink="true">https://github.com/aws/aws-sdk-js-v3/releases/tag/v3.1183.0</guid>
+    <description><![CDATA[#### 3.1183.0(2026-12-01)
+
+##### New Features
+
+* **clients:** update client endpoints as of 2026-12-01 (3d0b8017)
+* **client-context:** Initial release of AWS Context. AWS Context helps agents understand how your business works. It connects to your data where it lives, maps what it means, and gets smarter every time agents and experts use it. (09d1e203)
+* **client-budgets:** AI Cost Governance - Account-level and user-based cost budgets (8b69a02b)
+* **client-acm-pca:** AWS Private CA adds a service-affiliated usage mode for CAs that only issues certificates to an affiliated AWS service. Today, we support AWS IAM for agents and workloads (in preview), which includes APIs to replicate a CA to multiple Regions and list CA replicas. (855aee16)
+* **client-redshift-serverless:** Added support for Amazon Redshift Serverless with express configuration. Use GetExpressConfiguration and UpdateExpressConfiguration to manage its settings, and CreateRoleAssociation, DeleteRoleAssociation, and ListRo
+
+... (truncated)]]></description>
+    <pubDate>Tue, 01 Dec 2026 15:58:01 GMT</pubDate>
+  </item>
+  <item>
+    <title>[aws/aws-sdk-go-v2] Release (2026-12-01.2) (release-2026-12-01.2)</title>
+    <link>https://github.com/aws/aws-sdk-go-v2/releases/tag/release-2026-12-01.2</link>
+    <guid isPermaLink="true">https://github.com/aws/aws-sdk-go-v2/releases/tag/release-2026-12-01.2</guid>
+    <description><![CDATA[## General Highlights
+* **Dependency Update**: Updated to the latest SDK module versions
+
+## Module Highlights
+* `github.com/aws/aws-sdk-go-v2/service/acmpca`: [v1.58.0](service/acmpca/CHANGELOG.md#v1580-2026-12-012)
+ * **Feature**: AWS Private CA adds a service-affiliated usage mode for CAs that only issues certificates to an affiliated AWS service. Today, we support AWS IAM for agents and workloads (in preview), which includes APIs to replicate a CA to multiple Regions and list CA replicas.
+* `github.com/aws/aws-sdk-go-v2/service/agentregistrycontrol`: [v1.12.0](service/agentregistrycontrol/CHANGELOG.md#v1120-2026-12-012)
+ * **Feature**: Adds QuarantineRegisteredWorkload and UnquarantineRegisteredWorkload, registry record visibility, account-scoped auto-detection, auto-detection of Amazon Quick agents, AWS DevOps Agent agent spaces and Amazon EKS deployments with workload identity template ARN, and publisher associations on records.
+* `github.com/aws/aws-sdk-go-v2/service/assurance`:
+
+... (truncated)]]></description>
+    <pubDate>Tue, 01 Dec 2026 15:56:45 GMT</pubDate>
+  </item>
+  <item>
+    <title>[denoland/rusty_v8] v158.0.0</title>
+    <link>https://github.com/denoland/rusty_v8/releases/tag/v158.0.0</link>
+    <guid isPermaLink="true">https://github.com/denoland/rusty_v8/releases/tag/v158.0.0</guid>
+    <description><![CDATA[No release notes provided.]]></description>
+    <pubDate>Tue, 01 Dec 2026 12:39:19 GMT</pubDate>
+  </item>
+  <item>
+    <title>[cloudflare/workers-sdk] wrangler@4.170.0</title>
+    <link>https://github.com/cloudflare/workers-sdk/releases/tag/wrangler%404.170.0</link>
+    <guid isPermaLink="true">https://github.com/cloudflare/workers-sdk/releases/tag/wrangler%404.170.0</guid>
+    <description><![CDATA[### Minor Changes
+
+- #16678 `7d57524` Thanks @mglewis! - Add local development support for `/cdn-cgi/image/` URL transformations
+
+ When `images.url_transformations` (or `images.urlTransformations` in `cloudflare.config.ts`) is enabled, Miniflare now handles `/cdn-cgi/image/<options>/<source>` requests locally before they reach your Worker. Requests return a 404 when URL transformations aren't enabled for the Worker, and a 403 when the source image isn't allowed by `allowed_origins`. Transforms use the same low-fidelity Sharp-backed mock as `cf.image` fetches, so only resize, rotate, format conversion and a small set of options are applied.
+
+ This is a change in behaviour: previously `/cdn-cgi/image/` requests were passed through to the Worker during local development.
+
+ Requests made through `SELF` in `@cloudflare/vitest-plugin` bypass Miniflare's routing and are not intercepted.
+
+- #17266 `b9bb1b0` Thanks @dependabot! - Support Analog 3 in `wrangler setup`
+
+ Configure Analog’s standal
+
+... (truncated)]]></description>
+    <pubDate>Tue, 01 Dec 2026 12:04:17 GMT</pubDate>
+  </item>
+  <item>
+    <title>[uxfront-com/styleframe] @styleframe/theme@4.0.0</title>
+    <link>https://github.com/uxfront-com/styleframe/releases/tag/%40styleframe/theme%404.0.0</link>
+    <guid isPermaLink="true">https://github.com/uxfront-com/styleframe/releases/tag/%40styleframe/theme%404.0.0</guid>
+    <description><![CDATA[### Major Changes
+
+- #450 `8aa710f` Thanks @alexgrozav! - Move the component recipes (`useButtonRecipe` and the rest) out of `@styleframe/theme` and into `@inkline/theme`, so the theme package keeps to the design tokens, elements, modifiers, utilities and presets that every Styleframe project uses. The package keeps `createUseRecipe` and everything else it exports as they were, so you can still write your own recipes with it or with `recipe`. **Breaking:** install `@inkline/theme` and import the recipes from it instead, with the same names and options.]]></description>
+    <pubDate>Tue, 01 Dec 2026 11:38:33 GMT</pubDate>
+  </item>
+  <item>
+    <title>[panva/node-oidc-provider] v9.16.0</title>
+    <link>https://github.com/panva/node-oidc-provider/releases/tag/v9.16.0</link>
+    <guid isPermaLink="true">https://github.com/panva/node-oidc-provider/releases/tag/v9.16.0</guid>
+    <description><![CDATA[### Features
+
+* recheck grant scopes during introspection (8579004)
+
+### Fixes
+
+* enforce granted scopes in oidc authorization (16a808e)
+* enforce resource authorization before rotation (e043f00)
+* honor claim rejections in oidc responses (f084637)
+* honor rejected scopes at credential issuance (7b13013)
+* narrow ciba approvals to granted scopes (c56c27c)
+* require granted offline access by default (ef90325)]]></description>
+    <pubDate>Tue, 01 Dec 2026 08:35:33 GMT</pubDate>
+  </item>
+  <item>
+    <title>[jdx/mise] v2026.12.0: Parallel inline scripts in tasks, CVSS v4 audit ratings, and removed 2026.12.0 deprecations (v2026.12.0)</title>
+    <link>https://github.com/jdx/mise/releases/tag/v2026.12.0</link>
+    <guid isPermaLink="true">https://github.com/jdx/mise/releases/tag/v2026.12.0</guid>
+    <description><![CDATA[Tasks can now run inline scripts in parallel, and monorepo tasks run with only their own project's `[env]`. `mise audit` can now rate advisories that have only a CVSS v4 vector. Downloads now retry when GitHub answers with status 618. This release also removes config spellings that were deprecated for removal in 2026.12.0. Read **Breaking Changes** before upgrading.
+
+## Breaking Changes
+
+Config forms deprecated for removal in 2026.12.0 are now gone. A config that uses the removed directive forms fails to parse, and the removed setting is ignored. #16293
+
+| Removed | Use instead |
+| --- | --- |
+| `[env] mise.file = ...` (`env.mise.*`) | `[env] _.file = ...` (`env._.*`) |
+| `value` in a `_.file`, `_.path` or `_.source` table, e.g. `_.file = { value = "a.json" }` | `_.file = { path = "a.json" }` |
+| `values` in those tables, e.g. `_.file = { values = ["a", "b"] }` | `_.file = { path = ["a", "b"] }` |
+| `shorthands_file` setting / `MISE_SHORTHANDS_FILE` | `[plugins]` in `mise.toml`, with t
+
+... (truncated)]]></description>
+    <pubDate>Tue, 01 Dec 2026 07:13:29 GMT</pubDate>
+  </item>
+  <item>
+    <title>[dprint/dprint] 0.66.0</title>
+    <link>https://github.com/dprint/dprint/releases/tag/0.66.0</link>
+    <guid isPermaLink="true">https://github.com/dprint/dprint/releases/tag/0.66.0</guid>
+    <description><![CDATA[dprint is a pluggable and configurable code formatting platform that unifies all your formatters.
+
+Version 0.66 is faster. It also adds ways to lock down what dprint downloads and installs, makes `dprint upgrade` safer, and improves the incremental cache.
+
+### Performance
+
+Most of this release went into reducing dprint's own overhead:
+
+- Plugins read, format, and handle files in batches on their own threads, instead of going through a single thread several times per file.
+- Large files are formatted first, so that one isn't left running alone at the end.
+- Gitignores are applied while reading directories in parallel, and files that can't match are skipped earlier.
+- File paths provided as arguments are resolved by listing directories instead of looking up each path.
+- Compiled plugins are memory mapped on Windows.
+- Files that haven't changed aren't opened on macOS when using the incremental cache.
+
+Median times of 0.65.0 → 0.66:
+
+| | Windows | Linux | macOS |
+| --- |
+
+... (truncated)]]></description>
+    <pubDate>Tue, 01 Dec 2026 03:04:20 GMT</pubDate>
+  </item>
+  <item>
+    <title>[nodejs/node] 2026-11-30, Version 24.23.0 &apos;Krypton&apos; (LTS), @aduh95 (v24.23.0)</title>
+    <link>https://github.com/nodejs/node/releases/tag/v24.23.0</link>
+    <guid isPermaLink="true">https://github.com/nodejs/node/releases/tag/v24.23.0</guid>
+    <description><![CDATA[### Notable Changes
+
+* \[`aefc7f00e3`] - **(SEMVER-MINOR)** **buffer**: add `Buffer.stringLength` (Matteo Collina) #66064
+* \[`39e3f12d8f`] - **(SEMVER-MINOR)** **buffer**: add `isLatin1` (James M Snell) #66298
+* \[`cf5baea512`] - **(SEMVER-MINOR)** **doc**: promote Alpine Linux to tier 2 support (Stewart X Addison) #63737
+* \[`2df322ae4b`] - **(SEMVER-MINOR)** **http**: add `isValidHeaderName` and isValidHeaderValue (James M Snell) #66334
+* \[`70f4890467`] - **(SEMVER-MINOR)** **perf\_hooks**: add `histogram.diff` (James M Snell) #66099
+* \[`f1732d2773`] - **(SEMVER-MINOR)** **perf\_hooks**: add `histogram.snapshot` (James M Snell) #66099
+* \[`6c131c036d`] - **(SEMVER-MINOR)** **perf\_hooks**: harden histogram CBOR import validation (James M Snell) #66098
+* \[`19646e46aa`] - **(SEMVER-MINOR)** **process**: return unregister fn from finalization (Matteo Collina) #66482
+* \[`0eedfdfdd0`] - **(SEMVER-MINOR)** **process**: graduate `process.ref`/`unref` from experimental (James M Snell) #
+
+... (truncated)]]></description>
+    <pubDate>Mon, 30 Nov 2026 23:07:40 GMT</pubDate>
   </item>
   <item>
     <title>[microsoft/windows-rs] 101</title>
@@ -106,12 +267,7 @@
     <title>[oxc-project/oxc] oxlint v1.96.0 (oxlint_v1.96.0)</title>
     <link>https://github.com/oxc-project/oxc/releases/tag/oxlint_v1.96.0</link>
     <guid isPermaLink="true">https://github.com/oxc-project/oxc/releases/tag/oxlint_v1.96.0</guid>
-    <description><![CDATA[### 💥 BREAKING CHANGES
-
-- b7dd935 ast: [**BREAKING**] Split object methods into `ObjectMethodProperty` (#29951) (Cameron)
-- 2947286 parser: [**BREAKING**] Record source-phase imports as source bindings in module records (#30295) (Cameron)
-
-### 🚀 Features
+    <description><![CDATA[### 🚀 Features
 
 - 1ca8aaa linter/jsdoc/require-template-description: Require descriptions for template tags (#30279) (Jonghyeon Ko)
 - f0094e6 linter: Add jest/vitest padding-around-all (#30035) (Cameron)
@@ -124,43 +280,11 @@
 ### 🐛 Bug Fixes
 
 - d3b83d8 ast/estree: Type `TSModuleDeclaration.body` as optional `TSModuleBlock` (#30511) (oxc-captain[bot])
-
+- b4f2f4d linter/eslint/no-empty: Only delete the empty construct in suggestions (#30413) (Cameron)
+- eef83a0 linter/typescript/no-extraneous-class: Make class deletion a dangerous suggestion that keeps valid syntax (#30415) (C
 
 ... (truncated)]]></description>
     <pubDate>Mon, 30 Nov 2026 12:55:42 GMT</pubDate>
-  </item>
-  <item>
-    <title>[aws/aws-sdk-js-v3] v3.1181.0</title>
-    <link>https://github.com/aws/aws-sdk-js-v3/releases/tag/v3.1181.0</link>
-    <guid isPermaLink="true">https://github.com/aws/aws-sdk-js-v3/releases/tag/v3.1181.0</guid>
-    <description><![CDATA[#### 3.1181.0(2026-11-30)
-
-##### New Features
-
-* **client-ecr:** ECR Pull Through Cache Support for ECR Public release (23d4b6a6)
-* **client-bedrock-agentcore:** Amazon Bedrock AgentCore payments now supports traditional commerce. Your shopping agent or app can take buyer-approved payments through your own Payment Service Provider, with AgentCore handling credentials, buyer approval, and the audit trail. (49c0a676)
-* **client-customer-profiles:** Amazon Connect Customer Profiles now supports PredictiveIntent, AI-powered model delivering four real-time customer intent Web Session Summary, Price Sensitivity, Upgrade,Upsell Propensity, and Last Search Intent enabling personalized customer interactions. (168a9e91)
-* **client-ecr-public:** ECR Public now supports premium content. (055db8fa)
-* **client-qconnect:** Adding support for Context reuse (fdbc8a74)
-* **client-cloudformation:** AWS CloudFormation ListHookResults adds a HookCategory filter. MANAGED for results from Hooks managed by AW
-
-... (truncated)]]></description>
-    <pubDate>Mon, 30 Nov 2026 06:55:38 GMT</pubDate>
-  </item>
-  <item>
-    <title>[aws/aws-sdk-go-v2] Release (2026-11-30) (release-2026-11-30)</title>
-    <link>https://github.com/aws/aws-sdk-go-v2/releases/tag/release-2026-11-30</link>
-    <guid isPermaLink="true">https://github.com/aws/aws-sdk-go-v2/releases/tag/release-2026-11-30</guid>
-    <description><![CDATA[## Module Highlights
-* `github.com/aws/aws-sdk-go-v2/service/bedrockagentcore`: [v1.62.0](service/bedrockagentcore/CHANGELOG.md#v1620-2026-11-30)
- * **Feature**: Amazon Bedrock AgentCore payments now supports traditional commerce. Your shopping agent or app can take buyer-approved payments through your own Payment Service Provider, with AgentCore handling credentials, buyer approval, and the audit trail.
-* `github.com/aws/aws-sdk-go-v2/service/bedrockagentcorecontrol`: [v1.85.0](service/bedrockagentcorecontrol/CHANGELOG.md#v1850-2026-11-30)
- * **Feature**: Amazon Bedrock AgentCore payments now supports traditional commerce. Your shopping agent or app can take buyer-approved payments through your own Payment Service Provider, with AgentCore handling credentials, buyer approval, and the audit trail. The CPU configurations for Runtime now have x86
-* `github.com/aws/aws-sdk-go-v2/service/cloudformation`: [v1.87.0](service/cloudformation/CHANGELOG.md#v1870-2026-11-30)
- * **Feature**: AWS Cl
-
-... (truncated)]]></description>
-    <pubDate>Mon, 30 Nov 2026 06:55:00 GMT</pubDate>
   </item>
   <item>
     <title>[floci-io/floci] 2.6.0</title>
@@ -227,17 +351,6 @@
 
 ... (truncated)]]></description>
     <pubDate>Sun, 29 Nov 2026 19:50:14 GMT</pubDate>
-  </item>
-  <item>
-    <title>[cloudflare/workers-sdk] @cloudflare/codemods@0.11.0</title>
-    <link>https://github.com/cloudflare/workers-sdk/releases/tag/%40cloudflare/codemods%400.11.0</link>
-    <guid isPermaLink="true">https://github.com/cloudflare/workers-sdk/releases/tag/%40cloudflare/codemods%400.11.0</guid>
-    <description><![CDATA[### Minor Changes
-
-- #17222 `89bc2d5` Thanks @edmundhung! - Move the `convertWranglerConfig` entry point to `@cloudflare/autoconfig/wrangler-to-cf`
-
- Import `convertWranglerConfig` from `@cloudflare/autoconfig/wrangler-to-cf` instead of `@cloudflare/codemods/wrangler-to-cf`. The `wrangler-to-cf` codemod works as before.]]></description>
-    <pubDate>Sun, 29 Nov 2026 08:29:36 GMT</pubDate>
   </item>
   <item>
     <title>[TanStack/router] Release 2026-11-28 19:23 (release-2026-11-28-1923)</title>
@@ -805,17 +918,6 @@ See GitHub
     <pubDate>Mon, 23 Nov 2026 09:22:21 GMT</pubDate>
   </item>
   <item>
-    <title>[uxfront-com/styleframe] @styleframe/plugin@3.5.0</title>
-    <link>https://github.com/uxfront-com/styleframe/releases/tag/%40styleframe/plugin%403.5.0</link>
-    <guid isPermaLink="true">https://github.com/uxfront-com/styleframe/releases/tag/%40styleframe/plugin%403.5.0</guid>
-    <description><![CDATA[### Minor Changes
-
-- #348 `e614db7` Thanks @alexgrozav! - Add `inspect(instance)`, which returns a JSON-serialisable snapshot of what an instance defines: its root variables with the custom property and value they emit, its themes with their selector and overrides, its utilities with their values, class names and modifiers, its modifiers, and its recipes with their variant options and defaults. The CLI gains `styleframe check [entry] [--json]`, which runs `validate` on your configuration without writing any files and exits with `1` when it finds a problem or the config file doesn't exist. With `--json`, it prints one `{ "ok", "diagnostics" }` document on stdout and nothing else. `styleframe build` now prints one warning line per diagnostic, exits with `1` under `strict: true` without writing anything, and exits with `1` when the build fails, where it used to log the error and exit with `0`. The bundler plugin logs each diagnostic once per build as a warning, so builds that use it, Inkl
-
-... (truncated)]]></description>
-    <pubDate>Sat, 21 Nov 2026 15:31:39 GMT</pubDate>
-  </item>
-  <item>
     <title>[TASEmulators/fceux] fceux-2.8.0 (v2.8.0)</title>
     <link>https://github.com/TASEmulators/fceux/releases/tag/v2.8.0</link>
     <guid isPermaLink="true">https://github.com/TASEmulators/fceux/releases/tag/v2.8.0</guid>
@@ -963,90 +1065,6 @@ See GitHub
 
 **Full Changelog**:]]></description>
     <pubDate>Wed, 18 Nov 2026 11:10:39 GMT</pubDate>
-  </item>
-  <item>
-    <title>[microsoft/WindowsAppSDK] Windows App SDK 2.7.0 (v2.7.0)</title>
-    <link>https://github.com/microsoft/WindowsAppSDK/releases/tag/v2.7.0</link>
-    <guid isPermaLink="true">https://github.com/microsoft/WindowsAppSDK/releases/tag/v2.7.0</guid>
-    <description><![CDATA[Windows App SDK 2.7.0 brings GPU support and richer diagnostics to the on-device language model, updates ONNX Runtime, and fixes issues across input, text controls, styling, windowing, and ARM64EC app startup.
-
-### What's new in WinAppSDK 2.7.0:
-
-- **GPU support for `LanguageModel`.** The language model can now run on devices with a compatible GPU.
-- **LoRA adapter compatibility and model identity.** New `LanguageModelLowRankAdapterResult.Status` and `LanguageModel.ModelName` / `ModelVersion` properties help apps pick the right adapter and identify compatibility warnings or loading failures. Availability of model identity and detailed compatibility results depends on the installed AI components.
-- **Clearer GPU resource errors.** New `LanguageModelResponseStatus.InsufficientVideoRam` and `LanguageModelResponseStatus.BlockedByGameMode` values tell apps when GPU inference stops because video memory is low or Game Mode is active.
-- **Updated ONNX Runtime.** ONNX Runtime is updated 
-
-... (truncated)]]></description>
-    <pubDate>Tue, 17 Nov 2026 23:18:48 GMT</pubDate>
-  </item>
-  <item>
-    <title>[pbatard/rufus] Rufus 4.16 (v4.16)</title>
-    <link>https://github.com/pbatard/rufus/releases/tag/v4.16</link>
-    <guid isPermaLink="true">https://github.com/pbatard/rufus/releases/tag/v4.16</guid>
-    <description><![CDATA[* Finally work around that stupid AMI NTFS driver bug, so that runtime UEFI media validation can work on the millions of PCs that AMI screwed up
-* Finally report USB 3.2+ devices (USB 3.2 = 20 Gbps, USB 4.0 = 40 Gpbs, USB 4.1 = 80 Gbps &mdash; See, USB Forum, it's really NOT that hard!)
-* Fix the CA 2023 updated files not being taken into account during runtime UEFI media validation
-* Fix the "Silent" installation option being potentially applied even when all dependencies aren't met (#3008)
-* Fix a regression where "Write as ESP" used the whole drive, instead of the expected 1 GB partition
-* Fix WUE timezone duplication for non English locales (#3070, #2499) and reinstate the use of dots in local usernames (#3057)
-* Add classic right click context menu restoration to the QoL improvements option (courtesy of @Fredolx , #3007)
-* Drop the ever problematic use of Group Policies when disabling the _"Do you want to format this drive?"_ prompt (#3042)
-* Improve raw image partition (r
-
-... (truncated)]]></description>
-    <pubDate>Tue, 17 Nov 2026 13:02:46 GMT</pubDate>
-  </item>
-  <item>
-    <title>[dprint/dprint] 0.65.0</title>
-    <link>https://github.com/dprint/dprint/releases/tag/0.65.0</link>
-    <guid isPermaLink="true">https://github.com/dprint/dprint/releases/tag/0.65.0</guid>
-    <description><![CDATA[## Changes
-
-* feat(BREAKING): support checksums on extends and only configure process plugins from trusted configuration (#1396)
-* fix(BREAKING): don't let associations or remote negated excludes override the gitignore (#1393)
-* feat: update npm specifiers in extends with dprint config update (#1464)
-* feat: let plugins say whether they format a range (#1422)
-* feat: add permissions to `dprint lsp` to prevent editor from downloading from untrusted sources and to prevent running process plugins without approval (#1408)
-* feat: publish a signed packslip with each release (#1407)
-* feat(BREAKING): restrict process plugins override config (#1397, #1457)
-* fix: only allow npm package names that npm allows (#1402)
-* fix: explain a missing dynamic loader when a process plugin fails to start (#1403)
-* fix: report a wasm plugin running out of stack as an error for the file, and give wasm 8 MiB of stack (#1463)
-* fix: respect `.git/info/exclude` in a linked git worktree and a submodu
-
-... (truncated)]]></description>
-    <pubDate>Mon, 16 Nov 2026 23:03:48 GMT</pubDate>
-  </item>
-  <item>
-    <title>[Seldaek/monolog] 3.13.0</title>
-    <link>https://github.com/Seldaek/monolog/releases/tag/3.13.0</link>
-    <guid isPermaLink="true">https://github.com/Seldaek/monolog/releases/tag/3.13.0</guid>
-    <description><![CDATA[* Security: Fixed `LineFormatter` replacing placeholders found inside logged values, so a message or context value containing e.g. `%context.` could pull other fields into the line or strip everything up to the next `%`, often the whole context (#2099)
- * Security: Fixed `RedactingFormatter` not redacting sensitive keys inside objects (public properties or `jsonSerialize` output), nor secrets written with unicode/slash JSON escaping or with their line breaks replaced by `LineFormatter` (#2100)
- * Security: Fixed `SyslogFormatter` writing line breaks in messages as-is, letting a message start what line-based consumers read as a second record, they are now replaced with spaces unless `includeStacktraces` is enabled (#2098)
- * BC Warning: `SyslogUdpHandler` now writes RFC 3164 timestamps in the record's timezone (the `Logger`'s) instead of UTC, as receivers read them as local time, set the `Logger` timezone to UTC to keep the previous output (#2101)
- * Added Psalm taint analysis annot
-
-... (truncated)]]></description>
-    <pubDate>Mon, 16 Nov 2026 10:45:34 GMT</pubDate>
-  </item>
-  <item>
-    <title>[vercel-labs/skills] v1.9.0</title>
-    <link>https://github.com/vercel-labs/skills/releases/tag/v1.9.0</link>
-    <guid isPermaLink="true">https://github.com/vercel-labs/skills/releases/tag/v1.9.0</guid>
-    <description><![CDATA[## Changelog
-
-- feat(add): warn when a GitHub rate limit forces the blob fast path to clone (#2761)
-- fix(local-lock): serialize lockfile updates and write atomically (#2750)
-- feat(lock): pin lock entries to the installed commit (#2735)
-- feat(add): install a skill under a new name with --rename (#2722)
-- fix(installer): keep skill links valid when the agent skills dir is a symlink (#2283)
-
-## Contributors
-
-@FredAmartey,@antfu @antfubot,@sivraamkrishnankv @yashh1323]]></description>
-    <pubDate>Mon, 16 Nov 2026 10:28:13 GMT</pubDate>
   </item>
 </channel>
 </rss>
