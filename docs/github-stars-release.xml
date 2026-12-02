@@ -5,8 +5,312 @@
   <link>https://github.rkunihiro.dev/</link>
   <description>Recent releases from repositories starred by rkunihiro</description>
   <language>ja</language>
-  <lastBuildDate>Tue, 01 Dec 2026 22:02:02 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 22:01:46 GMT</lastBuildDate>
   <atom:link href="https://github.rkunihiro.dev/feed/github-stars-release.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>[arktypeio/arktype] ArkType 3.0.0 (arktype@3.0.0)</title>
+    <link>https://github.com/arktypeio/arktype/releases/tag/arktype%403.0.0</link>
+    <guid isPermaLink="true">https://github.com/arktypeio/arktype/releases/tag/arktype%403.0.0</guid>
+    <description><![CDATA[TypeScript's smallest, fastest validator. One prompt away.
+
+Read the full announcement: Announcing ArkType 3.0
+
+### Precompile with `@ark/aot`
+
+ArkType 3.0 compiles your existing `type` definitions into standalone plain JS at build time with zero runtime parser and zero `eval` or `new Function` (strict CSP and Cloudflare Workers ready). Dynamic `type` still runs with no build step.
+
+Default precompiled build vs Zod 4:
+
+- **15x faster validation** (median across 32 scenarios; #1 on public speed benchmarks at 658 vs Typia's 2,097 instructions/validation)
+- **21x smaller bundles** (`1.21 kB` vs `25.1 kB` gzipped on Valibot's login form, smaller than Valibot's `1.56 kB`; use `preset: "smallest"` for schema-heavy frontends)
+- **63x lighter startup** (`0.69M` vs `43.72M` CPU instructions on the login app)
+
+Supports Vite, esbuild, webpack, Rspack, Rolldown, Rollup, Bun, Next.js (Turbopack & webpack), plus Node and Bun runtime drivers. See the precompile docs.
+
+### Try it or migrate from Zod
+
+
+
+... (truncated)]]></description>
+    <pubDate>Wed, 02 Dec 2026 21:39:08 GMT</pubDate>
+  </item>
+  <item>
+    <title>[OpenHands/OpenHands] v1.48.0</title>
+    <link>https://github.com/OpenHands/OpenHands/releases/tag/v1.48.0</link>
+    <guid isPermaLink="true">https://github.com/OpenHands/OpenHands/releases/tag/v1.48.0</guid>
+    <description><![CDATA[## 1.48.0 (2026-12-02)
+
+<!-- Release notes generated using configuration in .github/release.yml at main -->
+
+## What's Changed
+### Features
+* feat(automations): hide factory automations from the list by @jpshackelford in 
+* feat(factories): add several automations from a factory's menu by @jpshackelford in 
+* feat(factories): change an automation's factory from the list by @jpshackelford in 
+* feat(automations): group the automation list by owner by @jpshackelford in 
+* feat(automations): choose a factory when creating an automation by @jpshackelford in 
+* feat(apps): serve organization-approved Apps on cloud backends (OHE-3773) by @hieptl in 
+* feat(chat): add copy button to the Markdown file preview card by @jpshackelford in 
+* feat(conversations): group the conversation list by tag by @jpshackelford in 
+* feat(chat): add secrets, MCPs, and models during conversations by @malhotra5 in 
+* feat(chat): show whether a starting conversation gets a warm or a new sandbox (OHE-4261) by @hiep
+
+... (truncated)]]></description>
+    <pubDate>Wed, 02 Dec 2026 20:38:26 GMT</pubDate>
+  </item>
+  <item>
+    <title>[adobe/react-spectrum] React Aria Components v1.23.0 (react-aria-components@1.23.0)</title>
+    <link>https://github.com/adobe/react-spectrum/releases/tag/react-aria-components%401.23.0</link>
+    <guid isPermaLink="true">https://github.com/adobe/react-spectrum/releases/tag/react-aria-components%401.23.0</guid>
+    <description><![CDATA[This release adds two new components to the library for multi-step processes: ProgressList and Wizard! In addition, it adds editable Slider values, handle-only drag and drop for collections, focus events for collection items, customizable focus restoration, and many bug fixes.
+
+Release Notes]]></description>
+    <pubDate>Wed, 02 Dec 2026 17:20:59 GMT</pubDate>
+  </item>
+  <item>
+    <title>[meta/lexical] v0.54.0</title>
+    <link>https://github.com/meta/lexical/releases/tag/v0.54.0</link>
+    <guid isPermaLink="true">https://github.com/meta/lexical/releases/tag/v0.54.0</guid>
+    <description><![CDATA[v0.54.0 is the monthly release and collects the work since v0.53.0. Its headline is **`@lexical/y`**, an experimental collaboration binding for Yjs 14 (`@y/y`) that ships to npm for the first time in this release, with headless, migration, offline and server entry points beside it. Around that, the release is a large correctness pass over Markdown export escaping, HTML import, text entities, tables and the reconciler; it adds block handles for showing a document to a model, mark flavors, `QuoteContainerNode` and `$deepCopy`; and it drops `@experimental` from the DOM import pipeline, named slots, compact JSON export and the `$config` serialization schema.
+
+**Upgrading from v0.53.0: one breaking change can affect you.** The CJK-friendly Markdown punctuation default (#9735) is the only breaking entry outside `@lexical/y`. Every other one below is in `@lexical/y`, which did not exist in v0.53.0, so those apply only to apps that tracked it through nightly or pkg.pr.new builds.
+
+### Brea
+
+... (truncated)]]></description>
+    <pubDate>Wed, 02 Dec 2026 16:59:31 GMT</pubDate>
+  </item>
+  <item>
+    <title>[aws/aws-sdk-js-v3] v3.1184.0</title>
+    <link>https://github.com/aws/aws-sdk-js-v3/releases/tag/v3.1184.0</link>
+    <guid isPermaLink="true">https://github.com/aws/aws-sdk-js-v3/releases/tag/v3.1184.0</guid>
+    <description><![CDATA[#### 3.1184.0(2026-12-02)
+
+##### New Features
+
+* **client-devops-agent:** AWS DevOps Agent adds Agent Space constellations, letting you link Agent Spaces as lead, member, dependency, or consumer so their agents can coordinate investigations across teams. (c9fc70c4)
+* **client-rds:** Adding support for AuroraPostgreSQL Integrations with S3Tables, Aurora Branching, Aurora DB Cluster Groups, and Aurora Data groups. (bde3fcbb)
+* **client-networkmanager:** Add new API operations for AWS Ops Agent for Networking, a networking specialist that runs inside AWS DevOps Agent to help you investigate and troubleshoot AWS networking issues. The new operations surface network security findings, look into network resources, manage network scope, and more. (4b4d2c81)
+
+##### Bug Fixes
+
+* **lib-transfer-manager:** limit memory held by streamed downloads (#8447) (0a307ab2)
+
+
+---
+
+For list of updated packages, view **updated-packages.md** in **assets-3.1184.0.zip**]]></description>
+    <pubDate>Wed, 02 Dec 2026 16:57:43 GMT</pubDate>
+  </item>
+  <item>
+    <title>[aws/aws-sdk-go-v2] Release (2026-12-02) (release-2026-12-02)</title>
+    <link>https://github.com/aws/aws-sdk-go-v2/releases/tag/release-2026-12-02</link>
+    <guid isPermaLink="true">https://github.com/aws/aws-sdk-go-v2/releases/tag/release-2026-12-02</guid>
+    <description><![CDATA[## General Highlights
+* **Dependency Update**: Updated to the latest SDK module versions
+
+## Module Highlights
+* `github.com/aws/aws-sdk-go-v2/config`: [v1.33.26](config/CHANGELOG.md#v13326-2026-12-02)
+ * **Bug Fix**: Fix a panic when a shared config or credentials file value is a single quote character.
+* `github.com/aws/aws-sdk-go-v2/service/devopsagent`: [v1.26.0](service/devopsagent/CHANGELOG.md#v1260-2026-12-02)
+ * **Feature**: AWS DevOps Agent adds Agent Space constellations, letting you link Agent Spaces as lead, member, dependency, or consumer so their agents can coordinate investigations across teams.
+* `github.com/aws/aws-sdk-go-v2/service/networkmanager`: [v1.55.0](service/networkmanager/CHANGELOG.md#v1550-2026-12-02)
+ * **Feature**: Add new API operations for AWS Ops Agent for Networking, a networking specialist that runs inside AWS DevOps Agent to help you investigate and troubleshoot AWS networking issues. The new operations surface network security findings, look into ne
+
+... (truncated)]]></description>
+    <pubDate>Wed, 02 Dec 2026 16:57:39 GMT</pubDate>
+  </item>
+  <item>
+    <title>[vercel/next.js] v16.5.0</title>
+    <link>https://github.com/vercel/next.js/releases/tag/v16.5.0</link>
+    <guid isPermaLink="true">https://github.com/vercel/next.js/releases/tag/v16.5.0</guid>
+    <description><![CDATA[### Core Changes
+
+- Add more metadata to agent upgrade telemetry: #99925
+- perf: reduce build tree view allocations: #99930
+- fix: classify collapsed generated paths from child routes: #99864
+- Upgrade React from `d75b0697-20261006` to `b618bbb4-20261007`: #99879
+- Reland experimental custom webpack support: #99234
+- Don't parse error message lines as stack frames in the server error inspector: #99888
+- Turbopack: Remove webp feature flag, always build with webp enabled: #99964
+- Gate upgrade reminder rules with agentUpgrade: #99990
+- Enable network access for Codex upgrades: #100074
+- Make it possible to disable `turbopackGc`: #100067
+- fix: use EntryKeySide in EntryKey side field: #100053
+- fix: use removePathPrefix instead of regex: #100063
+- Fix root params detection on Windows: #100065
+- Durable use cache: exclude context for path and code hashes: #99898
+- Ensure `workStore.page` is unnormalized for generateStaticParams: #99881
+- fix(codemod): find bundled docs vi
+
+... (truncated)]]></description>
+    <pubDate>Wed, 02 Dec 2026 16:19:47 GMT</pubDate>
+  </item>
+  <item>
+    <title>[zed-industries/zed] v1.31.0</title>
+    <link>https://github.com/zed-industries/zed/releases/tag/v1.31.0</link>
+    <guid isPermaLink="true">https://github.com/zed-industries/zed/releases/tag/v1.31.0</guid>
+    <description><![CDATA[This week's release includes thread-only choices for agent models, profiles, and thinking effort, an Ultrafast response speed for supported OpenAI models, global agent skills in remote projects, faster project scanning, and performance improvements to app layout and terminal rendering.
+
+## Features
+
+### AI
+
+- Added thread-only choices in the Zed Agent's model, profile, and thinking effort pickers. Use `cmd-enter` or `cmd-click` on macOS, or `ctrl-enter` or `ctrl-click` on Linux and Windows, to change the current thread without changing your defaults. (#66869)
+- Added an Ultrafast response speed option for supported OpenAI and ChatGPT Subscription models. (#67184)
+- Added support for global skills from the remote machine's `~/.agents/skills` in SSH, WSL, and dev container projects. (#66767)
+- Added Markdown plans and subagent display for ACP agents. (#67291)
+- Added automatic discovery of Amazon Bedrock models through inference profiles. (#67258; thanks 5herlocked)
+- Added support for c
+
+... (truncated)]]></description>
+    <pubDate>Wed, 02 Dec 2026 16:05:52 GMT</pubDate>
+  </item>
+  <item>
+    <title>[sveltejs/svelte] svelte@5.60.0</title>
+    <link>https://github.com/sveltejs/svelte/releases/tag/svelte%405.60.0</link>
+    <guid isPermaLink="true">https://github.com/sveltejs/svelte/releases/tag/svelte%405.60.0</guid>
+    <description><![CDATA[### Minor Changes
+
+- feat: allow `bind:this` in custom renderers (#19467)
+
+### Patch Changes
+
+- fix: remove more browser globals access in custom renderers accessible code (#19458)
+
+- fix: preserve function-valued spread attributes with custom renderers (#19433)
+
+- fix: make `svelte/internal/init-operations` a noop on the server (#19449)
+
+- fix: pass `checked`, `selected`, `value`, `defaultChecked` and `defaultValue` to custom renderers as-is (#19437)
+
+- chore: tree-shake unused async features (#19453)
+
+- fix: capture FLIP sizes before any sibling leaves flex flow (#18267)
+
+- fix: report a useful error when bundlers remove DOM initialization side effects (#19492)
+
+- perf: handle diamond-shaped graphs when checking deriveds for dirtyness (#19311)
+
+- fix: don't require a `renderer` in `mount` options when `strictNullChecks` is disabled (#19473)
+
+- fix: synchronize `$effect.pending` with resolved content commits (#19497)
+
+- fix: keep hydrating after a boundary catches an error from a mism
+
+... (truncated)]]></description>
+    <pubDate>Wed, 02 Dec 2026 15:42:12 GMT</pubDate>
+  </item>
+  <item>
+    <title>[uptrace/uptrace] v2.2.0-rc.1</title>
+    <link>https://github.com/uptrace/uptrace/releases/tag/v2.2.0-rc.1</link>
+    <guid isPermaLink="true">https://github.com/uptrace/uptrace/releases/tag/v2.2.0-rc.1</guid>
+    <description><![CDATA[CHANGELOG]]></description>
+    <pubDate>Wed, 02 Dec 2026 14:15:38 GMT</pubDate>
+  </item>
+  <item>
+    <title>[axios/axios] v1.22.0</title>
+    <link>https://github.com/axios/axios/releases/tag/v1.22.0</link>
+    <guid isPermaLink="true">https://github.com/axios/axios/releases/tag/v1.22.0</guid>
+    <description><![CDATA[## v1.22.0 (December 2, 2026)
+
+This release fixes several request-validation and adapter edge cases (nullish URLs, negative timeouts, fetch stream cleanup), ports five recent v0.x fixes to v1.x, removes `proxy-from-env` as a runtime dependency, and includes documentation updates and routine dependency bumps.
+
+## 🐛 Bug Fixes
+
+* **Nullish Request URL:** Built-in adapters now reject a request whose `url` is `null` or `undefined` with `AxiosError` / `ERR_INVALID_URL` before anything is sent. Previously `axios.get(null, { params })` built a query-only URL that browsers resolved against the current page, XHR requested `./null`, and the Node HTTP adapter threw a native `TypeError`. `axios.getUri` now applies the same check and throws for configs the request would reject. A `baseURL`, a `socketPath`, a custom adapter, or an empty-string URL behave as before. (__#11237__, __#11453__)
+* **Node HTTP Adapter, Negative Timeouts:** A negative `timeout` (including fractional values such as `-
+
+... (truncated)]]></description>
+    <pubDate>Wed, 02 Dec 2026 07:35:55 GMT</pubDate>
+  </item>
+  <item>
+    <title>[open-cli-tools/concurrently] v10.1.0</title>
+    <link>https://github.com/open-cli-tools/concurrently/releases/tag/v10.1.0</link>
+    <guid isPermaLink="true">https://github.com/open-cli-tools/concurrently/releases/tag/v10.1.0</guid>
+    <description><![CDATA[## What's Changed
+* feat: add --show to whitelist selected command output by @Angelguirao in 
+* fix: decode multi-byte characters split across output chunks by @afshaarahmed in 
+* chore: add Dependabot configuration by @chernojagne in 
+* fix: settle completion for already-aborted signals by @anticipate218 in 
+* chore(deps): bump yargs to 18.2.0 by @gustavohenke in 
+* fix: don't run a Deno task twice when a script has the same name by @afshaarahmed in 
+* fix: don't print undefined after an unclosed quote in the timestamp format by @Vineet829 in 
+* Expose logs as an observable by @gustavohenke in 
+* fix: keep grouped output in order when a command restarts by @afshaarahmed in 
+* docs: explain how to route logs by command by @akzarma in 
+* fix: run at least one process when a percent max-processes rounds to zero by @derdossi in 
+
+## New Contributors
+* @Angelguirao made their first contribution in 
+* @afshaarahmed made their first contribution in 
+* @chernojagne made their 
+
+... (truncated)]]></description>
+    <pubDate>Wed, 02 Dec 2026 05:52:40 GMT</pubDate>
+  </item>
+  <item>
+    <title>[vercel-labs/skills] v1.10.0</title>
+    <link>https://github.com/vercel-labs/skills/releases/tag/v1.10.0</link>
+    <guid isPermaLink="true">https://github.com/vercel-labs/skills/releases/tag/v1.10.0</guid>
+    <description><![CDATA[## Changelog
+
+- test: isolate CLI test env with a passthrough allowlist (#2926)
+- fix(git): harden clone arguments and submodule protocols (#2925)
+- fix(github): scope API host per request and validate GH_HOST and owner/repo (#2924)
+- fix(telemetry): only report public sources and strip URL credentials (#2923)
+- fix(wellknown): bound download sizes, check URL schemes and tar entries (#2922)
+- feat(security): unify audit details, consent, and --bypass-audit across add, update, and use (#2919)
+- test: isolate test workers from the real agent home folders (#2918)
+- feat(api): expose skill search (#2916)
+- fix(well-known): report rate-limited discovery indexes (#2915)
+- feat(update): filter skills by source (#2913)
+- feat(install): record missing commit pins when restoring from the lock (#2912)
+- feat(api): report installed skill status and targets (#2911)
+- feat(api): return lock file paths from listSkills (#2910)
+- fix(lock): migrate global locks instead of discarding them (#2908)
+- refa
+
+... (truncated)]]></description>
+    <pubDate>Wed, 02 Dec 2026 05:05:17 GMT</pubDate>
+  </item>
+  <item>
+    <title>[Comfy-Org/ComfyUI] v0.47.0</title>
+    <link>https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.0</link>
+    <guid isPermaLink="true">https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.0</guid>
+    <description><![CDATA[## What's Changed
+* Add Partner Node PR title check by @christian-byrne in 
+* Preserve frontend contract evidence in CodeRabbit reviews by @christian-byrne in 
+* [Partner Nodes] feat(Tripo): add Smart UV node by @bigcat88 in 
+* [Partner Nodes] feat(Ideogram): add Ideogram 4.6 to the Ideogram Text to Image, Edit and Precise Edit nodes by @bigcat88 in 
+* Update workflow templates to v0.11.112 by @comfyui-wiki in 
+* [Partner Nodes] feat(Creatify): add Boreal-H3 and Aurora 2.0 nodes by @bigcat88 in 
+* [Partner Nodes] fix(validation): make aspect-ratio errors show the image size and the allowed range by @bigcat88 in 
+* Add a ModelMergeMiniMaxH3 node. by @comfyanonymous in 
+* Support SPZ v4 in File3DToSplat by @kijai in 
+* docs: restructure README, add docs/installation.md by @deepme987 in 
+* Add regression test for CVE-2024-12882 model download SSRF by @luke-mino-altherr in 
+* Bump comfyui-frontend-package to 1.59.10 by @comfy-pr-bot in 
+* [Partner Nodes] feat(Sync): move sync.
+
+... (truncated)]]></description>
+    <pubDate>Wed, 02 Dec 2026 04:46:26 GMT</pubDate>
+  </item>
+  <item>
+    <title>[pnpm/pnpm] pnpm 12.26 (v12.26.0)</title>
+    <link>https://github.com/pnpm/pnpm/releases/tag/v12.26.0</link>
+    <guid isPermaLink="true">https://github.com/pnpm/pnpm/releases/tag/v12.26.0</guid>
+    <description><![CDATA[This release installs command-line tools such as jq and the GitHub CLI from their publishers' releases. It also adds separate `supportedArchitectures` lists for lockfile coverage and local downloads, and adds `sideEffectsCache.key` for builds that target other runtimes. The release carries security fixes. Scripts now run with an absolute `/bin/sh`, and `pnpm view` strips control characters from registry metadata.
+
+### Minor Changes
+
+- pnpm can install command-line tools such as jq, ripgrep, and the GitHub CLI from the archives their publishers release. `pnpm add gh@aqua:cli/cli` adds `"gh": "aqua:cli/cli@^2.106.0"` to `devDependencies`, and `pnpm install` links the tool's commands into `node_modules/.bin`. The tool's name is its name in the aqua registry.
+
+ `pnpm-lock.yaml` records the download and its checksum for every platform the tool publishes. When GitHub reports no checksum for a file, pnpm downloads it to compute the checksum. Use `supportedArchitectures.required` to fail
+
+... (truncated)]]></description>
+    <pubDate>Wed, 02 Dec 2026 00:41:13 GMT</pubDate>
+  </item>
   <item>
     <title>[withastro/astro] @astrojs/vercel@12.0.0</title>
     <link>https://github.com/withastro/astro/releases/tag/%40astrojs/vercel%4012.0.0</link>
@@ -27,40 +331,6 @@
 
 ... (truncated)]]></description>
     <pubDate>Tue, 01 Dec 2026 18:51:16 GMT</pubDate>
-  </item>
-  <item>
-    <title>[aws/aws-sdk-js-v3] v3.1183.0</title>
-    <link>https://github.com/aws/aws-sdk-js-v3/releases/tag/v3.1183.0</link>
-    <guid isPermaLink="true">https://github.com/aws/aws-sdk-js-v3/releases/tag/v3.1183.0</guid>
-    <description><![CDATA[#### 3.1183.0(2026-12-01)
-
-##### New Features
-
-* **clients:** update client endpoints as of 2026-12-01 (3d0b8017)
-* **client-context:** Initial release of AWS Context. AWS Context helps agents understand how your business works. It connects to your data where it lives, maps what it means, and gets smarter every time agents and experts use it. (09d1e203)
-* **client-budgets:** AI Cost Governance - Account-level and user-based cost budgets (8b69a02b)
-* **client-acm-pca:** AWS Private CA adds a service-affiliated usage mode for CAs that only issues certificates to an affiliated AWS service. Today, we support AWS IAM for agents and workloads (in preview), which includes APIs to replicate a CA to multiple Regions and list CA replicas. (855aee16)
-* **client-redshift-serverless:** Added support for Amazon Redshift Serverless with express configuration. Use GetExpressConfiguration and UpdateExpressConfiguration to manage its settings, and CreateRoleAssociation, DeleteRoleAssociation, and ListRo
-
-... (truncated)]]></description>
-    <pubDate>Tue, 01 Dec 2026 15:58:01 GMT</pubDate>
-  </item>
-  <item>
-    <title>[aws/aws-sdk-go-v2] Release (2026-12-01.2) (release-2026-12-01.2)</title>
-    <link>https://github.com/aws/aws-sdk-go-v2/releases/tag/release-2026-12-01.2</link>
-    <guid isPermaLink="true">https://github.com/aws/aws-sdk-go-v2/releases/tag/release-2026-12-01.2</guid>
-    <description><![CDATA[## General Highlights
-* **Dependency Update**: Updated to the latest SDK module versions
-
-## Module Highlights
-* `github.com/aws/aws-sdk-go-v2/service/acmpca`: [v1.58.0](service/acmpca/CHANGELOG.md#v1580-2026-12-012)
- * **Feature**: AWS Private CA adds a service-affiliated usage mode for CAs that only issues certificates to an affiliated AWS service. Today, we support AWS IAM for agents and workloads (in preview), which includes APIs to replicate a CA to multiple Regions and list CA replicas.
-* `github.com/aws/aws-sdk-go-v2/service/agentregistrycontrol`: [v1.12.0](service/agentregistrycontrol/CHANGELOG.md#v1120-2026-12-012)
- * **Feature**: Adds QuarantineRegisteredWorkload and UnquarantineRegisteredWorkload, registry record visibility, account-scoped auto-detection, auto-detection of Amazon Quick agents, AWS DevOps Agent agent spaces and Amazon EKS deployments with workload identity template ARN, and publisher associations on records.
-* `github.com/aws/aws-sdk-go-v2/service/assurance`:
-
-... (truncated)]]></description>
-    <pubDate>Tue, 01 Dec 2026 15:56:45 GMT</pubDate>
   </item>
   <item>
     <title>[denoland/rusty_v8] v158.0.0</title>
@@ -230,17 +500,6 @@ Median times of 0.65.0 → 0.66:
     <pubDate>Mon, 30 Nov 2026 17:03:42 GMT</pubDate>
   </item>
   <item>
-    <title>[e2e-inc/e2e] @e2e-dev/mobile@0.13.0</title>
-    <link>https://github.com/e2e-inc/e2e/releases/tag/%40e2e-dev/mobile%400.13.0</link>
-    <guid isPermaLink="true">https://github.com/e2e-inc/e2e/releases/tag/%40e2e-dev/mobile%400.13.0</guid>
-    <description><![CDATA[### Minor Changes
-
-- #2367 `b70181b` Thanks @okwasniewski! - **Breaking:** `getByText` on a device or a desktop app no longer matches a node by its accessible name when the node shows text of its own. It matches the text the node shows, and the name only of a node that shows none, such as an icon button. Replace `getByText(name)` with `getByLabel(name)`, or query the text the node shows. This affects a text an app names otherwise, an Android text or filled field with a content description (`<Text accessibilityLabel="Total price">$5</Text>` answers `getByText('$5')` and `getByLabel('Total price')`), and an empty Android field with a description, which `getByText` finds by its hint. A value named by the label beside it (a `5` named `Words`) no longer makes `getByText('Words')` ambiguous. `filter({ hasText })` still reads names, text, and values. `resolveExpression` from `@e2e-dev/core/engine` follows the same rule, and `shownText(node)` is exported beside it for an engine that matches te
-
-... (truncated)]]></description>
-    <pubDate>Mon, 30 Nov 2026 16:48:23 GMT</pubDate>
-  </item>
-  <item>
     <title>[floci-io/floci-gcp] 0.14.0</title>
     <link>https://github.com/floci-io/floci-gcp/releases/tag/0.14.0</link>
     <guid isPermaLink="true">https://github.com/floci-io/floci-gcp/releases/tag/0.14.0</guid>
@@ -308,49 +567,6 @@ Median times of 0.65.0 → 0.66:
 
 ... (truncated)]]></description>
     <pubDate>Mon, 30 Nov 2026 06:51:37 GMT</pubDate>
-  </item>
-  <item>
-    <title>[OpenHands/OpenHands] v1.47.0</title>
-    <link>https://github.com/OpenHands/OpenHands/releases/tag/v1.47.0</link>
-    <guid isPermaLink="true">https://github.com/OpenHands/OpenHands/releases/tag/v1.47.0</guid>
-    <description><![CDATA[## 1.47.0 (2026-11-29)
-
-<!-- Release notes generated using configuration in .github/release.yml at main -->
-
-## What's Changed
-### Features
-* feat(sidebar): swipe right from the chat edge to open the mobile drawer by @ErOr-0 in 
-### Bug Fixes
-* fix(canvas): isolate corrupted conversations in history by @simonrosenberg in 
-* fix(frontend): make usage-panel cost transparent and attributable by @seberatolmez in 
-* fix(security): guard loopback servers against DNS rebinding and CSWSH (#20060) by @tahabehzad in 
-* fix(files): throttle auto-refresh invalidations by @simonrosenberg in 
-* fix(diff-viewer): drop the empty gutter menu that outlives the editor by @enyst in 
-### Documentation
-* docs(verify-openhands): map maintenance 2026-11-24 by @enyst in 
-* docs(verify-openhands): map maintenance 2026-11-26 by @enyst in 
-* docs(verify-openhands): map maintenance 2026-11-27 by @enyst in 
-* docs(verify-openhands): map maintenance 2026-11-29 by @enyst in 
-### Maintenance
-* chore(deps): bump postho
-
-... (truncated)]]></description>
-    <pubDate>Sun, 29 Nov 2026 21:48:06 GMT</pubDate>
-  </item>
-  <item>
-    <title>[pnpm/pnpm] pnpm 12.25 (v12.25.0)</title>
-    <link>https://github.com/pnpm/pnpm/releases/tag/v12.25.0</link>
-    <guid isPermaLink="true">https://github.com/pnpm/pnpm/releases/tag/v12.25.0</guid>
-    <description><![CDATA[This release lets `pnpm add -g crate:<name>` and `pnx crate:<name>` build and run Rust crates, lets `pnpm pack` take package specs, and adds dotted keys to `pnpm config set`. `pnpm patch-commit` now records changes to binary files. The release carries security fixes. pnpm now refuses a tarball, git, or directory dependency whose `package.json` has an invalid `name`. On Unix, it opens store lock files relative to a verified directory handle.
-
-### Minor Changes
-
-- `pnpm add -g crate:<name>` builds the executables of a crate and links them into the global bin directory, such as `pnpm add -g crate:ripgrep@14`. `pnpm list -g` lists the crate as `crate:<name>`. `pnpm update -g` and `pnpm remove -g` take the same selector.
-
- A crate installed globally can run with a rustup that pnpm installs for it. `pnpm add -g crate:cargo-dylint,rustup` downloads rustup into the store and runs the commands of the crate with it. That rustup keeps its toolchains in the store and leaves `~/.rustup` alone
-
-... (truncated)]]></description>
-    <pubDate>Sun, 29 Nov 2026 19:50:14 GMT</pubDate>
   </item>
   <item>
     <title>[TanStack/router] Release 2026-11-28 19:23 (release-2026-11-28-1923)</title>
@@ -902,169 +1118,6 @@ See GitHub
 
 ... (truncated)]]></description>
     <pubDate>Mon, 23 Nov 2026 17:04:20 GMT</pubDate>
-  </item>
-  <item>
-    <title>[anomalyco/opencode] v2.4.0</title>
-    <link>https://github.com/anomalyco/opencode/releases/tag/v2.4.0</link>
-    <guid isPermaLink="true">https://github.com/anomalyco/opencode/releases/tag/v2.4.0</guid>
-    <description><![CDATA[### Highlights
-
-- **Built-In Desktop Browser**: Import your sign-ins and browsing history from Chrome, Edge, Firefox or Safari, and add extensions from Chromium browsers or the Chrome and Edge stores. Everything stays in one persistent desktop profile: chat links open signed in, your tabs survive restarts and the agent can read and drive the same pages without you switching apps. (#63002, #65073)
-- **Automations**: Ask the agent to run a prompt, a script or a shell command on a timer, on a cron schedule or when an MCP server sends an event, and manage them with `/automation`. Set `"automations": false` in your config if you don't want them. (#65296, #65186)
-- **Generate Videos**: When a connected provider has a video model, the agent can make videos with `generate_video`. It keeps working while the video renders and saves the files into your workspace when they're ready. (#63666, #65664)
-- **New TUI Look**: The TUI's new designs are on by default, and the `opencode` theme is the new on
-
-... (truncated)]]></description>
-    <pubDate>Mon, 23 Nov 2026 09:22:21 GMT</pubDate>
-  </item>
-  <item>
-    <title>[TASEmulators/fceux] fceux-2.8.0 (v2.8.0)</title>
-    <link>https://github.com/TASEmulators/fceux/releases/tag/v2.8.0</link>
-    <guid isPermaLink="true">https://github.com/TASEmulators/fceux/releases/tag/v2.8.0</guid>
-    <description><![CDATA[The 2.8.0 release adds RetroAchievements support, a Lua source debugger, a built-in performance profiler, a gamepad-operated user interface, and a large set of Qt GUI improvements including dark mode, dockable tool widgets, and saved window layouts. It also fixes several memory safety issues in ROM, movie, and file parsing.]]></description>
-    <pubDate>Sat, 21 Nov 2026 06:52:02 GMT</pubDate>
-  </item>
-  <item>
-    <title>[sveltejs/svelte] svelte@5.59.0</title>
-    <link>https://github.com/sveltejs/svelte/releases/tag/svelte%405.59.0</link>
-    <guid isPermaLink="true">https://github.com/sveltejs/svelte/releases/tag/svelte%405.59.0</guid>
-    <description><![CDATA[### Minor Changes
-
-- feat: custom renderer api (#18042)]]></description>
-    <pubDate>Fri, 20 Nov 2026 14:28:21 GMT</pubDate>
-  </item>
-  <item>
-    <title>[nestjs/nest] v12.6.0</title>
-    <link>https://github.com/nestjs/nest/releases/tag/v12.6.0</link>
-    <guid isPermaLink="true">https://github.com/nestjs/nest/releases/tag/v12.6.0</guid>
-    <description><![CDATA[## v12.6.0 (2026-11-20)
-
-#### Notable changes
-
-**New features**
-* `NestFactory.create` infers the application type from the adapter: `NestFactory.create(AppModule, new FastifyAdapter)` returns a `NestFastifyApplication` with no type argument, and the same goes for `ExpressAdapter` and `NodeAdapter`. An explicit type argument still works. A custom adapter declares its application type as the fourth type argument of `AbstractHttpAdapter` – #18623
-* `WsAdapter` takes `gracefulShutdown` (`false` by default) and `gracePeriod` (10,000 ms by default). With `gracefulShutdown`, closing the application stops accepting connections (an upgrade on a server shared with the HTTP adapter gets a 503), ignores new messages, waits up to `gracePeriod` for message handlers and pending replies, and closes each socket with code 1001 – #18589
-* gRPC server: `gracePeriod` (10,000 ms by default) for `gracefulShutdown` – #18566
-
-**New defaults and behaviour changes**
-* gRPC server with `gracefulShutdown`: closin
-
-... (truncated)]]></description>
-    <pubDate>Fri, 20 Nov 2026 12:51:21 GMT</pubDate>
-  </item>
-  <item>
-    <title>[webpack/webpack] v5.113.0</title>
-    <link>https://github.com/webpack/webpack/releases/tag/v5.113.0</link>
-    <guid isPermaLink="true">https://github.com/webpack/webpack/releases/tag/v5.113.0</guid>
-    <description><![CDATA[### Minor Changes
-
-- Treat pure CommonJS exports and `require` of pure modules as side-effect free. (by @hai-x in #21937)
-
-- Add `compilation.hooks.chunkHashDependencies` for chunks naming other chunks. (by @alexander-akait in #22810)
-
-- Add a `sourceTest` condition to `use` items; match `/g` regexps reliably. (by @xiaoxiaojx in #23029)
-
-- Add optional SVG minification and preserve XML values and HTML style boundaries. (by @alexander-akait in #22692)
-
-- Allow `usedExports` and `mangleExports` with `cacheUnaffected`. (by @alexander-akait in #23337)
-
-- Add an `updateManifest` HMR hook so plugins add their own hot update data. (by @alexander-akait in #23008)
-
-- Add a `transport` hook to `webpack.hmr.LazyCompilationPlugin`, so a development server can serve the lazy compilation backend from its own server, and pass the options it settles on to a custom backend, which can bring its own client. (by @alexander-akait in #23435)
-
-- Restore deep import paths Module Federation loads and expose it
-
-... (truncated)]]></description>
-    <pubDate>Thu, 19 Nov 2026 21:33:45 GMT</pubDate>
-  </item>
-  <item>
-    <title>[remix-run/remix] ui v0.14.0 (ui@0.14.0)</title>
-    <link>https://github.com/remix-run/remix/releases/tag/ui%400.14.0</link>
-    <guid isPermaLink="true">https://github.com/remix-run/remix/releases/tag/ui%400.14.0</guid>
-    <description><![CDATA[### Minor Changes
-
-- BREAKING CHANGE: The `animateExit` mixin now starts animations synchronously in `beforeRemove` instead of deferring them to a microtask. This allows `animateLayout` to measure the updated layout when exiting elements are taken out of normal flow. (#12220)
-
- This is unlikely to be a breaking change for most consumers. Custom mixins used alongside `animateExit` may be affected if they inspect computed styles or call `getAnimations` in `beforeRemove` and rely on the exit animation starting later.
-
-- `animateEntrance` and `animateExit` mixins now support per-property timing and compositing overrides via the `transition` option. (#12220)
-
-- Validate native controls with a shared form schema using `@remix-run/ui/form`. `form.Context` supplies field bindings, and `root`, `control`, `label`, and `error` mixins provide native constraints, validation feedback, and accessible associations. Failed submissions restore values and display errors. Applications own the markup, and 
-
-... (truncated)]]></description>
-    <pubDate>Thu, 19 Nov 2026 03:06:15 GMT</pubDate>
-  </item>
-  <item>
-    <title>[podman-desktop/podman-desktop] v1.31.0</title>
-    <link>https://github.com/podman-desktop/podman-desktop/releases/tag/v1.31.0</link>
-    <guid isPermaLink="true">https://github.com/podman-desktop/podman-desktop/releases/tag/v1.31.0</guid>
-    <description><![CDATA[## What's Changed
-* refactor(renderer): store VolumeInfoUI instead of VolumeListInfo by @vzhukovs in 
-* chore(ui): fix capitalization of bundled extensions by @cdrage in 
-* chore: 📢 Bump version to 1.31.0 by @podman-desktop-bot in 
-* chore(test): ssh connection broken after svelte 5 migration by @cbr7 in 
-* chore(test): increase some timeouts to help with system lag by @cbr7 in 
-* chore: use ButtonRow in containers components, dashboard, dialog, feedback, kube, and network by @SoniaSandler in 
-* chore: use ButtonRow in image components by @SoniaSandler in 
-* chore(deps-dev): bump typedoc-plugin-markdown from 4.13.0 to 4.13.1 in the typedoc group by @dependabot[bot] in 
-* chore(deps-dev): bump svelte from 5.57.0 to 5.57.1 by @dependabot[bot] in 
-* chore(deps): bump electron from 44.4.2 to 44.4.3 by @dependabot[bot] in 
-* chore(deps): bump eslint from 10.10.0 to 10.11.0 in the eslint group across 1 directory by @dependabot[bot] in 
-* chore(deps-dev): bump @types/node from 24
-
-... (truncated)]]></description>
-    <pubDate>Wed, 18 Nov 2026 23:51:18 GMT</pubDate>
-  </item>
-  <item>
-    <title>[Comfy-Org/ComfyUI] v0.46.0</title>
-    <link>https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.46.0</link>
-    <guid isPermaLink="true">https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.46.0</guid>
-    <description><![CDATA[## What's Changed
-* [Partner Nodes] feat(LTX): add AlphaGen, SDR to HDR, Reframe and Upscale nodes by @bigcat88 in 
-* [Partner Nodes] feat(MiniMax): add MiniMax H3 Image node by @bigcat88 in 
-* Update workflow templates to v0.11.106 by @comfyui-wiki in 
-* Fix for some workflows not working properly. by @comfyanonymous in 
-* Conform Concatenate Video clips to the first clip's frame rate and audio (FRONT-3775) by @jtydhr88 in 
-* [Partner Nodes] feat(Wan): move Wan nodes to Comfy Router by @bigcat88 in 
-* [Partner Nodes] feat(Krea): move Krea nodes to Comfy Router by @bigcat88 in 
-* [Partner Nodes] chore(ByteDance): drop the Seedance 2.5 4k enterprise-only wording by @bigcat88 in 
-* Bump comfyui-frontend-package to 1.59.1 by @comfy-pr-bot in 
-* Remove directml support. by @comfyanonymous in 
-* [Partner Nodes] feat(Gemini-LLM): add Hydrogen/Argon and Carbon models by @bigcat88 in 
-* Update workflow templates to v0.11.107 by @comfyui-wiki in 
-* Support saving single channel PNG
-
-... (truncated)]]></description>
-    <pubDate>Wed, 18 Nov 2026 22:55:32 GMT</pubDate>
-  </item>
-  <item>
-    <title>[fastapi/fastapi] 0.165.0</title>
-    <link>https://github.com/fastapi/fastapi/releases/tag/0.165.0</link>
-    <guid isPermaLink="true">https://github.com/fastapi/fastapi/releases/tag/0.165.0</guid>
-    <description><![CDATA[> FastAPI includes an official skill that helps coding agents use new features and recommended patterns for your installed version. Install it with `uvx library-skills` in your project. See Develop with AI.
-
-### Features
-
-* ✨ Add configurable form parsing limits. PR #16784 by @tiangolo.]]></description>
-    <pubDate>Wed, 18 Nov 2026 19:14:20 GMT</pubDate>
-  </item>
-  <item>
-    <title>[lambdalisue/cclens] v0.5.0</title>
-    <link>https://github.com/lambdalisue/cclens/releases/tag/v0.5.0</link>
-    <guid isPermaLink="true">https://github.com/lambdalisue/cclens/releases/tag/v0.5.0</guid>
-    <description><![CDATA[## What's Changed
-* feat: measure which model subagents ran on and who chose it by @lambdalisue in 
-* fix(config): skip a project .claude that is the global config root by @lambdalisue in 
-* feat: measure hooks by their trigger and add the hooks view by @lambdalisue in 
-* feat: measure rule loads to flag never-firing and always-loaded rules by @lambdalisue in 
-* feat: detect failing-check loops and sandbox friction by @lambdalisue in 
-* feat: decompose the always-on residual from the recorded request shape by @lambdalisue in 
-* feat: measure prompt-cache efficiency and attribute cache breaks to surfaces by @lambdalisue in 
-* feat: compare friction before and after a config change by @lambdalisue in 
-
-
-**Full Changelog**:]]></description>
-    <pubDate>Wed, 18 Nov 2026 11:10:39 GMT</pubDate>
   </item>
 </channel>
 </rss>
