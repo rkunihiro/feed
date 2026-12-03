@@ -5,34 +5,154 @@
   <link>https://github.rkunihiro.dev/</link>
   <description>Recent releases from repositories starred by rkunihiro</description>
   <language>ja</language>
-  <lastBuildDate>Wed, 02 Dec 2026 22:01:46 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 22:02:01 GMT</lastBuildDate>
   <atom:link href="https://github.rkunihiro.dev/feed/github-stars-release.xml" rel="self" type="application/rss+xml" />
   <item>
-    <title>[arktypeio/arktype] ArkType 3.0.0 (arktype@3.0.0)</title>
-    <link>https://github.com/arktypeio/arktype/releases/tag/arktype%403.0.0</link>
-    <guid isPermaLink="true">https://github.com/arktypeio/arktype/releases/tag/arktype%403.0.0</guid>
-    <description><![CDATA[TypeScript's smallest, fastest validator. One prompt away.
-
-Read the full announcement: Announcing ArkType 3.0
-
-### Precompile with `@ark/aot`
-
-ArkType 3.0 compiles your existing `type` definitions into standalone plain JS at build time with zero runtime parser and zero `eval` or `new Function` (strict CSP and Cloudflare Workers ready). Dynamic `type` still runs with no build step.
-
-Default precompiled build vs Zod 4:
-
-- **15x faster validation** (median across 32 scenarios; #1 on public speed benchmarks at 658 vs Typia's 2,097 instructions/validation)
-- **21x smaller bundles** (`1.21 kB` vs `25.1 kB` gzipped on Valibot's login form, smaller than Valibot's `1.56 kB`; use `preset: "smallest"` for schema-heavy frontends)
-- **63x lighter startup** (`0.69M` vs `43.72M` CPU instructions on the login app)
-
-Supports Vite, esbuild, webpack, Rspack, Rolldown, Rollup, Bun, Next.js (Turbopack & webpack), plus Node and Bun runtime drivers. See the precompile docs.
-
-### Try it or migrate from Zod
+    <title>[googleapis/google-cloud-go] oracledatabase: v1.9.0 (oracledatabase/v1.9.0)</title>
+    <link>https://github.com/googleapis/google-cloud-go/releases/tag/oracledatabase/v1.9.0</link>
+    <guid isPermaLink="true">https://github.com/googleapis/google-cloud-go/releases/tag/oracledatabase/v1.9.0</guid>
+    <description><![CDATA[## 1.9.0 (2026-12-03)
 
 
+### Features
+
+* Update API sources and regenerate (#21069) (fa8f493)]]></description>
+    <pubDate>Thu, 03 Dec 2026 22:01:51 GMT</pubDate>
+  </item>
+  <item>
+    <title>[cloudflare/workers-sdk] @cloudflare/autoconfig@0.16.0</title>
+    <link>https://github.com/cloudflare/workers-sdk/releases/tag/%40cloudflare/autoconfig%400.16.0</link>
+    <guid isPermaLink="true">https://github.com/cloudflare/workers-sdk/releases/tag/%40cloudflare/autoconfig%400.16.0</guid>
+    <description><![CDATA[### Minor Changes
+
+- #17314 `b5d6e21` Thanks @petebacondarwin! - Remove the experimental `cf:build` script override
+
+ Autoconfig no longer selects `cf:build` for Next.js projects. OpenNext applications that want to use `cf` should migrate to vinext. Wrangler's OpenNext support and the existing Next.js static export path are unchanged.
+
+- #16054 `c99d3ee` Thanks @minwookshin! - Pre-approve esbuild and workerd builds when autoconfig installs dependencies with pnpm
+
+ Autoconfig updates the nearest pnpm workspace after setup confirmation, before installation. Existing build decisions remain unchanged, and dry runs do not write build approvals.
+
+### Patch Changes
+
+- #17298 `dbcb8c2` Thanks @edmundhung! - Stop listing an existing `cloudflare.config.ts` as a file to create in the setup summary
+
+ On cf, the summary said it would create `cloudflare.config.ts` and showed generated defaults, even when the project already had one, such as one written by `cf migrate`. Setup keeps that file, so the 
 
 ... (truncated)]]></description>
-    <pubDate>Wed, 02 Dec 2026 21:39:08 GMT</pubDate>
+    <pubDate>Thu, 03 Dec 2026 20:06:23 GMT</pubDate>
+  </item>
+  <item>
+    <title>[bluesky-social/atproto] @atproto-labs/fetch-node@0.6.0</title>
+    <link>https://github.com/bluesky-social/atproto/releases/tag/%40atproto-labs/fetch-node%400.6.0</link>
+    <guid isPermaLink="true">https://github.com/bluesky-social/atproto/releases/tag/%40atproto-labs/fetch-node%400.6.0</guid>
+    <description><![CDATA[### Minor Changes
+
+- #6060 `a058087` Thanks @matthieusieben! - Resolve hostnames with a `dns.Resolver` by default, instead of `dns.lookup`. `dns.lookup` runs on libuv's threadpool and cannot be cancelled, so a few hosts whose nameservers don't answer could stall every other DNS lookup, file read or hash in the process. The new `createResolverLookup` lookup does not use the threadpool and gives up after a 2-second timeout per query (2 tries). It does not read `/etc/hosts` or apply search domains.
+ 
+ `createSafeFetch` (formerly `safeFetchWrap`) and `createUnicastFetch` (formerly `unicastFetchWrap`) now use this lookup unless you pass a `lookup` option. To keep using the system resolver, pass `lookup: createLimitedLookup`, which runs one `dns.lookup` call at a time so that it cannot take every threadpool thread, or `lookup: dns.lookup`. When private IPs are allowed (`allowPrivateIps: true`, the default when `ssrfProtection` is `false`), `createSafeFetch` still defaults to `dns.lookup`, so
+
+... (truncated)]]></description>
+    <pubDate>Thu, 03 Dec 2026 19:13:47 GMT</pubDate>
+  </item>
+  <item>
+    <title>[coreos/go-oidc] v3.22.0</title>
+    <link>https://github.com/coreos/go-oidc/releases/tag/v3.22.0</link>
+    <guid isPermaLink="true">https://github.com/coreos/go-oidc/releases/tag/v3.22.0</guid>
+    <description><![CDATA[## What's Changed
+* Support ML-DSA signing algorithms by @Hayden-IO in 
+* oidc: update various CI checks by @ericchiang in 
+
+## New Contributors
+* @Hayden-IO made their first contribution in 
+
+**Full Changelog**:]]></description>
+    <pubDate>Thu, 03 Dec 2026 17:44:17 GMT</pubDate>
+  </item>
+  <item>
+    <title>[vercel-labs/scriptc] v0.5.0</title>
+    <link>https://github.com/vercel-labs/scriptc/releases/tag/v0.5.0</link>
+    <guid isPermaLink="true">https://github.com/vercel-labs/scriptc/releases/tag/v0.5.0</guid>
+    <description><![CDATA[## 0.5.0
+
+### Highlights
+
+- **Strict mode:** `--strict` fails the build on every untyped or `any` value and dynamic-tier fallback anywhere, every conversion that copies, every SC61xx performance hint and every Node island, with an explicit per-line `// scriptc-allow <code>` escape.
+- **Node.js parity:** the global `WebSocket` client, `CompressionStream`/`DecompressionStream`, `Intl.ListFormat`, `fs.Utf8Stream` and `fs.openAsBlob`, the crypto DH and X448 key surfaces with ML-KEM encapsulation, TLS session tickets and certificate revocation lists, async-iterable HTTP and HTTP/2 streams with ALTSVC and ORIGIN frames, `module.stripTypeScriptTypes`, and Node islands on Windows x64.
+- **TypeScript:** legacy class, method, property and parameter decorators lower, generic function values instantiated with the enclosing type parameters compile, and mapped sources compile under `--strict`.
+- **Faster builds:** cold release builds compile faster in the LLVM backend, unchanged compile partitions s
+
+... (truncated)]]></description>
+    <pubDate>Thu, 03 Dec 2026 16:31:25 GMT</pubDate>
+  </item>
+  <item>
+    <title>[bluesky-social/social-app] v1.139.0 (1.139.0)</title>
+    <link>https://github.com/bluesky-social/social-app/releases/tag/1.139.0</link>
+    <guid isPermaLink="true">https://github.com/bluesky-social/social-app/releases/tag/1.139.0</guid>
+    <description><![CDATA[## What's Changed
+* Add pluralization for languages that need it, such as esperanto by @estrattonbailey in 
+* [APP-4012] Fix Firefox exiting video fullscreen right after entering it by @mozzius in 
+* Add recommendation feedback to Atmosphere Discover and Explore by @estrattonbailey in 
+* Migrate Expo media library API by @mozzius in 
+* Migrate Expo file system API by @mozzius in 
+* Remove expo-media-library patch by @mozzius in 
+* [APP-3492] Backport react-native#59776 for the addViewAt "already has a parent" crash by @mozzius in 
+* Update Atmosphere metrics and photo app handoff by @estrattonbailey in 
+* [APP-3542] Virtualize the web List by @mozzius in 
+* [APP-3543] Compile the web List with React Compiler by @mozzius in 
+* [APP-3544] Keep find-in-page working in the virtualized web List by @mozzius in 
+* Fix the missing zoom transition on the alt text sheet by @mozzius in 
+* [APP-3190] Remove legacy image compression path by @mozzius in 
+* [APP-4049] Clear leftover com
+
+... (truncated)]]></description>
+    <pubDate>Thu, 03 Dec 2026 12:45:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>[esm-dev/esm.sh] Server v140_4 (v140_4)</title>
+    <link>https://github.com/esm-dev/esm.sh/releases/tag/v140_4</link>
+    <guid isPermaLink="true">https://github.com/esm-dev/esm.sh/releases/tag/v140_4</guid>
+    <description><![CDATA[* Fix relative module worker URLs so MapLibre GL can load its worker. (#1518)
+* Keep package exports such as `langsmith/client` and `langsmith/client.mjs` distinct when they resolve to different files. (#1519)
+* Purge idle npm packages when disk space is low. Packages in use by running builds are kept. (#1522)]]></description>
+    <pubDate>Thu, 03 Dec 2026 05:42:54 GMT</pubDate>
+  </item>
+  <item>
+    <title>[semgrep/semgrep] Release v1.188.0 (v1.188.0)</title>
+    <link>https://github.com/semgrep/semgrep/releases/tag/v1.188.0</link>
+    <guid isPermaLink="true">https://github.com/semgrep/semgrep/releases/tag/v1.188.0</guid>
+    <description><![CDATA[## 1.188.0 - 2026-12-02
+
+### ### Changed
+
+- The `--x-parmap` flag, which selects process-based parallelism instead of the default multicore parallelism, is deprecated and will be removed soon. Semgrep now prints a warning when it is used. (deprecate-x-parmap)
+- In patterns, `$...X` inside an array, list or tuple literal (e.g. `[1, $...REST]`) now binds the remaining elements, as it already does among call arguments: the binding can be reused (`[$...A, 3, $...A]`) and interpolated in messages and fixes, and `metavariable-pattern` can search it with `language: generic` (as for `foo($...ARGS)`). Previously `$...X` there was read as a plain identifier and matched nothing. `...` inside a list or tuple pattern (e.g. OCaml `[1; ...; 9]`, Scala `case (1, ..., 9) =>`) now stands for any number of elements instead of exactly one. (list-metavar-ellipsis-and-dots)
+- Rule paths.include and paths.exclude patterns containing a non-trailing slash (such as 'a/b') now match relative to the project root.
+
+... (truncated)]]></description>
+    <pubDate>Wed, 02 Dec 2026 23:44:24 GMT</pubDate>
+  </item>
+  <item>
+    <title>[aardappel/goose] Goose v2026.5 (v2026.5)</title>
+    <link>https://github.com/aardappel/goose/releases/tag/v2026.5</link>
+    <guid isPermaLink="true">https://github.com/aardappel/goose/releases/tag/v2026.5</guid>
+    <description><![CDATA[Prebuilt compilers with the blessed packages (gfx, audio, ui, physics) compiled in. Unpack anywhere and put the directory on PATH; see "Install a release" in README.md for what each platform needs besides, and for checking a download against SHA256SUMS.
+
+
+## What's Changed
+* Cap formatter indentation for deeply nested input by @ChrisX101010 in 
+* Add trim for slice_pool<u8>, returning free spans to the OS by @johmaru in 
+* Add shared library build mode by @ChrisX101010 in 
+* Fix indefinite hang on std next_pow2, increase its performance, and expand its tests. by @Roadbobek in 
+* Add comparator block overload to std binary_search. by @Roadbobek in 
+* Fix unreachable break in TypeCheck::NoteBreak, record hasbreak flag in NoteBreak only when reachable. by @Roadbobek in 
+* Goose LSP: Reject renames that change resolved bindings by @elcharitas in 
+* Add src_file and src_line, the source location of a call by @Macho0x in 
+* Feature/numeric seperators by @MPALONDON in 
+* Reject bases outside 
+
+... (truncated)]]></description>
+    <pubDate>Wed, 02 Dec 2026 22:38:39 GMT</pubDate>
   </item>
   <item>
     <title>[OpenHands/OpenHands] v1.48.0</title>
@@ -338,27 +458,6 @@ This release fixes several request-validation and adapter edge cases (nullish UR
     <guid isPermaLink="true">https://github.com/denoland/rusty_v8/releases/tag/v158.0.0</guid>
     <description><![CDATA[No release notes provided.]]></description>
     <pubDate>Tue, 01 Dec 2026 12:39:19 GMT</pubDate>
-  </item>
-  <item>
-    <title>[cloudflare/workers-sdk] wrangler@4.170.0</title>
-    <link>https://github.com/cloudflare/workers-sdk/releases/tag/wrangler%404.170.0</link>
-    <guid isPermaLink="true">https://github.com/cloudflare/workers-sdk/releases/tag/wrangler%404.170.0</guid>
-    <description><![CDATA[### Minor Changes
-
-- #16678 `7d57524` Thanks @mglewis! - Add local development support for `/cdn-cgi/image/` URL transformations
-
- When `images.url_transformations` (or `images.urlTransformations` in `cloudflare.config.ts`) is enabled, Miniflare now handles `/cdn-cgi/image/<options>/<source>` requests locally before they reach your Worker. Requests return a 404 when URL transformations aren't enabled for the Worker, and a 403 when the source image isn't allowed by `allowed_origins`. Transforms use the same low-fidelity Sharp-backed mock as `cf.image` fetches, so only resize, rotate, format conversion and a small set of options are applied.
-
- This is a change in behaviour: previously `/cdn-cgi/image/` requests were passed through to the Worker during local development.
-
- Requests made through `SELF` in `@cloudflare/vitest-plugin` bypass Miniflare's routing and are not intercepted.
-
-- #17266 `b9bb1b0` Thanks @dependabot! - Support Analog 3 in `wrangler setup`
-
- Configure Analog’s standal
-
-... (truncated)]]></description>
-    <pubDate>Tue, 01 Dec 2026 12:04:17 GMT</pubDate>
   </item>
   <item>
     <title>[uxfront-com/styleframe] @styleframe/theme@4.0.0</title>
@@ -940,184 +1039,6 @@ See for more information.
 
 ... (truncated)]]></description>
     <pubDate>Wed, 25 Nov 2026 11:44:56 GMT</pubDate>
-  </item>
-  <item>
-    <title>[inokawa/virtua] 0.56.0</title>
-    <link>https://github.com/inokawa/virtua/releases/tag/0.56.0</link>
-    <guid isPermaLink="true">https://github.com/inokawa/virtua/releases/tag/0.56.0</guid>
-    <description><![CDATA[## BREAKING CHANGES
-- Dropped support for Solid v1
- - `ref?: VirtualizerHandle | ((handle?: VirtualizerHandle) => void)` -> `ref?: VirtualizerHandle`
- - `as?: ValidComponent` -> `as?: keyof JSX.IntrinsicElements | CustomContainerComponent`
- - `item?: ValidComponent` -> `item?: keyof JSX.IntrinsicElements | CustomItemComponent`
-
-## What's Changed
-* Migrate to Solid 2 by @inokawa in 
-
-
-**Full Changelog**:]]></description>
-    <pubDate>Wed, 25 Nov 2026 09:51:04 GMT</pubDate>
-  </item>
-  <item>
-    <title>[aaif-goose/goose] v1.61.0</title>
-    <link>https://github.com/aaif-goose/goose/releases/tag/v1.61.0</link>
-    <guid isPermaLink="true">https://github.com/aaif-goose/goose/releases/tag/v1.61.0</guid>
-    <description><![CDATA[## ✨ Features
-
-- Show the provider before the model on the model button #13491
-- Gemini 4 Neon added to the model catalog #13684
-- Treat all headers as secret in mcpServers configs over ACP #13435
-- MCP extension operation for goose-agent #13620
-- Import MCP's server.json format into goose config #11934
-- Compaction operation for goose-agent #13575
-- llmman declarative Ollama-compatible provider #11974
-- amazee.ai declarative provider #12873
-
-## 🐛 Bug Fixes
-
-- End TTFT when the first text, thinking or tool call starts #13780
-- Make providers/inventory/refresh wait for the refresh, drop refresh field from config responses #13740
-- Update Identifier help text to fit all session subcommands #13741
-- Reject non-image attachments when connected to an external backend #13607
-- Time out stalled Databricks OAuth token requests #13710
-- Resolve Ollama Cloud model context window from the daemon #13152
-- Update FriendliAI provider name, description, and docs link #13412
-- Enable the sigstore cry
-
-... (truncated)]]></description>
-    <pubDate>Wed, 25 Nov 2026 03:31:49 GMT</pubDate>
-  </item>
-  <item>
-    <title>[semgrep/semgrep] Release v1.187.0 (v1.187.0)</title>
-    <link>https://github.com/semgrep/semgrep/releases/tag/v1.187.0</link>
-    <guid isPermaLink="true">https://github.com/semgrep/semgrep/releases/tag/v1.187.0</guid>
-    <description><![CDATA[## 1.187.0 - 2026-11-24
-
-### ### Changed
-
-- Reduce scheduling overhead when scanning many small files by assigning files to worker domains in small batches. (chunk-target-dispatch)
-- Improved scan performance for taint rules. (dataflow-fixpoint-equality)
-- File prefilters can answer case-sensitive needle predicates from a per-target prefilter carried by the extended target, keeping their default evaluation behavior otherwise. (prefilter-needle-index)
-- Improved prefilter generation for patterns comprising regex which use character classes to achieve case-insensitivity, e.g., `[fF][oO][oO]`. (regexp-case-class-prefilter)
-- Reduce scan startup overhead by skipping prefilter work that no rule needs and stopping project-wide checks once all required conditions have been found. (skip-idle-startup-work)
-
-### ### Fixed
-
-- Fixed unnecessary directory I/O, introduced in 1.164.0, when scanning only explicitly listed files. (CODE-10318)]]></description>
-    <pubDate>Tue, 24 Nov 2026 21:39:31 GMT</pubDate>
-  </item>
-  <item>
-    <title>[usebruno/bruno] v4.4.0</title>
-    <link>https://github.com/usebruno/bruno/releases/tag/v4.4.0</link>
-    <guid isPermaLink="true">https://github.com/usebruno/bruno/releases/tag/v4.4.0</guid>
-    <description><![CDATA[# Changelog
-
-### Features
-- feat(export): YAML export functionality with save dialog by @naman-bruno in #9831
-- feat(grpc): enhance URL parsing for loopback addresses by @sanish-bruno in #9769
-- feat(openapi): CLI changes for openapi for setting up authentication and request name source by @sachin-bruno in #9702
-- feat(openapi): Openapi import/sync for setting authentication at collection level and choosing request name source by @sachin-bruno in #9701
-- feat: OpenAPI sync with preserve values by @sachin-bruno in #9664
-- feat(openapi-sync): connect a collection to a spec in the workspace by @sundram-bruno in #9639
-- feat(import): enhance script translation reporting and measurement by @sanish-bruno in #9733
-- feat(api-spec): spec row context menu with generate, reveal, remove and delete by @sundram-bruno in #9309
-- feat: Move writeCollection method to io package. by @morsh-bruno in #9718
-- feat(bruno-js): add jsdoc annotations to Script APIs by @morsh-bruno in #9725
-- feat
-
-... (truncated)]]></description>
-    <pubDate>Tue, 24 Nov 2026 17:37:49 GMT</pubDate>
-  </item>
-  <item>
-    <title>[nanaism/yomiyasu] v3.4.0</title>
-    <link>https://github.com/nanaism/yomiyasu/releases/tag/v3.4.0</link>
-    <guid isPermaLink="true">https://github.com/nanaism/yomiyasu/releases/tag/v3.4.0</guid>
-    <description><![CDATA[yomiyasu v3.4.0 を公開しました。
-スライドの見出しに読点を残さないようにし、推敲の前と後を比べる diff の誤った候補を減らして、話題ごとの入れ替わりを見直しの候補に足したバージョンです。
-
-## 背景と課題
-
-スライドの見出しに読点があると読む気がなくなる、という声がありました。3.3.0 までの lint が見出しで候補に出していたのは、間を作るだけの読点（文頭の「だから」や長い時の句、短い主題のすぐあとのもの）でした。3.3.0 で推敲したスライドにも見出しの読点が残ることがありました。
-
-diff にも直すべき所がありました。3.3.0 で足した入れ子の主語の入れ替わりの候補は、「AすることとBすることを〜」の2つの節の順を入れ替えただけの推敲（意味は同じ）にも出ていました。また、AnIT さんの nihongo の v3.0.0 までのリリースと Issue 2・6 を読んで同じ形を試すと、4つの誤りと見落としが見つかりました。午後3時を15時と書き直しただけの推敲を数値の変化に数える、▲3% が 3% になった推敲を拾わない、一部を伏せた番号の「-」を負の符号に読む、話題ごとの担当の入れ替わりを拾わない、の4つです。
-
-## v3.4.0 で変わったこと
-
-- `--doc-type slides` の `#` で始まる見出し（文書の題を除く）の読点を、カギ括弧や引用符の中と数字の区切りのほかは全部 lint の候補に出し、推敲の手順でも見出しに読点を残さないようにしました。並べた語は「・」でつなぎ、条件や逆接は語を残して読点だけを外すか、語順を変えます。依頼で見出しの形が決まっているときは、その形を保ちます。
-- diff は入れ子の主語の入れ替わりを探すときに、節を並べた文を見なくなりました。
-- diff は午前・午後の時刻を24時制にそろえて比べ、▲と△を負の符号と読むようになりました。伏せた番号の「-」は符号と読まなくなりました。同じ時刻の午前と午後を入れ替えた推敲と、▲や△の符号が消えた推敲や付いた推敲は、意味が変わる恐れとして知らせます。
-- 「初日の受付は田中さん、二日目は鈴木さん」のような文で担当を入れ替えた推敲と、否定が別の話題へ移った推敲を、見直しの候補として出します（`--fail-on` には数えません）。
--
-
-... (truncated)]]></description>
-    <pubDate>Tue, 24 Nov 2026 11:36:08 GMT</pubDate>
-  </item>
-  <item>
-    <title>[ValveSoftware/Proton] Proton 11.0-3 (proton-11.0-3)</title>
-    <link>https://github.com/ValveSoftware/Proton/releases/tag/proton-11.0-3</link>
-    <guid isPermaLink="true">https://github.com/ValveSoftware/Proton/releases/tag/proton-11.0-3</guid>
-    <description><![CDATA[- Now playable:
- - Hero Plus
- - City Car Driving
- - Soul Land: Awakening World
- - Bloody Zombies
- - Welcome to Elderfield Demo
- - The Heroic Legend of America: Second Revolutionary War
- - Blair Witch VR
- - Cool People Club
- - The Eden of Grisaia
- - The Rabbit's Scroll
- - Elisa: The Innkeeper - Prequel
- - Korea. IL-2 Series
- - One Shot: Fading Memory
- - Impulse Response
- - 8Bit Fiesta - The Drinking Game
-- Improved controller support for Far Cry New Dawn, Binding of Isaac: Rebirth and Split/Second when Steam Input is used.
-- Fixed a controller hotplugging regression in Chrono Trigger.
-- Re-enabled Xalia for Deus Ex: Mankind Divided to improve controller support in launcher.
-- Improved Xalia support for Final Fantasy XI launcher to avoid breaking gamepad configuration.
-- Fixed Call of Duty: Modern Warfare 2 (2009) Safe Mode window popup not working with Xalia.
-- Fixed Seed of God displaying a non-fatal error on game launch.
-- Fixed RaceRoom Racing crashing when join
-
-... (truncated)]]></description>
-    <pubDate>Tue, 24 Nov 2026 06:22:02 GMT</pubDate>
-  </item>
-  <item>
-    <title>[typescript-eslint/typescript-eslint] v8.74.0</title>
-    <link>https://github.com/typescript-eslint/typescript-eslint/releases/tag/v8.74.0</link>
-    <guid isPermaLink="true">https://github.com/typescript-eslint/typescript-eslint/releases/tag/v8.74.0</guid>
-    <description><![CDATA[## 8.74.0 (2026-11-23)
-
-### 🚀 Features
-
-- **ast-spec:** tighten types of `MethodDefinition` (#13075)
-- **ast-spec:** tighten types of `Property` (#13074)
-- **eslint-plugin:** [adjacent-overload-signatures] add `ignoreAccessors` option (#13011)
-
-### 🩹 Fixes
-
-- **eslint-plugin:** [no-implied-eval] handle calls in a switch discriminant (#13126)
-- **eslint-plugin:** [no-unsafe-enum-assignment] ignore non-enum computed keys (#12968)
-- **eslint-plugin:** [consistent-generic-constructors] place annotation after ? and keep line comments out of type arguments (#13160)
-- **eslint-plugin:** [no-deprecated] report deprecated properties in union types (#13069)
-- **eslint-plugin:** [array-type] invalid autofix in readonly arrays (#13105)
-- **parser:** detect jsxPragma as null for the automatic JSX runtime (#13129)
-
-### ❤️ Thank You
-
-- Ankur Dubey
-- Evyatar Daud @StyleShit
-- Huangshuo Kuang @kkkhs
-- kuanghuangshuo
-- Maksim @maksimgm
-- StyleShit @StyleShit
-- Yohannes Desta @yohannesjoya
-
-See GitHub 
-
-... (truncated)]]></description>
-    <pubDate>Mon, 23 Nov 2026 17:04:20 GMT</pubDate>
   </item>
 </channel>
 </rss>
