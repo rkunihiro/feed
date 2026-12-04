@@ -5,19 +5,205 @@
   <link>https://github.rkunihiro.dev/</link>
   <description>Recent releases from repositories starred by rkunihiro</description>
   <language>ja</language>
-  <lastBuildDate>Thu, 03 Dec 2026 22:02:01 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 22:01:25 GMT</lastBuildDate>
   <atom:link href="https://github.rkunihiro.dev/feed/github-stars-release.xml" rel="self" type="application/rss+xml" />
   <item>
-    <title>[googleapis/google-cloud-go] oracledatabase: v1.9.0 (oracledatabase/v1.9.0)</title>
-    <link>https://github.com/googleapis/google-cloud-go/releases/tag/oracledatabase/v1.9.0</link>
-    <guid isPermaLink="true">https://github.com/googleapis/google-cloud-go/releases/tag/oracledatabase/v1.9.0</guid>
-    <description><![CDATA[## 1.9.0 (2026-12-03)
+    <title>[googleapis/google-cloud-go] bigtable: v1.59.0 (bigtable/v1.59.0)</title>
+    <link>https://github.com/googleapis/google-cloud-go/releases/tag/bigtable/v1.59.0</link>
+    <guid isPermaLink="true">https://github.com/googleapis/google-cloud-go/releases/tag/bigtable/v1.59.0</guid>
+    <description><![CDATA[## 1.59.0 (2026-12-04)
 
 
 ### Features
 
-* Update API sources and regenerate (#21069) (fa8f493)]]></description>
-    <pubDate>Thu, 03 Dec 2026 22:01:51 GMT</pubDate>
+* **bigtable:** Add classic-path fallback to accelerator daemon (#20598) (9b5aebf)
+* **bigtable:** Add session vRPC support for CheckAndMutateRow (#20763) (ff73329)
+* **bigtable:** Add session vRPC support for ReadModifyWriteRow (#20764) (e005421)
+* **bigtable:** Add support for per-scope session load for method scope (#20761) (7b44bc4)
+* **bigtable:** Add support for READ_WRITE session permission (#20762) (be3feab)
+* **bigtable:** Expose Metadata on PreparedStatement for 0-row queries (#20825) (719cfa3)
+* **bigtable:** Handle session load and unimplemented fallback in accelerator daemon (#20882) (b780840)
+* **bigtable:** SessionAwareScaleMonitor — size channel pool from live session count (#20278) (d4ffb33)
+* **bigtable:** Support multi-instance and per-RPC app profiles in accelerator daemon (#20881) (e933ba4)
+* Update API sources and regenerate (#20607) (395fc59)
+* Update API sources and regenerate (#20646) (4ad5d50)
+* Update API sources and reg
+
+... (truncated)]]></description>
+    <pubDate>Fri, 04 Dec 2026 21:33:14 GMT</pubDate>
+  </item>
+  <item>
+    <title>[theMackabu/ant] v17.1.b2627520.0</title>
+    <link>https://github.com/theMackabu/ant/releases/tag/v17.1.b2627520.0</link>
+    <guid isPermaLink="true">https://github.com/theMackabu/ant/releases/tag/v17.1.b2627520.0</guid>
+    <description><![CDATA[Ant 17.1 replaces the `Intl` stub with ECMA-402 on ICU4X, with English locale data built in. `for await`, async generators, and `using` declarations now follow the spec and run faster, and a RegExp without the `u` flag matches UTF-16 code units.
+
+This release also adds backpressure to `Transform` and zlib streams, cuts compile time and memory for large bundles, and fixes JIT crashes in functions with more than 1 MB of machine code.
+
+#### Breaking changes and upgrade notes
+
+- **`Intl` supports English only:**
+ - Other locales resolve to `en-US`, and `supportedLocalesOf` returns only English tags.
+ - Only the `gregory` and `iso8601` calendars are supported. A request for another calendar reports `gregory`.
+ - `toLocaleString` on Number, BigInt, Date, String, Array, and Temporal values, and `localeCompare`, go through `Intl` when you pass locales or options.
+ - A build without `-Dintl` has no `Intl` global and ignores locale arguments.
+- **A RegExp without the `u` or `v` flag m
+
+... (truncated)]]></description>
+    <pubDate>Fri, 04 Dec 2026 21:21:34 GMT</pubDate>
+  </item>
+  <item>
+    <title>[aws/aws-sdk-go-v2] Release (2026-12-04) (release-2026-12-04)</title>
+    <link>https://github.com/aws/aws-sdk-go-v2/releases/tag/release-2026-12-04</link>
+    <guid isPermaLink="true">https://github.com/aws/aws-sdk-go-v2/releases/tag/release-2026-12-04</guid>
+    <description><![CDATA[## Module Highlights
+* `github.com/aws/aws-sdk-go-v2/service/appfabric`: [v1.29.0](service/appfabric/CHANGELOG.md#v1290-2026-12-04)
+ * **Feature**: Documentation update release for AWS service
+* `github.com/aws/aws-sdk-go-v2/service/connect`: [v1.220.2](service/connect/CHANGELOG.md#v12202-2026-12-04)
+ * **Documentation**: Updating workspace visibility in docs for end customer workspace launch
+* `github.com/aws/aws-sdk-go-v2/service/connecthealth`: [v1.16.4](service/connecthealth/CHANGELOG.md#v1164-2026-12-04)
+ * **Documentation**: Documentation update for EncounterContext.unstructuredContext. The description now covers its two uses, background context the service uses to generate the clinical documentation after the session, and the optional periodontal exam setup block for real-time periodontal chart events (preview).
+* `github.com/aws/aws-sdk-go-v2/service/customerprofiles`: [v1.77.0](service/customerprofiles/CHANGELOG.md#v1770-2026-12-04)
+ * **Feature**: Amazon Connect Customer Prof
+
+... (truncated)]]></description>
+    <pubDate>Fri, 04 Dec 2026 19:41:16 GMT</pubDate>
+  </item>
+  <item>
+    <title>[aws/aws-sdk-js-v3] v3.1185.0</title>
+    <link>https://github.com/aws/aws-sdk-js-v3/releases/tag/v3.1185.0</link>
+    <guid isPermaLink="true">https://github.com/aws/aws-sdk-js-v3/releases/tag/v3.1185.0</guid>
+    <description><![CDATA[#### 3.1185.0(2026-12-04)
+
+##### Chores
+
+* **codegen:** sync for credential invalidation retry and imds (#8459) (4230a51b)
+
+##### Documentation Changes
+
+* **client-connect:** Updating workspace visibility in docs for end customer workspace launch (e4de0d13)
+* **client-connecthealth:** Documentation update for EncounterContext.unstructuredContext. The description now covers its two uses, background context the service uses to generate the clinical documentation after the session, and the optional periodontal exam setup block for real-time periodontal chart events (preview). (b6d18a24)
+
+##### New Features
+
+* **clients:** update client endpoints as of 2026-12-04 (fefa6e8e)
+* **client-customer-profiles:** Amazon Connect Customer Profiles now supports domain replication for Amazon Connect Global Resiliency. Use CreateDomainReplicaDefinition, GetDomainReplicaDefinition, UpdateDomainReplicaDefinition, and ListDomainReplicaDefinitions to replicate a domain's configuration to the paired Region.
+
+... (truncated)]]></description>
+    <pubDate>Fri, 04 Dec 2026 19:41:04 GMT</pubDate>
+  </item>
+  <item>
+    <title>[aaif-goose/goose] v1.62.0</title>
+    <link>https://github.com/aaif-goose/goose/releases/tag/v1.62.0</link>
+    <guid isPermaLink="true">https://github.com/aaif-goose/goose/releases/tag/v1.62.0</guid>
+    <description><![CDATA[No release notes provided.]]></description>
+    <pubDate>Fri, 04 Dec 2026 18:39:36 GMT</pubDate>
+  </item>
+  <item>
+    <title>[pnpm/pnpm] pnpm 12.27 (v12.27.0)</title>
+    <link>https://github.com/pnpm/pnpm/releases/tag/v12.27.0</link>
+    <guid isPermaLink="true">https://github.com/pnpm/pnpm/releases/tag/v12.27.0</guid>
+    <description><![CDATA[This release adds the `gh-release:` protocol, which installs command-line tools from any GitHub repository's releases. It also installs more `aqua:` tool formats and gives Windows commands an `.exe` that Cargo and rustc can run. The release carries a security fix in the node-gyp bundled with pnpm.
+
+### Minor Changes
+
+- Added the `gh-release:` protocol. It installs a command-line tool from the assets of a GitHub repository's releases, for a tool the aqua registry has no entry for, such as `pnpm add my-tool@gh-release:owner/repo`.
+
+ The new `ghReleaseTools` setting names the release asset and the commands of a `gh-release:` tool when pnpm cannot pick them from the asset names, such as when a release has several assets for one platform.
+
+- `pnpm add aqua:<owner>/<repo>` now installs tools released as a gzip-compressed program, such as `aqua:tamasfe/taplo`, and tools released as `.tar.xz` archives, such as `aqua:watchexec/cargo-watch`.
+
+- On Windows, `pnpm install` now adds `<com
+
+... (truncated)]]></description>
+    <pubDate>Fri, 04 Dec 2026 14:07:33 GMT</pubDate>
+  </item>
+  <item>
+    <title>[sveltejs/kit] @sveltejs/kit@3.5.0</title>
+    <link>https://github.com/sveltejs/kit/releases/tag/%40sveltejs/kit%403.5.0</link>
+    <guid isPermaLink="true">https://github.com/sveltejs/kit/releases/tag/%40sveltejs/kit%403.5.0</guid>
+    <description><![CDATA[### Minor Changes
+
+- feat: support TypeScript 7.1+ and `tsrs` for generating types and validating `tsconfig.json` (#17728)
+
+### Patch Changes
+
+- fix: include a statically imported chunk and its CSS in a page's preloads when another import reaches it dynamically first (#17347)
+
+- fix: stop the false `window.fetch` warning in Firefox when awaiting a remote function in `load` (#17867)
+
+- chore: bump `devalue` to 6.0.4 (#17869)]]></description>
+    <pubDate>Fri, 04 Dec 2026 13:06:02 GMT</pubDate>
+  </item>
+  <item>
+    <title>[open-circle/valibot] v1.4.0 (i18n) (v1.4.0-i18n)</title>
+    <link>https://github.com/open-circle/valibot/releases/tag/v1.4.0-i18n</link>
+    <guid isPermaLink="true">https://github.com/open-circle/valibot/releases/tag/v1.4.0-i18n</guid>
+    <description><![CDATA[Many thanks to @MaxFreedomPollard, @MilindChatrabhuji, @yslpn and @aleksanderd for contributing to this release.
+
+- Add translations for `partialCheckAsync`, `rawCheckAsync` and `rawTransformAsync` actions (pull request #1645)
+- Add translations for `trimmed` and `nonTrimmed` actions (pull request #1761)
+- Change Valibot peer dependency and generated JSR imports to v1.6.0
+- Change `exports` of `package.json` to use a subpath pattern for each language to reduce its size and improve the module resolution time (pull request #1770)]]></description>
+    <pubDate>Fri, 04 Dec 2026 07:19:31 GMT</pubDate>
+  </item>
+  <item>
+    <title>[remix-run/remix] ui v0.15.0 (ui@0.15.0)</title>
+    <link>https://github.com/remix-run/remix/releases/tag/ui%400.15.0</link>
+    <guid isPermaLink="true">https://github.com/remix-run/remix/releases/tag/ui%400.15.0</guid>
+    <description><![CDATA[### Minor Changes
+
+- BREAKING CHANGE: Popovers, menus, selects, and comboboxes now render ordinary DOM elements instead of native top-layer popovers. Use the matching Portal component to escape clipping ancestors, and wrap each popup surface in its matching context component, as shown below. The context is required for inline rendering too. (#12170)
+
+ Replace `:popover-open` styles with `[data-state="open"]`. Use `[data-open]` for styles that should remain during exit animations. Native `beforetoggle` and `toggle` events no longer fire.
+
+ Place the surface context inside the Portal. Omit the Portal when the surface can remain inline.
+
+ Popovers:
+
+ ```diff
+ import * as popover from '@remix-run/ui/popover'
+
+ <popover.Context>
+ <button mix={popover.anchor({ placement: 'bottom-start' })}>Open popover</button>
+ - <div mix={popover.surface({ open, onHide })}>Content</div>
+ + <popover.Portal>
+ + <popover.SurfaceContext>
+ + <div mix={popover.surface({ open, onHide })}>Content</div>
+ + </popove
+
+... (truncated)]]></description>
+    <pubDate>Fri, 04 Dec 2026 02:27:40 GMT</pubDate>
+  </item>
+  <item>
+    <title>[mongodb/node-mongodb-native] v7.10.0</title>
+    <link>https://github.com/mongodb/node-mongodb-native/releases/tag/v7.10.0</link>
+    <guid isPermaLink="true">https://github.com/mongodb/node-mongodb-native/releases/tag/v7.10.0</guid>
+    <description><![CDATA[## 7.10.0 (2026-12-03)
+
+The MongoDB Node.js team is pleased to announce version 7.10.0 of the `mongodb` package!
+
+## Release Notes
+
+
+
+### AI agent identifier now in client handshake metadata
+The Node.js driver now includes additional runtime environment details, including AI agent information, when connecting to MongoDB. This provides better visibility into the applications and environments using the driver.
+
+### Metadata truncation order fixed
+We have updated the preference for what data is included, and the order in which it is inserted in handshake metadata between the driver and the server, when there is not enough room to fit everything.
+
+### Features
+
+* **NODE-7875:** environment variables in the handshake metadata (#5052) (1721c9a)
+## Documentation
+
+* Reference
+* API
+* Changelog
+
+We invite you to try the `mongodb` library immediately, and report any issues to the NODE project.]]></description>
+    <pubDate>Thu, 03 Dec 2026 22:35:55 GMT</pubDate>
   </item>
   <item>
     <title>[cloudflare/workers-sdk] @cloudflare/autoconfig@0.16.0</title>
@@ -41,19 +227,6 @@
 
 ... (truncated)]]></description>
     <pubDate>Thu, 03 Dec 2026 20:06:23 GMT</pubDate>
-  </item>
-  <item>
-    <title>[bluesky-social/atproto] @atproto-labs/fetch-node@0.6.0</title>
-    <link>https://github.com/bluesky-social/atproto/releases/tag/%40atproto-labs/fetch-node%400.6.0</link>
-    <guid isPermaLink="true">https://github.com/bluesky-social/atproto/releases/tag/%40atproto-labs/fetch-node%400.6.0</guid>
-    <description><![CDATA[### Minor Changes
-
-- #6060 `a058087` Thanks @matthieusieben! - Resolve hostnames with a `dns.Resolver` by default, instead of `dns.lookup`. `dns.lookup` runs on libuv's threadpool and cannot be cancelled, so a few hosts whose nameservers don't answer could stall every other DNS lookup, file read or hash in the process. The new `createResolverLookup` lookup does not use the threadpool and gives up after a 2-second timeout per query (2 tries). It does not read `/etc/hosts` or apply search domains.
- 
- `createSafeFetch` (formerly `safeFetchWrap`) and `createUnicastFetch` (formerly `unicastFetchWrap`) now use this lookup unless you pass a `lookup` option. To keep using the system resolver, pass `lookup: createLimitedLookup`, which runs one `dns.lookup` call at a time so that it cannot take every threadpool thread, or `lookup: dns.lookup`. When private IPs are allowed (`allowPrivateIps: true`, the default when `ssrfProtection` is `false`), `createSafeFetch` still defaults to `dns.lookup`, so
-
-... (truncated)]]></description>
-    <pubDate>Thu, 03 Dec 2026 19:13:47 GMT</pubDate>
   </item>
   <item>
     <title>[coreos/go-oidc] v3.22.0</title>
@@ -199,46 +372,6 @@ Release Notes]]></description>
 
 ... (truncated)]]></description>
     <pubDate>Wed, 02 Dec 2026 16:59:31 GMT</pubDate>
-  </item>
-  <item>
-    <title>[aws/aws-sdk-js-v3] v3.1184.0</title>
-    <link>https://github.com/aws/aws-sdk-js-v3/releases/tag/v3.1184.0</link>
-    <guid isPermaLink="true">https://github.com/aws/aws-sdk-js-v3/releases/tag/v3.1184.0</guid>
-    <description><![CDATA[#### 3.1184.0(2026-12-02)
-
-##### New Features
-
-* **client-devops-agent:** AWS DevOps Agent adds Agent Space constellations, letting you link Agent Spaces as lead, member, dependency, or consumer so their agents can coordinate investigations across teams. (c9fc70c4)
-* **client-rds:** Adding support for AuroraPostgreSQL Integrations with S3Tables, Aurora Branching, Aurora DB Cluster Groups, and Aurora Data groups. (bde3fcbb)
-* **client-networkmanager:** Add new API operations for AWS Ops Agent for Networking, a networking specialist that runs inside AWS DevOps Agent to help you investigate and troubleshoot AWS networking issues. The new operations surface network security findings, look into network resources, manage network scope, and more. (4b4d2c81)
-
-##### Bug Fixes
-
-* **lib-transfer-manager:** limit memory held by streamed downloads (#8447) (0a307ab2)
-
-
----
-
-For list of updated packages, view **updated-packages.md** in **assets-3.1184.0.zip**]]></description>
-    <pubDate>Wed, 02 Dec 2026 16:57:43 GMT</pubDate>
-  </item>
-  <item>
-    <title>[aws/aws-sdk-go-v2] Release (2026-12-02) (release-2026-12-02)</title>
-    <link>https://github.com/aws/aws-sdk-go-v2/releases/tag/release-2026-12-02</link>
-    <guid isPermaLink="true">https://github.com/aws/aws-sdk-go-v2/releases/tag/release-2026-12-02</guid>
-    <description><![CDATA[## General Highlights
-* **Dependency Update**: Updated to the latest SDK module versions
-
-## Module Highlights
-* `github.com/aws/aws-sdk-go-v2/config`: [v1.33.26](config/CHANGELOG.md#v13326-2026-12-02)
- * **Bug Fix**: Fix a panic when a shared config or credentials file value is a single quote character.
-* `github.com/aws/aws-sdk-go-v2/service/devopsagent`: [v1.26.0](service/devopsagent/CHANGELOG.md#v1260-2026-12-02)
- * **Feature**: AWS DevOps Agent adds Agent Space constellations, letting you link Agent Spaces as lead, member, dependency, or consumer so their agents can coordinate investigations across teams.
-* `github.com/aws/aws-sdk-go-v2/service/networkmanager`: [v1.55.0](service/networkmanager/CHANGELOG.md#v1550-2026-12-02)
- * **Feature**: Add new API operations for AWS Ops Agent for Networking, a networking specialist that runs inside AWS DevOps Agent to help you investigate and troubleshoot AWS networking issues. The new operations surface network security findings, look into ne
-
-... (truncated)]]></description>
-    <pubDate>Wed, 02 Dec 2026 16:57:39 GMT</pubDate>
   </item>
   <item>
     <title>[vercel/next.js] v16.5.0</title>
@@ -415,21 +548,6 @@ This release fixes several request-validation and adapter edge cases (nullish UR
 
 ... (truncated)]]></description>
     <pubDate>Wed, 02 Dec 2026 04:46:26 GMT</pubDate>
-  </item>
-  <item>
-    <title>[pnpm/pnpm] pnpm 12.26 (v12.26.0)</title>
-    <link>https://github.com/pnpm/pnpm/releases/tag/v12.26.0</link>
-    <guid isPermaLink="true">https://github.com/pnpm/pnpm/releases/tag/v12.26.0</guid>
-    <description><![CDATA[This release installs command-line tools such as jq and the GitHub CLI from their publishers' releases. It also adds separate `supportedArchitectures` lists for lockfile coverage and local downloads, and adds `sideEffectsCache.key` for builds that target other runtimes. The release carries security fixes. Scripts now run with an absolute `/bin/sh`, and `pnpm view` strips control characters from registry metadata.
-
-### Minor Changes
-
-- pnpm can install command-line tools such as jq, ripgrep, and the GitHub CLI from the archives their publishers release. `pnpm add gh@aqua:cli/cli` adds `"gh": "aqua:cli/cli@^2.106.0"` to `devDependencies`, and `pnpm install` links the tool's commands into `node_modules/.bin`. The tool's name is its name in the aqua registry.
-
- `pnpm-lock.yaml` records the download and its checksum for every platform the tool publishes. When GitHub reports no checksum for a file, pnpm downloads it to compute the checksum. Use `supportedArchitectures.required` to fail
-
-... (truncated)]]></description>
-    <pubDate>Wed, 02 Dec 2026 00:41:13 GMT</pubDate>
   </item>
   <item>
     <title>[withastro/astro] @astrojs/vercel@12.0.0</title>
@@ -946,99 +1064,6 @@ The `Source code (zip)` or `Source code (tar.gz)` in `Assets` are automatically 
 
 * use `tinyexec` instead of `execa` (#24079) (39c3cb8)]]></description>
     <pubDate>Thu, 26 Nov 2026 10:59:41 GMT</pubDate>
-  </item>
-  <item>
-    <title>[yonaskolb/XcodeGen] 2.49.0</title>
-    <link>https://github.com/yonaskolb/XcodeGen/releases/tag/2.49.0</link>
-    <guid isPermaLink="true">https://github.com/yonaskolb/XcodeGen/releases/tag/2.49.0</guid>
-    <description><![CDATA[### Added
-- Spec keys that XcodeGen doesn't recognise are now reported as warnings with their path, at every level of the spec, instead of being silently ignored. For example `Warning: Unknown key "resources" in targets.App will be ignored`, or a typo like `buildphase` in a source entry. Generation still succeeds. Keys starting with `x-` are not reported, so they can hold YAML anchors #1673 @yonaskolb
-
-### Changed
-- `requiresObjCLinking` now defaults to `true` for static frameworks (`framework.static`, or `framework` with `MACH_O_TYPE: staticlib`), including targets from project references, so apps linking them get `-ObjC`. If this causes duplicate symbol errors or larger binaries, for example when several static frameworks share a package with Objective-C code like Firebase, set `requiresObjCLinking: false` on those frameworks #1674 @toyeshhm]]></description>
-    <pubDate>Wed, 25 Nov 2026 22:53:59 GMT</pubDate>
-  </item>
-  <item>
-    <title>[cli/cli] GitHub CLI 2.106.0 (v2.106.0)</title>
-    <link>https://github.com/cli/cli/releases/tag/v2.106.0</link>
-    <guid isPermaLink="true">https://github.com/cli/cli/releases/tag/v2.106.0</guid>
-    <description><![CDATA[## Security
-
-Seven security vulnerabilities have been identified and fixed in this release. Users are advised to update `gh` to version `v2.106.0` as soon as possible.
-
-1. The terminal escape-sequence check used by `gh repo read-file`, `gh api`, and other commands did not recognize C1 control characters, allowing untrusted output to reach a terminal without neutralization.
-
-See for more information.
-
-2. Verbose and API-debug HTTP logging could print untrusted terminal control characters from request and response data.
-
-See for more information.
-
-3. `gh codespace ports` could print untrusted terminal control characters from port labels.
-
-See for more information.
-
-4. `gh agent-task view --log` could print untrusted terminal control characters from tool-call names and arguments.
-
-See for more information.
-
-5. `gh skill update` could install a skill from a different repository that reused the installed skill's name.
-
-See for more information.
-
-6. `gh skill install`
-
-... (truncated)]]></description>
-    <pubDate>Wed, 25 Nov 2026 22:48:46 GMT</pubDate>
-  </item>
-  <item>
-    <title>[sveltejs/kit] @sveltejs/adapter-server@0.2.0</title>
-    <link>https://github.com/sveltejs/kit/releases/tag/%40sveltejs/adapter-server%400.2.0</link>
-    <guid isPermaLink="true">https://github.com/sveltejs/kit/releases/tag/%40sveltejs/adapter-server%400.2.0</guid>
-    <description><![CDATA[### Minor Changes
-
-- feat: add `trailingSlashLocation` to `@sveltejs/adapter-server/runtime` (#17861)
-
-### Patch Changes
-
-- fix: percent-encode the `location` header of trailing-slash redirects for prerendered pages (`1648ec3`)]]></description>
-    <pubDate>Wed, 25 Nov 2026 20:51:21 GMT</pubDate>
-  </item>
-  <item>
-    <title>[microsoft/apm] v0.39.0</title>
-    <link>https://github.com/microsoft/apm/releases/tag/v0.39.0</link>
-    <guid isPermaLink="true">https://github.com/microsoft/apm/releases/tag/v0.39.0</guid>
-    <description><![CDATA[## Highlights
-- Faster installs: a fresh install (no lockfile, 50 packages) is 2.4x faster than v0.38.1 on Linux and macOS, and 2x faster on Windows.
-- Re-running `apm install` with nothing to change is about 3x faster than v0.38.1 at 10 packages and 6-7x faster at 50, on Linux, macOS and Windows. `apm install --frozen` with nothing to change is 2.4-2.9x faster at 10 packages and 4.3-4.9x at 50.
-- Claude instructions: install-only projects keep the 0.37 `.claude/rules/` layout; compiled `AGENTS.md` keeps working (#5394).
-- Safer supply chain: checkouts are verified against their commit objects, cached git config is allow-listed, refs must match an origin branch or tag exactly, and APM's helper tools resolve only from outside the project.
-- Install crash recovery: an interrupted install restores the files it changed, or reports the ones it cannot restore.
-- Community: thanks to @AndresDvst (#3737), @anrouxel (#4807), @Yshuro (#5243) and @MohammedAlkindi (#4576, which returns in 0.40 wit
-
-... (truncated)]]></description>
-    <pubDate>Wed, 25 Nov 2026 12:56:03 GMT</pubDate>
-  </item>
-  <item>
-    <title>[iii-hq/iii] iii 0.27.0 (iii/v0.27.0)</title>
-    <link>https://github.com/iii-hq/iii/releases/tag/iii/v0.27.0</link>
-    <guid isPermaLink="true">https://github.com/iii-hq/iii/releases/tag/iii/v0.27.0</guid>
-    <description><![CDATA[## What's Changed
-* feat(subscribe): iii.dev email signup API for iii Cloud by @arihantcodes in 
-* docs(changelog): complete 0.26.0 release notes by @guibeira in 
-* fix(subscribe): install from bun.lock before the worker starts by @arihantcodes in 
-* feat(website): add multi-agent orchestration blog post by @arihantcodes in 
-* fix(subscribe): bind the route with observe for the iii 0.26 engine by @arihantcodes in 
-* fix: license headers on two observer tests and a stale state event in the Python SDK by @ytallo in 
-* perf(compose): resolve the sandbox adapter with the other packages and prepare VM images while they download by @ytallo in 
-* feat(website): iii.dev signups with double opt-in via the iii Cloud subscribe API by @arihantcodes in 
-* fix(sdk-python): track each state subscription by its own token by @ytallo in 
-* fix(website): center the subscribe pages and give them a full screen by @arihantcodes in 
-* chore: remove unused Rust dependencies by @guibeira in 
-* chore: anchor th
-
-... (truncated)]]></description>
-    <pubDate>Wed, 25 Nov 2026 11:44:56 GMT</pubDate>
   </item>
 </channel>
 </rss>
