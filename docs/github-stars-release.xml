@@ -5,8 +5,97 @@
   <link>https://github.rkunihiro.dev/</link>
   <description>Recent releases from repositories starred by rkunihiro</description>
   <language>ja</language>
-  <lastBuildDate>Fri, 04 Dec 2026 22:01:25 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 22:01:17 GMT</lastBuildDate>
   <atom:link href="https://github.rkunihiro.dev/feed/github-stars-release.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>[TanStack/router] Release 2026-12-05 18:58 (release-2026-12-05-1858)</title>
+    <link>https://github.com/TanStack/router/releases/tag/release-2026-12-05-1858</link>
+    <guid isPermaLink="true">https://github.com/TanStack/router/releases/tag/release-2026-12-05-1858</guid>
+    <description><![CDATA[Release 2026-12-05 18:58
+
+## Changes
+
+### Features
+
+- react-router: add structuralSharing option to useRouteContext and clarify docs (#9081) (53169f5942) by @schiller-manuel
+- eslint-plugin-router: add type-aware prefer-structural-sharing rule (#9080) (69491384ce) by @schiller-manuel
+- eslint-plugin-router: add React-only no-unselected-router-state rule and React configs (#9077) (430068e494) by @schiller-manuel
+
+### Fix
+
+- react-router: guard React.use lookup with an `in` check (#9011) (75f1d84f17) by @hai-x
+- router-devtools: lay out the embedded panel in a fixed-height container (#9028) (982e626333) by @schiller-manuel
+
+### Refactor
+
+- router: remove the unimplemented preloadIntentProximity options (#9031) (7d3d3cac8c) by @schiller-manuel
+
+### Chore
+
+- upgrade @tanstack/vite-config to 0.7.1 (#9030) (a47dc36d03) by @schiller-manuel
+
+
+## Packages
+
+- @tanstack/eslint-plugin-router@1.163.0
+- @tanstack/react-router@1.171.0
+- @tanstack/react-router-devtools@1.167.5
+- @tanstack/react-start@
+
+... (truncated)]]></description>
+    <pubDate>Sat, 05 Dec 2026 18:59:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>[Aivis-Project/AivisSpeech] 1.3.0</title>
+    <link>https://github.com/Aivis-Project/AivisSpeech/releases/tag/1.3.0</link>
+    <guid isPermaLink="true">https://github.com/Aivis-Project/AivisSpeech/releases/tag/1.3.0</guid>
+    <description><![CDATA[## What's Changed
+* 🚀 **macOS 版を Apple の公証を受けた状態で配布するようになり、macOS Sequoia 以降でもセキュリティ設定を変更せずにそのまま起動できるように改善**
+* 🚀 **アップデート通知ダイヤログの「アップデート」ボタンから、新しいバージョンのインストーラーをダウンロードして起動できるように改善（Windows・macOS 版で、このバージョンの次のアップデートから利用できます）**
+* 🚀 **音声合成モデル管理画面にモデルの更新確認・アップデート・ロード/アンロード機能を追加**
+* 🚀 **ユーザー辞書のインポート・エクスポート機能を追加**
+* 🚀 **ユーザー辞書で複数のアクセント句を持つ単語の登録・変更に対応**
+* 🚀 **ユーザー辞書で対応する品詞の種類を拡充し、品詞タイプを選択できるように改善**
+* 🚀 **Engine: 日本語読み推定エンジンの性能を大幅に改善し、読み間違いミスを AivisSpeech Engine 1.2.0 との比較で約半分にまで削減（社内ベンチマークでの読み誤り率 (CER) を 1.25% から 0.64% に削減 / 公開ベンチマーク JKYB-Parakeet でのターゲット正解率で 99.90% を達成）**
+* 🚀 **Engine: 高性能な同形異音語推定エンジン「tsqyomi（ツクヨミ）」を搭載し、文脈によって読みが変わる単語（「人気（ニンキ／ヒトケ）」「国立（コクリツ／クニタチ）」「上手（ジョウズ／ウワテ／カミテ）」など）を、文脈に合わせて読み分けられるように改良**
+* 🚀 **Engine: 内蔵辞書を全面的に刷新し、固有名詞・新語・一般的な単語の読みとアクセントの推定精度を大幅に改善**
+* 🚀 **Engine: テキストの正規化処理を大幅に改善し、日付・時刻・数字の範囲・電話番号・郵便番号・住所・単位・記号・英単語などを含む文をより正しく読めるように改良**
+* ✨ キャッシュを削除して再生成するボタン、読み・アクセントをリセットするボタンを追加
+* ✨ テキスト欄のコンテキストメニューからテキスト欄を複製・削除できるように改善
+* ✨ 音声合成モデル管理画面の UI を大幅に改善（デフォルトモデルバッジ表示・デフ
+
+... (truncated)]]></description>
+    <pubDate>Sat, 05 Dec 2026 03:45:55 GMT</pubDate>
+  </item>
+  <item>
+    <title>[OpenHands/OpenHands] v1.49.0</title>
+    <link>https://github.com/OpenHands/OpenHands/releases/tag/v1.49.0</link>
+    <guid isPermaLink="true">https://github.com/OpenHands/OpenHands/releases/tag/v1.49.0</guid>
+    <description><![CDATA[## 1.49.0 (2026-12-03)
+
+<!-- Release notes generated using configuration in .github/release.yml at main -->
+
+## What's Changed
+### Features
+* feat(automations): select multiple events with searchable provider labels by @ak684 in 
+### Bug Fixes
+* fix(settings): stop combobox chevron from covering clear button by @alaettin10 in 
+### Documentation
+* docs(verify-openhands): map maintenance 2026-12-02 by @enyst in 
+### Maintenance
+* refactor: name Home launcher viewport spacing by @smolpaws in 
+* refactor: name settings list viewport height by @smolpaws in 
+* refactor: name image lightbox viewport bounds by @smolpaws in 
+* refactor: name MCP logo image inset by @smolpaws in 
+### Other Changes
+* chore(deps-dev): bump @types/react from 19.3.2 to 19.3.3 in the react group by @dependabot[bot] in 
+* chore(deps): bump the i18next group with 2 updates by @dependabot[bot] in 
+* chore(deps-dev): bump the testing group with 3 updates by @dependabot[bot] in 
+* chore(deps): bump lucide-react from 1.79.
+
+... (truncated)]]></description>
+    <pubDate>Sat, 05 Dec 2026 02:16:40 GMT</pubDate>
+  </item>
   <item>
     <title>[googleapis/google-cloud-go] bigtable: v1.59.0 (bigtable/v1.59.0)</title>
     <link>https://github.com/googleapis/google-cloud-go/releases/tag/bigtable/v1.59.0</link>
@@ -326,30 +415,6 @@ We invite you to try the `mongodb` library immediately, and report any issues to
 
 ... (truncated)]]></description>
     <pubDate>Wed, 02 Dec 2026 22:38:39 GMT</pubDate>
-  </item>
-  <item>
-    <title>[OpenHands/OpenHands] v1.48.0</title>
-    <link>https://github.com/OpenHands/OpenHands/releases/tag/v1.48.0</link>
-    <guid isPermaLink="true">https://github.com/OpenHands/OpenHands/releases/tag/v1.48.0</guid>
-    <description><![CDATA[## 1.48.0 (2026-12-02)
-
-<!-- Release notes generated using configuration in .github/release.yml at main -->
-
-## What's Changed
-### Features
-* feat(automations): hide factory automations from the list by @jpshackelford in 
-* feat(factories): add several automations from a factory's menu by @jpshackelford in 
-* feat(factories): change an automation's factory from the list by @jpshackelford in 
-* feat(automations): group the automation list by owner by @jpshackelford in 
-* feat(automations): choose a factory when creating an automation by @jpshackelford in 
-* feat(apps): serve organization-approved Apps on cloud backends (OHE-3773) by @hieptl in 
-* feat(chat): add copy button to the Markdown file preview card by @jpshackelford in 
-* feat(conversations): group the conversation list by tag by @jpshackelford in 
-* feat(chat): add secrets, MCPs, and models during conversations by @malhotra5 in 
-* feat(chat): show whether a starting conversation gets a warm or a new sandbox (OHE-4261) by @hiep
-
-... (truncated)]]></description>
-    <pubDate>Wed, 02 Dec 2026 20:38:26 GMT</pubDate>
   </item>
   <item>
     <title>[adobe/react-spectrum] React Aria Components v1.23.0 (react-aria-components@1.23.0)</title>
@@ -786,32 +851,6 @@ Median times of 0.65.0 → 0.66:
     <pubDate>Mon, 30 Nov 2026 06:51:37 GMT</pubDate>
   </item>
   <item>
-    <title>[TanStack/router] Release 2026-11-28 19:23 (release-2026-11-28-1923)</title>
-    <link>https://github.com/TanStack/router/releases/tag/release-2026-11-28-1923</link>
-    <guid isPermaLink="true">https://github.com/TanStack/router/releases/tag/release-2026-11-28-1923</guid>
-    <description><![CDATA[Release 2026-11-28 19:23
-
-## Changes
-
-### Features
-
-- start: run Start's Vite plugin in Vitest test runs (#8965) (611b364f8d) by @schiller-manuel
-
-
-## Packages
-
-- @tanstack/react-start@1.170.0
-- @tanstack/react-start-rsc@0.1.69
-- @tanstack/router-cli@1.168.1
-- @tanstack/router-generator@1.169.0
-- @tanstack/router-plugin@1.170.0
-- @tanstack/router-vite-plugin@1.167.50
-- @tanstack/solid-start@1.170.0
-- @tanstack/start-plugin-core@1.173.0
-- @tanstack/vue-start@1.170.0]]></description>
-    <pubDate>Sat, 28 Nov 2026 19:23:40 GMT</pubDate>
-  </item>
-  <item>
     <title>[tauri-apps/tauri] tauri-driver v2.2.0 (tauri-driver-v2.2.0)</title>
     <link>https://github.com/tauri-apps/tauri/releases/tag/tauri-driver-v2.2.0</link>
     <guid isPermaLink="true">https://github.com/tauri-apps/tauri/releases/tag/tauri-driver-v2.2.0</guid>
@@ -1032,38 +1071,6 @@ The `Source code (zip)` or `Source code (tar.gz)` in `Assets` are automatically 
 - Add opt-in WebGL clip control for a depth range - by BarthPaleologue (#19209)
 - NativeEngine: support raw 2D array updates, layer image uploads and mip storage - [_Bug Fix_] by bkaradzic-microsoft (#19219)]]></description>
     <pubDate>Thu, 26 Nov 2026 13:27:16 GMT</pubDate>
-  </item>
-  <item>
-    <title>[vitejs/vite] create-vite@9.4.0</title>
-    <link>https://github.com/vitejs/vite/releases/tag/create-vite%409.4.0</link>
-    <guid isPermaLink="true">https://github.com/vitejs/vite/releases/tag/create-vite%409.4.0</guid>
-    <description><![CDATA[### Features
-
-* **create-vite:** add devtools option (#23833) (f0a0b5a)
-* **create-vite:** support Vite+ (vp) package manager (#22788) (4d21dc4)
-* **create-vite:** use Solid 2 in solid templates (#24130) (3dfda24)
-
-### Bug Fixes
-
-* **deps:** update all non-major dependencies (#24027) (a13aa04)
-* **deps:** update all non-major dependencies (#24103) (c11a671)
-* **deps:** update all non-major dependencies (#24190) (87d8a5a)
-* **deps:** update rolldown-related dependencies (#24028) (a1b813b)
-
-### Documentation
-
-* **create-vite:** recommend `tsrs` instead of `oxlint-tsgolint` (#24201) (39452c4)
-
-### Miscellaneous Chores
-
-* **deps:** update dependency @types/node to v26 (#24029) (dd780cd)
-* enable more lint rules (#24035) (72f86e5)
-* enable vitest style rules in Oxlint (#24053) (b8c8270)
-
-### Code Refactoring
-
-* use `tinyexec` instead of `execa` (#24079) (39c3cb8)]]></description>
-    <pubDate>Thu, 26 Nov 2026 10:59:41 GMT</pubDate>
   </item>
 </channel>
 </rss>
