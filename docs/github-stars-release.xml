@@ -5,8 +5,188 @@
   <link>https://github.rkunihiro.dev/</link>
   <description>Recent releases from repositories starred by rkunihiro</description>
   <language>ja</language>
-  <lastBuildDate>Sun, 06 Dec 2026 22:01:20 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 07 Dec 2026 22:01:21 GMT</lastBuildDate>
   <atom:link href="https://github.rkunihiro.dev/feed/github-stars-release.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>[pnpm/pnpm] pnpm 12.28 (v12.28.0)</title>
+    <link>https://github.com/pnpm/pnpm/releases/tag/v12.28.0</link>
+    <guid isPermaLink="true">https://github.com/pnpm/pnpm/releases/tag/v12.28.0</guid>
+    <description><![CDATA[This release installs `aqua:` and `gh-release:` tools globally, shows progress while pnpm resolves peer dependencies, and warns about settings that pnpm 13 will not read. It carries a security fix for a stack overflow that crafted JSON could trigger.
+
+### Minor Changes
+
+- `pnpm add -g` installs `aqua:` and `gh-release:` tools, such as `pnpm add -g just@aqua:casey/just`. Their commands are linked into the global bin directory as executables, and `pnpm update -g`, `pnpm remove -g`, `pnpm list -g`, and `pnpm outdated -g` handle them.
+
+- pnpm now warns about settings in `pnpm-workspace.yaml` that pnpm 13 will not read, and names what to use instead. The deprecated settings are `auditConfig`, `auditLevel`, `catalogPrune`, `cleanupUnusedCatalogs`, `dedupePeerDependents`, `dedupePeers`, `enableGlobalVirtualStore`, `ignoredOptionalDependencies`, `namedRegistries`, `nodeExperimentalPackageMap`, `nodePackageMapType`, `peerDependencyRules`, `registrySupportsTimeField`, `sideEffectsCacheRead
+
+... (truncated)]]></description>
+    <pubDate>Mon, 07 Dec 2026 21:14:40 GMT</pubDate>
+  </item>
+  <item>
+    <title>[sveltejs/kit] @sveltejs/adapter-cloudflare@9.1.0</title>
+    <link>https://github.com/sveltejs/kit/releases/tag/%40sveltejs/adapter-cloudflare%409.1.0</link>
+    <guid isPermaLink="true">https://github.com/sveltejs/kit/releases/tag/%40sveltejs/adapter-cloudflare%409.1.0</guid>
+    <description><![CDATA[### Minor Changes
+
+- feat: run `vite preview` in workerd with the Cloudflare Vite plugin (#17521)
+
+### Patch Changes
+
+- Updated dependencies:
+ - @sveltejs/kit@3.5.1]]></description>
+    <pubDate>Mon, 07 Dec 2026 20:38:51 GMT</pubDate>
+  </item>
+  <item>
+    <title>[aws/aws-sdk-go-v2] Release (2026-12-07) (release-2026-12-07)</title>
+    <link>https://github.com/aws/aws-sdk-go-v2/releases/tag/release-2026-12-07</link>
+    <guid isPermaLink="true">https://github.com/aws/aws-sdk-go-v2/releases/tag/release-2026-12-07</guid>
+    <description><![CDATA[## General Highlights
+* **Dependency Update**: Updated to the latest SDK module versions
+
+## Module Highlights
+* `github.com/aws/aws-sdk-go-v2/service/chimesdkvoice`: [v1.39.0](service/chimesdkvoice/CHANGELOG.md#v1390-2026-12-07)
+ * **Feature**: Amazon Chime SDK Voice Connector write operations now list ConflictException as a possible error when concurrent updates to the same Voice Connector conflict.
+* `github.com/aws/aws-sdk-go-v2/service/cloudhsmv2`: [v1.45.0](service/cloudhsmv2/CHANGELOG.md#v1450-2026-12-07)
+ * **Feature**: Add PENDING ROLLBACK as a possible CloudHSM Cluster state
+* `github.com/aws/aws-sdk-go-v2/service/connect`: [v1.221.0](service/connect/CHANGELOG.md#v12210-2026-12-07)
+ * **Feature**: Adds RegionalAccessUrl to DescribeInstance replication status summaries for Amazon Connect Global Resiliency instances.
+* `github.com/aws/aws-sdk-go-v2/service/groundstation`: [v1.52.0](service/groundstation/CHANGELOG.md#v1520-2026-12-07)
+ * **Feature**: Provides ability for custome
+
+... (truncated)]]></description>
+    <pubDate>Mon, 07 Dec 2026 19:41:10 GMT</pubDate>
+  </item>
+  <item>
+    <title>[aws/aws-sdk-js-v3] v3.1186.0</title>
+    <link>https://github.com/aws/aws-sdk-js-v3/releases/tag/v3.1186.0</link>
+    <guid isPermaLink="true">https://github.com/aws/aws-sdk-js-v3/releases/tag/v3.1186.0</guid>
+    <description><![CDATA[#### 3.1186.0(2026-12-07)
+
+##### Chores
+
+* **scripts:**
+ * override partitions env in spawnProcess (#7666) (84519ced)
+ * add dry-run publishing script (#8435) (8f0318f1)
+
+##### Documentation Changes
+
+* **client-redshift-data:** Documentation updates for using the Amazon Redshift Data API on Amazon Redshift Serverless with express configuration (94267e13)
+
+##### New Features
+
+* **clients:** update client endpoints as of 2026-12-07 (48f8f2d6)
+* **client-assurance:** Minor formatting updates - no functional change (036d016c)
+* **client-connect:** Adds RegionalAccessUrl to DescribeInstance replication status summaries for Amazon Connect Global Resiliency instances. (2bc77d12)
+* **client-storage-gateway:** Adds LDAPS support for S3 File Gateway connections to Active Directory. Use the new UpdateSMBLdapsSettings API to switch directory traffic to LDAPS and upload your CA certificate bundle. DescribeSMBSettings now returns the LDAP transport and each stored certificate's common name, issuer a
+
+... (truncated)]]></description>
+    <pubDate>Mon, 07 Dec 2026 19:36:11 GMT</pubDate>
+  </item>
+  <item>
+    <title>[typescript-eslint/typescript-eslint] v8.75.0</title>
+    <link>https://github.com/typescript-eslint/typescript-eslint/releases/tag/v8.75.0</link>
+    <guid isPermaLink="true">https://github.com/typescript-eslint/typescript-eslint/releases/tag/v8.75.0</guid>
+    <description><![CDATA[## 8.75.0 (2026-12-07)
+
+### 🚀 Features
+
+- **eslint-plugin:** [no-unused-vars] suggest removing unused type aliases and interfaces (#13205)
+
+### 🩹 Fixes
+
+- **rule-tester:** preserve explicit skip when dependencyConstraints are present (#13273)
+- **typescript-estree:** match TypeScript's file name lowercasing (#13198)
+
+### ❤️ Thank You
+
+- Dip Pansuriya @DipPansuriya
+- Emir Turhan @suspect-otw
+- Evyatar Daud @StyleShit
+- YosefHayim @YosefHayim
+
+See GitHub Releases for more information.
+
+You can read about our versioning strategy and releases on our website.]]></description>
+    <pubDate>Mon, 07 Dec 2026 17:04:03 GMT</pubDate>
+  </item>
+  <item>
+    <title>[uptrace/uptrace] v2.2.0</title>
+    <link>https://github.com/uptrace/uptrace/releases/tag/v2.2.0</link>
+    <guid isPermaLink="true">https://github.com/uptrace/uptrace/releases/tag/v2.2.0</guid>
+    <description><![CDATA[CHANGELOG]]></description>
+    <pubDate>Mon, 07 Dec 2026 13:23:24 GMT</pubDate>
+  </item>
+  <item>
+    <title>[oxc-project/oxc] oxlint v1.97.0 (oxlint_v1.97.0)</title>
+    <link>https://github.com/oxc-project/oxc/releases/tag/oxlint_v1.97.0</link>
+    <guid isPermaLink="true">https://github.com/oxc-project/oxc/releases/tag/oxlint_v1.97.0</guid>
+    <description><![CDATA[### 🚀 Features
+
+- ee6af97 parser: Support attributes on ambient modules (#26247) (Cameron)
+- f2bbaf0 linter/jsdoc/require-hyphen-before-param-description: Enforce hyphens before descriptions (#30284) (Jonghyeon Ko)
+- 97ca2c8 linter/jsdoc/no-bad-blocks: Report incorrect JSDoc comment openers (#30287) (Jonghyeon Ko)
+- 18a2ee2 linter/jsdoc/require-asterisk-prefix: Enforce JSDoc asterisk prefixes (#30288) (Jonghyeon Ko)
+- b872ffa napi: Expose structured diagnostic codes (#30564) (Boshen)
+
+### 🐛 Bug Fixes
+
+- 41fd3b0 linter/jsdoc/require-returns: Report documented overloads and treat Promise<void> as valueless (#30848) (oxc-captain[bot])
+- a9b7122 linter/jsdoc/require-param: Check rest params, TS parameter properties, and continuation-line tag names (#30849) (oxc-captain[bot])
+- 9116f9d oxlint: Skip non-regular files when collecting lint paths (#30855) (oxc-captain[bot])
+- 403df19 linter/jsdoc/empty-tags: Allow JSDoc-block final asterisks (#30844) (oxc-captain[bot])
+- 2fec1a2
+
+... (truncated)]]></description>
+    <pubDate>Mon, 07 Dec 2026 10:40:43 GMT</pubDate>
+  </item>
+  <item>
+    <title>[cloudflare/workers-sdk] @cloudflare/autoconfig@0.17.0</title>
+    <link>https://github.com/cloudflare/workers-sdk/releases/tag/%40cloudflare/autoconfig%400.17.0</link>
+    <guid isPermaLink="true">https://github.com/cloudflare/workers-sdk/releases/tag/%40cloudflare/autoconfig%400.17.0</guid>
+    <description><![CDATA[### Minor Changes
+
+- #17281 `8ee591d` Thanks @edmundhung! - Deploy static Astro sites on cf without the Cloudflare adapter
+
+ On cf, an Astro site whose config sets `output: "static"` and no adapter is now built with `astro build` and deployed as a static site from `dist`, or the `outDir` its config sets, instead of having the Cloudflare adapter added. Such a site needs no Worker, and its Astro config is left unchanged. A config that cf can't read without running it, such as one built with `mergeConfig`, keeps the adapter setup.
+
+- #16892 `08a05ac` Thanks @edmundhung! - Support Nuxt with the `cf` CLI
+
+ Autoconfig now sets up Nuxt projects for `cf` with Nuxt's Vite server builder and the Cloudflare Vite plugin. That builder is experimental and doesn't support Nuxt's server routes, middleware or plugins, so autoconfig stops with an error when a project has any of the `server/api/`, `server/routes/`, `server/middleware/` or `server/plugins/` folders.
+
+### Patch Changes
+
+- #17344 `a23df62` 
+
+... (truncated)]]></description>
+    <pubDate>Mon, 07 Dec 2026 10:31:33 GMT</pubDate>
+  </item>
+  <item>
+    <title>[OpenHands/OpenHands] v1.50.0</title>
+    <link>https://github.com/OpenHands/OpenHands/releases/tag/v1.50.0</link>
+    <guid isPermaLink="true">https://github.com/OpenHands/OpenHands/releases/tag/v1.50.0</guid>
+    <description><![CDATA[## 1.50.0 (2026-12-07)
+
+<!-- Release notes generated using configuration in .github/release.yml at main -->
+
+## What's Changed
+### Features
+* feat(settings): show running OpenHands package versions by @niebloomj in 
+### Bug Fixes
+* fix(chat): skip Web Speech dictation in the desktop app by @VascoSch92 in 
+* fix(chat): raise hook event detail labels to AA contrast on dark themes by @enyst in 
+* fix(runtime): suppress service restarts during stack shutdown by @stefanielizeth73-art in 
+* fix(settings): hide always-on stream toggle by @oleksii-tumanov in 
+* fix(frontend): escape findstr exclusion patterns and bound sort memory (#19823) by @tahabehzad in 
+* fix(vscode): probe editor availability on paused local conversations by @c2-07 in 
+### Maintenance
+* chore(deps): bump the tailwind group across 1 directory with 4 updates by @dependabot[bot] in 
+### Other Changes
+* refactor: name sidebar geometry contracts by @enyst in 
+* refactor: name conversation summary width contracts by @enyst in 
+
+... (truncated)]]></description>
+    <pubDate>Mon, 07 Dec 2026 10:13:23 GMT</pubDate>
+  </item>
   <item>
     <title>[TanStack/router] Release 2026-12-05 18:58 (release-2026-12-05-1858)</title>
     <link>https://github.com/TanStack/router/releases/tag/release-2026-12-05-1858</link>
@@ -68,35 +248,6 @@
     <pubDate>Sat, 05 Dec 2026 03:45:55 GMT</pubDate>
   </item>
   <item>
-    <title>[OpenHands/OpenHands] v1.49.0</title>
-    <link>https://github.com/OpenHands/OpenHands/releases/tag/v1.49.0</link>
-    <guid isPermaLink="true">https://github.com/OpenHands/OpenHands/releases/tag/v1.49.0</guid>
-    <description><![CDATA[## 1.49.0 (2026-12-03)
-
-<!-- Release notes generated using configuration in .github/release.yml at main -->
-
-## What's Changed
-### Features
-* feat(automations): select multiple events with searchable provider labels by @ak684 in 
-### Bug Fixes
-* fix(settings): stop combobox chevron from covering clear button by @alaettin10 in 
-### Documentation
-* docs(verify-openhands): map maintenance 2026-12-02 by @enyst in 
-### Maintenance
-* refactor: name Home launcher viewport spacing by @smolpaws in 
-* refactor: name settings list viewport height by @smolpaws in 
-* refactor: name image lightbox viewport bounds by @smolpaws in 
-* refactor: name MCP logo image inset by @smolpaws in 
-### Other Changes
-* chore(deps-dev): bump @types/react from 19.3.2 to 19.3.3 in the react group by @dependabot[bot] in 
-* chore(deps): bump the i18next group with 2 updates by @dependabot[bot] in 
-* chore(deps-dev): bump the testing group with 3 updates by @dependabot[bot] in 
-* chore(deps): bump lucide-react from 1.79.
-
-... (truncated)]]></description>
-    <pubDate>Sat, 05 Dec 2026 02:16:40 GMT</pubDate>
-  </item>
-  <item>
     <title>[googleapis/google-cloud-go] bigtable: v1.59.0 (bigtable/v1.59.0)</title>
     <link>https://github.com/googleapis/google-cloud-go/releases/tag/bigtable/v1.59.0</link>
     <guid isPermaLink="true">https://github.com/googleapis/google-cloud-go/releases/tag/bigtable/v1.59.0</guid>
@@ -142,87 +293,34 @@ This release also adds backpressure to `Transform` and zlib streams, cuts compil
     <pubDate>Fri, 04 Dec 2026 21:21:34 GMT</pubDate>
   </item>
   <item>
-    <title>[aws/aws-sdk-go-v2] Release (2026-12-04) (release-2026-12-04)</title>
-    <link>https://github.com/aws/aws-sdk-go-v2/releases/tag/release-2026-12-04</link>
-    <guid isPermaLink="true">https://github.com/aws/aws-sdk-go-v2/releases/tag/release-2026-12-04</guid>
-    <description><![CDATA[## Module Highlights
-* `github.com/aws/aws-sdk-go-v2/service/appfabric`: [v1.29.0](service/appfabric/CHANGELOG.md#v1290-2026-12-04)
- * **Feature**: Documentation update release for AWS service
-* `github.com/aws/aws-sdk-go-v2/service/connect`: [v1.220.2](service/connect/CHANGELOG.md#v12202-2026-12-04)
- * **Documentation**: Updating workspace visibility in docs for end customer workspace launch
-* `github.com/aws/aws-sdk-go-v2/service/connecthealth`: [v1.16.4](service/connecthealth/CHANGELOG.md#v1164-2026-12-04)
- * **Documentation**: Documentation update for EncounterContext.unstructuredContext. The description now covers its two uses, background context the service uses to generate the clinical documentation after the session, and the optional periodontal exam setup block for real-time periodontal chart events (preview).
-* `github.com/aws/aws-sdk-go-v2/service/customerprofiles`: [v1.77.0](service/customerprofiles/CHANGELOG.md#v1770-2026-12-04)
- * **Feature**: Amazon Connect Customer Prof
-
-... (truncated)]]></description>
-    <pubDate>Fri, 04 Dec 2026 19:41:16 GMT</pubDate>
-  </item>
-  <item>
-    <title>[aws/aws-sdk-js-v3] v3.1185.0</title>
-    <link>https://github.com/aws/aws-sdk-js-v3/releases/tag/v3.1185.0</link>
-    <guid isPermaLink="true">https://github.com/aws/aws-sdk-js-v3/releases/tag/v3.1185.0</guid>
-    <description><![CDATA[#### 3.1185.0(2026-12-04)
-
-##### Chores
-
-* **codegen:** sync for credential invalidation retry and imds (#8459) (4230a51b)
-
-##### Documentation Changes
-
-* **client-connect:** Updating workspace visibility in docs for end customer workspace launch (e4de0d13)
-* **client-connecthealth:** Documentation update for EncounterContext.unstructuredContext. The description now covers its two uses, background context the service uses to generate the clinical documentation after the session, and the optional periodontal exam setup block for real-time periodontal chart events (preview). (b6d18a24)
-
-##### New Features
-
-* **clients:** update client endpoints as of 2026-12-04 (fefa6e8e)
-* **client-customer-profiles:** Amazon Connect Customer Profiles now supports domain replication for Amazon Connect Global Resiliency. Use CreateDomainReplicaDefinition, GetDomainReplicaDefinition, UpdateDomainReplicaDefinition, and ListDomainReplicaDefinitions to replicate a domain's configuration to the paired Region.
-
-... (truncated)]]></description>
-    <pubDate>Fri, 04 Dec 2026 19:41:04 GMT</pubDate>
-  </item>
-  <item>
     <title>[aaif-goose/goose] v1.62.0</title>
     <link>https://github.com/aaif-goose/goose/releases/tag/v1.62.0</link>
     <guid isPermaLink="true">https://github.com/aaif-goose/goose/releases/tag/v1.62.0</guid>
-    <description><![CDATA[No release notes provided.]]></description>
-    <pubDate>Fri, 04 Dec 2026 18:39:36 GMT</pubDate>
-  </item>
-  <item>
-    <title>[pnpm/pnpm] pnpm 12.27 (v12.27.0)</title>
-    <link>https://github.com/pnpm/pnpm/releases/tag/v12.27.0</link>
-    <guid isPermaLink="true">https://github.com/pnpm/pnpm/releases/tag/v12.27.0</guid>
-    <description><![CDATA[This release adds the `gh-release:` protocol, which installs command-line tools from any GitHub repository's releases. It also installs more `aqua:` tool formats and gives Windows commands an `.exe` that Cargo and rustc can run. The release carries a security fix in the node-gyp bundled with pnpm.
+    <description><![CDATA[## ✨ Features
 
-### Minor Changes
+- Show verified elicitation requesters in CLI #13926
+- Show verified elicitation requester in desktop #13922
+- Reuse existing window for recipe deep links #12919
+- Report the active run in session info (ACP) #12095
+- Add OPENAI_DAYBREAK to send access_programs.cyber #13854
+- Warn when reasoning consumes the output-token budget #11551
 
-- Added the `gh-release:` protocol. It installs a command-line tool from the assets of a GitHub repository's releases, for a tool the aqua registry has no entry for, such as `pnpm add my-tool@gh-release:owner/repo`.
+## 🐛 Bug Fixes
 
- The new `ghReleaseTools` setting names the release asset and the commands of a `gh-release:` tool when pnpm cannot pick them from the asset names, such as when a release has several assets for one platform.
-
-- `pnpm add aqua:<owner>/<repo>` now installs tools released as a gzip-compressed program, such as `aqua:tamasfe/taplo`, and tools released as `.tar.xz` archives, such as `aqua:watchexec/cargo-watch`.
-
-- On Windows, `pnpm install` now adds `<com
+- Emit buffered tool call on [DONE] #13788
+- Preserve tool errors across session reloads #13946
+- Honor disabled extensions on session resume #13958
+- Include reasoning tokens reported outside completion_tokens (OpenAI) #13974
+- Handle output token limit stops (Google) #13947
+- Point Perplexity provider at the Agent API #13627
+- Send Z.AI thinking levels instead of token budgets #13805
+- Drop shut-down Groq models and default to gpt-oss-120b #13668
+- Cap capture memory in real-time with concurrent drain task (shell) #11795
+- Preserve selected ADC source during refresh (GCP) #12105
+- Disable project Agent creation and import
 
 ... (truncated)]]></description>
-    <pubDate>Fri, 04 Dec 2026 14:07:33 GMT</pubDate>
-  </item>
-  <item>
-    <title>[sveltejs/kit] @sveltejs/kit@3.5.0</title>
-    <link>https://github.com/sveltejs/kit/releases/tag/%40sveltejs/kit%403.5.0</link>
-    <guid isPermaLink="true">https://github.com/sveltejs/kit/releases/tag/%40sveltejs/kit%403.5.0</guid>
-    <description><![CDATA[### Minor Changes
-
-- feat: support TypeScript 7.1+ and `tsrs` for generating types and validating `tsconfig.json` (#17728)
-
-### Patch Changes
-
-- fix: include a statically imported chunk and its CSS in a page's preloads when another import reaches it dynamically first (#17347)
-
-- fix: stop the false `window.fetch` warning in Firefox when awaiting a remote function in `load` (#17867)
-
-- chore: bump `devalue` to 6.0.4 (#17869)]]></description>
-    <pubDate>Fri, 04 Dec 2026 13:06:02 GMT</pubDate>
+    <pubDate>Fri, 04 Dec 2026 18:39:36 GMT</pubDate>
   </item>
   <item>
     <title>[open-circle/valibot] v1.4.0 (i18n) (v1.4.0-i18n)</title>
@@ -293,29 +391,6 @@ We have updated the preference for what data is included, and the order in which
 
 We invite you to try the `mongodb` library immediately, and report any issues to the NODE project.]]></description>
     <pubDate>Thu, 03 Dec 2026 22:35:55 GMT</pubDate>
-  </item>
-  <item>
-    <title>[cloudflare/workers-sdk] @cloudflare/autoconfig@0.16.0</title>
-    <link>https://github.com/cloudflare/workers-sdk/releases/tag/%40cloudflare/autoconfig%400.16.0</link>
-    <guid isPermaLink="true">https://github.com/cloudflare/workers-sdk/releases/tag/%40cloudflare/autoconfig%400.16.0</guid>
-    <description><![CDATA[### Minor Changes
-
-- #17314 `b5d6e21` Thanks @petebacondarwin! - Remove the experimental `cf:build` script override
-
- Autoconfig no longer selects `cf:build` for Next.js projects. OpenNext applications that want to use `cf` should migrate to vinext. Wrangler's OpenNext support and the existing Next.js static export path are unchanged.
-
-- #16054 `c99d3ee` Thanks @minwookshin! - Pre-approve esbuild and workerd builds when autoconfig installs dependencies with pnpm
-
- Autoconfig updates the nearest pnpm workspace after setup confirmation, before installation. Existing build decisions remain unchanged, and dry runs do not write build approvals.
-
-### Patch Changes
-
-- #17298 `dbcb8c2` Thanks @edmundhung! - Stop listing an existing `cloudflare.config.ts` as a file to create in the setup summary
-
- On cf, the summary said it would create `cloudflare.config.ts` and showed generated defaults, even when the project already had one, such as one written by `cf migrate`. Setup keeps that file, so the 
-
-... (truncated)]]></description>
-    <pubDate>Thu, 03 Dec 2026 20:06:23 GMT</pubDate>
   </item>
   <item>
     <title>[coreos/go-oidc] v3.22.0</title>
@@ -518,13 +593,6 @@ Release Notes]]></description>
 
 ... (truncated)]]></description>
     <pubDate>Wed, 02 Dec 2026 15:42:12 GMT</pubDate>
-  </item>
-  <item>
-    <title>[uptrace/uptrace] v2.2.0-rc.1</title>
-    <link>https://github.com/uptrace/uptrace/releases/tag/v2.2.0-rc.1</link>
-    <guid isPermaLink="true">https://github.com/uptrace/uptrace/releases/tag/v2.2.0-rc.1</guid>
-    <description><![CDATA[CHANGELOG]]></description>
-    <pubDate>Wed, 02 Dec 2026 14:15:38 GMT</pubDate>
   </item>
   <item>
     <title>[axios/axios] v1.22.0</title>
@@ -805,29 +873,6 @@ Median times of 0.65.0 → 0.66:
     <pubDate>Mon, 30 Nov 2026 16:02:44 GMT</pubDate>
   </item>
   <item>
-    <title>[oxc-project/oxc] oxlint v1.96.0 (oxlint_v1.96.0)</title>
-    <link>https://github.com/oxc-project/oxc/releases/tag/oxlint_v1.96.0</link>
-    <guid isPermaLink="true">https://github.com/oxc-project/oxc/releases/tag/oxlint_v1.96.0</guid>
-    <description><![CDATA[### 🚀 Features
-
-- 1ca8aaa linter/jsdoc/require-template-description: Require descriptions for template tags (#30279) (Jonghyeon Ko)
-- f0094e6 linter: Add jest/vitest padding-around-all (#30035) (Cameron)
-- 0178451 linter: Add jest/vitest padding-around-expect-groups (#30034) (Cameron)
-- 3f85897 linter: Add jest/vitest padding-around-describe-blocks (#30033) (Cameron)
-- 56ad0d2 linter: Add jest/vitest padding-around-before-each-blocks (#30032) (Cameron)
-- 1f6bbcc linter: Add jest/vitest padding-around-before-all-blocks (#30031) (Cameron)
-- c6bf936 linter: Add jest/vitest padding-around-after-each-blocks (#30030) (Cameron)
-
-### 🐛 Bug Fixes
-
-- d3b83d8 ast/estree: Type `TSModuleDeclaration.body` as optional `TSModuleBlock` (#30511) (oxc-captain[bot])
-- b4f2f4d linter/eslint/no-empty: Only delete the empty construct in suggestions (#30413) (Cameron)
-- eef83a0 linter/typescript/no-extraneous-class: Make class deletion a dangerous suggestion that keeps valid syntax (#30415) (C
-
-... (truncated)]]></description>
-    <pubDate>Mon, 30 Nov 2026 12:55:42 GMT</pubDate>
-  </item>
-  <item>
     <title>[floci-io/floci] 2.6.0</title>
     <link>https://github.com/floci-io/floci/releases/tag/2.6.0</link>
     <guid isPermaLink="true">https://github.com/floci-io/floci/releases/tag/2.6.0</guid>
@@ -1055,22 +1100,6 @@ The `Source code (zip)` or `Source code (tar.gz)` in `Assets` are automatically 
 
 - @james-elicx]]></description>
     <pubDate>Thu, 26 Nov 2026 13:58:55 GMT</pubDate>
-  </item>
-  <item>
-    <title>[BabylonJS/Babylon.js] 9.38.0</title>
-    <link>https://github.com/BabylonJS/Babylon.js/releases/tag/9.38.0</link>
-    <guid isPermaLink="true">https://github.com/BabylonJS/Babylon.js/releases/tag/9.38.0</guid>
-    <description><![CDATA[### Addons
-
-- Atmosphere depth improvements - by kircher1 (#19226)
-
-### Core
-
-- WebGPU: dispose the pipeline context of every released effect - by vladosskins178 (#19225)
-- Keep Quaternion.toEulerAngles accurate close to a 90 degree pitch - by SwastikTripathi (#19220)
-- Add opt-in WebGL clip control for a depth range - by BarthPaleologue (#19209)
-- NativeEngine: support raw 2D array updates, layer image uploads and mip storage - [_Bug Fix_] by bkaradzic-microsoft (#19219)]]></description>
-    <pubDate>Thu, 26 Nov 2026 13:27:16 GMT</pubDate>
   </item>
 </channel>
 </rss>
