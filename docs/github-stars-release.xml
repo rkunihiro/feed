@@ -5,8 +5,281 @@
   <link>https://github.rkunihiro.dev/</link>
   <description>Recent releases from repositories starred by rkunihiro</description>
   <language>ja</language>
-  <lastBuildDate>Mon, 07 Dec 2026 22:01:21 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 22:01:18 GMT</lastBuildDate>
   <atom:link href="https://github.rkunihiro.dev/feed/github-stars-release.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>[MasterKale/SimpleWebAuthn] v14.2.0</title>
+    <link>https://github.com/MasterKale/SimpleWebAuthn/releases/tag/v14.2.0</link>
+    <guid isPermaLink="true">https://github.com/MasterKale/SimpleWebAuthn/releases/tag/v14.2.0</guid>
+    <description><![CDATA[**Changes:**
+
+- **[server]** `generateRegistrationOptions` now includes ES384 (ECDSA with P-384) in its default list of supported public key algorithms, preferred over EdDSA, ES256, and RS256. ML-DSA-44 remains the most preferred algorithm in runtimes that support PQC (#842)
+- **[browser]** `startRegistration` and `startAuthentication` have gained new `overrideCreateOptions` and `overrideGetOptions` arguments, respectively, to modify the raw options that these methods are preparing to pass to WebAuthn. These "escape hatches" make it possible to use newer OS and browser passkey features, like Chrome's Immediate UI mode, that are not yet part of the WebAuthn spec. See for more info (#840)
+- **[server]** `verifyRegistrationResponse` now checks `crossOrigin` and `topOrigin` like `verifyAuthenticationResponse` does, and accepts a similar, new `expectedTopOrigin` argument. Cross-origin responses that report a `topOrigin` will be rejected unless it matches `expectedTopOrigin`. See for mor
+
+... (truncated)]]></description>
+    <pubDate>Tue, 08 Dec 2026 20:54:38 GMT</pubDate>
+  </item>
+  <item>
+    <title>[aws/aws-sdk-js-v3] v3.1187.0</title>
+    <link>https://github.com/aws/aws-sdk-js-v3/releases/tag/v3.1187.0</link>
+    <guid isPermaLink="true">https://github.com/aws/aws-sdk-js-v3/releases/tag/v3.1187.0</guid>
+    <description><![CDATA[#### 3.1187.0(2026-12-08)
+
+##### Documentation Changes
+
+* document clock skew correction in CLIENTS.md (#8461) (380207de)
+
+##### New Features
+
+* **clients:** update client endpoints as of 2026-12-08 (76f6fcb1)
+* **client-medialive:** AWS Elemental MediaLive adds motion graphics overlays for Smart crop outputs, letting you render separate HTML graphics on smart-cropped video descriptions. (16fa6a26)
+* **client-resiliencehubv2:** AWS Resilience Hub adds resilience scores for services, with configurable weights and thresholds, score history, and the score on each service. It also adds the "Failed to complete" test run status and a reasonCode field explaining why a test run did not pass. (b11df86b)
+* **client-startups:** Initial release of the AWS Startups service (97ba3a03)
+* **client-invoicing:** Adds the GetEinvoiceDocument operation, which returns one of your e-invoices as a document in a standard e-invoicing format, and adds the CUSTOM procurement portal option with optional contacts 
+
+... (truncated)]]></description>
+    <pubDate>Tue, 08 Dec 2026 20:11:57 GMT</pubDate>
+  </item>
+  <item>
+    <title>[aws/aws-sdk-go-v2] Release (2026-12-08) (release-2026-12-08)</title>
+    <link>https://github.com/aws/aws-sdk-go-v2/releases/tag/release-2026-12-08</link>
+    <guid isPermaLink="true">https://github.com/aws/aws-sdk-go-v2/releases/tag/release-2026-12-08</guid>
+    <description><![CDATA[## General Highlights
+* **Dependency Update**: Update to smithy-go v1.29.0.
+* **Dependency Update**: Updated to the latest SDK module versions
+
+## Module Highlights
+* `github.com/aws/aws-sdk-go-v2/service/connectcontactlens`: [v1.46.0](service/connectcontactlens/CHANGELOG.md#v1460-2026-12-08)
+ * **Feature**: Amazon Connect Contact Lens real-time analysis now returns automated interaction summaries, interaction stage, and DTMF or voice input type for self-service IVR segments.
+* `github.com/aws/aws-sdk-go-v2/service/evs`: [v1.26.0](service/evs/CHANGELOG.md#v1260-2026-12-08)
+ * **Feature**: Amazon EVS adds support for the i7ie.metal-24xl EC2 bare metal instance type for self-deployed VMware Cloud Foundation environments. This instance type uses local NVMe instance storage with vSAN, like i7i.metal-24xl.
+* `github.com/aws/aws-sdk-go-v2/service/invoicing`: [v1.26.0](service/invoicing/CHANGELOG.md#v1260-2026-12-08)
+ * **Feature**: Adds the GetEinvoiceDocument operation, which returns one of
+
+... (truncated)]]></description>
+    <pubDate>Tue, 08 Dec 2026 19:45:05 GMT</pubDate>
+  </item>
+  <item>
+    <title>[cloudflare/workers-sdk] @cloudflare/build-output-utils@1.0.0</title>
+    <link>https://github.com/cloudflare/workers-sdk/releases/tag/%40cloudflare/build-output-utils%401.0.0</link>
+    <guid isPermaLink="true">https://github.com/cloudflare/workers-sdk/releases/tag/%40cloudflare/build-output-utils%401.0.0</guid>
+    <description><![CDATA[### Major Changes
+
+- #17463 `af3353f` Thanks @jamesopstad! - Release `@cloudflare/build-output-utils` 1.0
+
+ This is the first stable release of the utilities for reading and writing Build Output v1. Releases are now published under the `latest` npm dist-tag instead of `rc`, and breaking changes will only be made in a new major version.
+
+### Patch Changes
+
+- #17450 `bf8dcea` Thanks @dependabot! - Update `DEFAULT_COMPAT_DATE` to 2026-12-07
+
+ Use the bundled workerd release's compatibility date by default when scaffolding new projects or when no compatibility date is configured.
+
+- Updated dependencies [`ed127d7`, `af3353f`, `af3353f`, `bf8dcea`, `d45921e`]:
+ - @cloudflare/config@1.0.0]]></description>
+    <pubDate>Tue, 08 Dec 2026 18:27:27 GMT</pubDate>
+  </item>
+  <item>
+    <title>[modelcontextprotocol/typescript-sdk] @modelcontextprotocol/server-legacy@2.5.0</title>
+    <link>https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/%40modelcontextprotocol/server-legacy%402.5.0</link>
+    <guid isPermaLink="true">https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/%40modelcontextprotocol/server-legacy%402.5.0</guid>
+    <description><![CDATA[### Patch Changes
+
+- Updated dependencies [`bb3111f`]:
+ - @modelcontextprotocol/core@2.5.0]]></description>
+    <pubDate>Tue, 08 Dec 2026 15:38:59 GMT</pubDate>
+  </item>
+  <item>
+    <title>[sveltejs/kit] @sveltejs/adapter-cloudflare@10.0.0</title>
+    <link>https://github.com/sveltejs/kit/releases/tag/%40sveltejs/adapter-cloudflare%4010.0.0</link>
+    <guid isPermaLink="true">https://github.com/sveltejs/kit/releases/tag/%40sveltejs/adapter-cloudflare%4010.0.0</guid>
+    <description><![CDATA[### Major Changes
+
+- breaking: configure Cloudflare Workers deployments with `cloudflare.config.ts` instead of a Wrangler configuration file (#17707)
+
+- breaking: require `@sveltejs/kit` 3.4.0 or later (#17899)
+
+- breaking: replace the `platformProxy` option with `persistState` and `remoteBindings` (#17707)
+
+- breaking: remove the `config` option. The adapter reads `cloudflare.config.ts` from the root of your Vite project (#17707)
+
+- breaking: store the data of local bindings in `<path>/v3` during `vite dev`, same as `vite preview` (#17900)
+
+### Patch Changes
+
+- Updated dependencies:
+ - @sveltejs/kit@3.5.2]]></description>
+    <pubDate>Tue, 08 Dec 2026 15:11:29 GMT</pubDate>
+  </item>
+  <item>
+    <title>[OpenHands/OpenHands] v1.51.0</title>
+    <link>https://github.com/OpenHands/OpenHands/releases/tag/v1.51.0</link>
+    <guid isPermaLink="true">https://github.com/OpenHands/OpenHands/releases/tag/v1.51.0</guid>
+    <description><![CDATA[## 1.51.0 (2026-12-08)
+
+<!-- Release notes generated using configuration in .github/release.yml at main -->
+
+## What's Changed
+### Features
+* feat(projects): turn a conversation into a project by @enyst in 
+* feat(projects): start a new project from an existing conversation by @enyst in 
+### Bug Fixes
+* fix: checklist server persistence by @parkermerritt05 in 
+* fix(canvas): advance Debian snapshot for OpenSSL fixes by @neubig in 
+* fix(chat): link ACP auth errors to Cloud agent settings when locked to Cloud by @neubig in 
+* fix(events): take event source and execution status from the typescript-client by @enyst in 
+* fix(docker): require patched filelock in the Canvas image by @neubig in 
+* fix(command-menu): keep focus when opened over the mobile drawer by @VascoSch92 in 
+* fix(projects): fit the New and Edit project dialogs on a phone by @enyst in 
+### Maintenance
+* ci: run pr, PR Artifacts and release ready on pull_request by @enyst in 
+* chore(deps): bump @tanstack/react-virtual f
+
+... (truncated)]]></description>
+    <pubDate>Tue, 08 Dec 2026 14:47:47 GMT</pubDate>
+  </item>
+  <item>
+    <title>[BabylonJS/Babylon.js] 9.39.0</title>
+    <link>https://github.com/BabylonJS/Babylon.js/releases/tag/9.39.0</link>
+    <guid isPermaLink="true">https://github.com/BabylonJS/Babylon.js/releases/tag/9.39.0</guid>
+    <description><![CDATA[### Addons
+
+- Fix typos in comments - by JayPokale (#19339)
+
+### Core
+
+- NodeMaterial: convert a vec4 to linear space in WGSL - by enriqxxx (#19347)
+- Fix WebGPU GPU picking render-target coordinates - [_Bug Fix_] by Popov72 (#19341)
+- Fix black screenshots when switching away from a camera with SSAO2 - by waywardmonkeys (#19235)
+- Fix typos in comments - by JayPokale (#19339)
+- EffectWrapper.updateEffect: release the effect it replaces, so it leaves the compiled effects cache - by vladosskins178 (#19324)
+- Floating origin: keep the offset matrix update flag while its inputs are unchanged - by vladosskins178 (#19316)
+- Use the current camera for opaque and alpha-test distance sorts - by matthargett (#19291)
+- Honor projectionLayerInit.textureUsage in WebGPU XR sessions - by matthargett (#19296)
+- Apply shadow maps to OpenPBRMaterial - by waywardmonkeys (#19242)
+- Issue the clear of a camera's target lazily, after the render targets rendered first - by matthargett (#19297)
+- Reuse uncha
+
+... (truncated)]]></description>
+    <pubDate>Tue, 08 Dec 2026 14:09:38 GMT</pubDate>
+  </item>
+  <item>
+    <title>[denoland/rusty_v8] v158.1.0</title>
+    <link>https://github.com/denoland/rusty_v8/releases/tag/v158.1.0</link>
+    <guid isPermaLink="true">https://github.com/denoland/rusty_v8/releases/tag/v158.1.0</guid>
+    <description><![CDATA[No release notes provided.]]></description>
+    <pubDate>Tue, 08 Dec 2026 12:11:08 GMT</pubDate>
+  </item>
+  <item>
+    <title>[nanaism/yomiyasu] v3.5.0</title>
+    <link>https://github.com/nanaism/yomiyasu/releases/tag/v3.5.0</link>
+    <guid isPermaLink="true">https://github.com/nanaism/yomiyasu/releases/tag/v3.5.0</guid>
+    <description><![CDATA[yomiyasu v3.5.0 を公開しました。
+v3.4.1 のあとにいただいた issue と PR に対応したバージョンです。
+推敲の手順の本体（SKILL.md）は、バージョンの行のほかは v3.4.1 のままです。
+
+## 背景と課題
+
+yomiyasu には、推敲の前と後を比べて意味が変わった恐れのある所を知らせる diff、言い回しを指摘する lint、推敲の前後を登録して検査の記録を残す check と、それをエージェントの流れに組み込むフックがあります。v3.4.1 の公開のあと、3人の方からこれらの見落としと誤りの報告をいただきました。
+
+Nigreb さんからは午後の時刻を24時制に書いた推敲などで、v3.3.0 では知らせていたのに v3.4.1 では知らせない11の形をいただきました（issue #78）。v3.4.0 では午後3時を15時と書き直しただけの推敲を数値の変化に数えないようにしました。その打ち消しのために、始まりの時刻を締切の時刻に書き換えた推敲や、項目の名前の形によっては時刻を入れ替えた推敲まで知らせなくなっていました。
+
+yutaro1985 さんからは再現の手順と直し方の案をそえて、diff の時刻・保証・宛名の見落とし、lint のリストとコードの囲みの境目、check の登録と検査の記録の食い違い、フックの照合と案内、推敲の手順の文書の例など、12の issue と2つの PR をいただきました。norinity1103 さんからはかっこの記号そのものをかぎかっこで囲んだ文で、diff がかぎかっこの対応を取り違えるという報告と、直し方の案をいただきました（issue #83）。
+
+## v3.5.0 で変わったこと
+
+- 時刻: 時刻が1つずつの文では、始まりか終わりかを文の中の語（始まる、締切、閉店 など）で見て、役目が変わった書き換えは24時制で同じ値でも知らせます（から → まで のような語どうしは v3.4.1 と同じく知らせません）。項目の名前を取る形も広げました。名前のあとに のみなさん・たち などが付いた名前（保護者のみなさんは）、「：」で書いた時間割、英数字の名前（Team A は）、太字の名前で入れ替えた時刻を知らせます。2つの文をまとめたり1つの文を分けたりしながら入れ替えた時刻も知らせます。同
+
+... (truncated)]]></description>
+    <pubDate>Tue, 08 Dec 2026 08:55:26 GMT</pubDate>
+  </item>
+  <item>
+    <title>[microsoft/apm] v0.40.0</title>
+    <link>https://github.com/microsoft/apm/releases/tag/v0.40.0</link>
+    <guid isPermaLink="true">https://github.com/microsoft/apm/releases/tag/v0.40.0</guid>
+    <description><![CDATA[### Highlights
+
+- `apm list` is now an offline inventory of your agent config: every skill, agent, instruction, hook, plugin and MCP server on disk for each detected harness, at project and user scope, grouped by folder with package, pin and lock state; `-f json` gives a versioned document. (#5812, #5916)
+- New `pi` target for the Pi coding agent: skills in `.agents/skills/`, prompts in `.pi/prompts/`, instructions in `AGENTS.md` and MCP servers in `.pi/mcp.json` (user scope under `~/.pi/agent/` or `$PI_CODING_AGENT_DIR`); auto-detected and part of `--target all`. (closes #2908, #5771, #5785, #5906)
+- `apm install` is faster, most of all with many local plugins: fewer modules at start-up, one walk per package, copy-on-write clones, and reuse of verified local plugin copies and stored records for the `apm compile -g` hint. (#5839, #5840, #5841, #5842, #5843, #5849, #5852, #5858, #5866, #5870, #5876)
+
+### Breaking changes and upgrade notes
+
+- Bare `apm list` no longer prints `apm.yml` sc
+
+... (truncated)]]></description>
+    <pubDate>Tue, 08 Dec 2026 07:29:21 GMT</pubDate>
+  </item>
+  <item>
+    <title>[aardappel/goose] Goose v2026.6 (v2026.6)</title>
+    <link>https://github.com/aardappel/goose/releases/tag/v2026.6</link>
+    <guid isPermaLink="true">https://github.com/aardappel/goose/releases/tag/v2026.6</guid>
+    <description><![CDATA[Prebuilt compilers with the blessed packages (gfx, audio, ui, physics) compiled in. Unpack anywhere and put the directory on PATH; see "Install a release" in README.md for what each platform needs besides, and for checking a download against SHA256SUMS.
+
+
+## What's Changed
+* Prevent silent truncation of self-relative offsets by @bgourlie in 
+* Diagnose bare carriage returns in Goose source by @Fasky05 in 
+* Reject overflowing rand_range bounds by @Fasky05 in 
+* Check a trailing block's value against the block's own scope by @SorinS in 
+* Suppress redundant reference warnings in generic calls by @Golden007-prog in 
+* Add mul_hi, mul_wide, add_carry and sub_borrow to std for 64-bit limbs by @SorinS in 
+* Name the NUL byte tests' files so that Windows can create them by @SorinS in 
+* Keep sleep_ms sleeping when a signal handler runs by @SorinS in 
+* Document how to install Goose using mise by @wfouche in 
+* goose run -g: Goose backtraces on a crash or an abort by @SorinS in 
+* Give a macO
+
+... (truncated)]]></description>
+    <pubDate>Tue, 08 Dec 2026 07:18:18 GMT</pubDate>
+  </item>
+  <item>
+    <title>[honojs/hono] v5.0.0</title>
+    <link>https://github.com/honojs/hono/releases/tag/v5.0.0</link>
+    <guid isPermaLink="true">https://github.com/honojs/hono/releases/tag/v5.0.0</guid>
+    <description><![CDATA[Hono v5.0.0 is now available! Smaller, and the first agent-first Hono.
+
+This is a major release. Hono gets smaller. The package is about half the size: `hono` is ESM only, the runtime adapters move to their own packages, and deprecated APIs are removed. It also adds a new way to write handlers and Signals for Hono JSX. And with Hono CLI 1.0, the new starter templates and the Hono skills, Hono is agent-first.
+
+1. ESM only
+2. Runtime adapters in `@hono/*` packages
+3. `hono/handler` and `defineHandler`
+4. Signals for Hono JSX
+5. Agent-first
+
+There are breaking changes. Please read the Migration Guide before you upgrade.
+
+## About half the size
+
+The `hono` package is about half the size of v4.
+
+<img width="1800" height="900" alt="size" src="" />
+
+| | v4.13.23 | v5.0.0 | |
+| -------------- | -------- | ------- | -------- |
+| Install size | 1.32 MB | 0.71 MB | **-46%** |
+| Files | 577 | 318 | -45% |
+| Tarball | 251 KB | 172 KB | -32% |
+
+This is because the CommonJS bu
+
+... (truncated)]]></description>
+    <pubDate>Tue, 08 Dec 2026 02:22:51 GMT</pubDate>
+  </item>
+  <item>
+    <title>[open-webui/open-webui] v0.14.0</title>
+    <link>https://github.com/open-webui/open-webui/releases/tag/v0.14.0</link>
+    <guid isPermaLink="true">https://github.com/open-webui/open-webui/releases/tag/v0.14.0</guid>
+    <description><![CDATA[### Added
+
+- **Sharing with teams.** Share a project folder, model or knowledge base with a team, then pin it on the team’s overview so members can find it. When an admin enables Teams and grants creation access, people can create public or invite-only teams. Owners can organize subteams. #17858
+- **Programmable automations.** Set up a scheduled check that only calls a model when something changes. Its Python action can read a value with an approved tool, compare it with the last run and save the new value for next time. A run triggered by an external service through a webhook uses the owner’s access too. #35382, #35384, #35378, #35379
+- **Faster chat tabs in Safari.** Folder chats appear sooner in Safari when you already have several tabs open. In testing, the first frame of the third through eighth chat appeared in 0.6–0.8 seconds, down from 1.1–2.0. With eight tabs open, putting the cursor in the message box took 1–4 milliseconds, down from 227–410. #35696, #35703, #35689, #35205, #
+
+... (truncated)]]></description>
+    <pubDate>Mon, 07 Dec 2026 23:23:39 GMT</pubDate>
+  </item>
   <item>
     <title>[pnpm/pnpm] pnpm 12.28 (v12.28.0)</title>
     <link>https://github.com/pnpm/pnpm/releases/tag/v12.28.0</link>
@@ -21,66 +294,6 @@
 
 ... (truncated)]]></description>
     <pubDate>Mon, 07 Dec 2026 21:14:40 GMT</pubDate>
-  </item>
-  <item>
-    <title>[sveltejs/kit] @sveltejs/adapter-cloudflare@9.1.0</title>
-    <link>https://github.com/sveltejs/kit/releases/tag/%40sveltejs/adapter-cloudflare%409.1.0</link>
-    <guid isPermaLink="true">https://github.com/sveltejs/kit/releases/tag/%40sveltejs/adapter-cloudflare%409.1.0</guid>
-    <description><![CDATA[### Minor Changes
-
-- feat: run `vite preview` in workerd with the Cloudflare Vite plugin (#17521)
-
-### Patch Changes
-
-- Updated dependencies:
- - @sveltejs/kit@3.5.1]]></description>
-    <pubDate>Mon, 07 Dec 2026 20:38:51 GMT</pubDate>
-  </item>
-  <item>
-    <title>[aws/aws-sdk-go-v2] Release (2026-12-07) (release-2026-12-07)</title>
-    <link>https://github.com/aws/aws-sdk-go-v2/releases/tag/release-2026-12-07</link>
-    <guid isPermaLink="true">https://github.com/aws/aws-sdk-go-v2/releases/tag/release-2026-12-07</guid>
-    <description><![CDATA[## General Highlights
-* **Dependency Update**: Updated to the latest SDK module versions
-
-## Module Highlights
-* `github.com/aws/aws-sdk-go-v2/service/chimesdkvoice`: [v1.39.0](service/chimesdkvoice/CHANGELOG.md#v1390-2026-12-07)
- * **Feature**: Amazon Chime SDK Voice Connector write operations now list ConflictException as a possible error when concurrent updates to the same Voice Connector conflict.
-* `github.com/aws/aws-sdk-go-v2/service/cloudhsmv2`: [v1.45.0](service/cloudhsmv2/CHANGELOG.md#v1450-2026-12-07)
- * **Feature**: Add PENDING ROLLBACK as a possible CloudHSM Cluster state
-* `github.com/aws/aws-sdk-go-v2/service/connect`: [v1.221.0](service/connect/CHANGELOG.md#v12210-2026-12-07)
- * **Feature**: Adds RegionalAccessUrl to DescribeInstance replication status summaries for Amazon Connect Global Resiliency instances.
-* `github.com/aws/aws-sdk-go-v2/service/groundstation`: [v1.52.0](service/groundstation/CHANGELOG.md#v1520-2026-12-07)
- * **Feature**: Provides ability for custome
-
-... (truncated)]]></description>
-    <pubDate>Mon, 07 Dec 2026 19:41:10 GMT</pubDate>
-  </item>
-  <item>
-    <title>[aws/aws-sdk-js-v3] v3.1186.0</title>
-    <link>https://github.com/aws/aws-sdk-js-v3/releases/tag/v3.1186.0</link>
-    <guid isPermaLink="true">https://github.com/aws/aws-sdk-js-v3/releases/tag/v3.1186.0</guid>
-    <description><![CDATA[#### 3.1186.0(2026-12-07)
-
-##### Chores
-
-* **scripts:**
- * override partitions env in spawnProcess (#7666) (84519ced)
- * add dry-run publishing script (#8435) (8f0318f1)
-
-##### Documentation Changes
-
-* **client-redshift-data:** Documentation updates for using the Amazon Redshift Data API on Amazon Redshift Serverless with express configuration (94267e13)
-
-##### New Features
-
-* **clients:** update client endpoints as of 2026-12-07 (48f8f2d6)
-* **client-assurance:** Minor formatting updates - no functional change (036d016c)
-* **client-connect:** Adds RegionalAccessUrl to DescribeInstance replication status summaries for Amazon Connect Global Resiliency instances. (2bc77d12)
-* **client-storage-gateway:** Adds LDAPS support for S3 File Gateway connections to Active Directory. Use the new UpdateSMBLdapsSettings API to switch directory traffic to LDAPS and upload your CA certificate bundle. DescribeSMBSettings now returns the LDAP transport and each stored certificate's common name, issuer a
-
-... (truncated)]]></description>
-    <pubDate>Mon, 07 Dec 2026 19:36:11 GMT</pubDate>
   </item>
   <item>
     <title>[typescript-eslint/typescript-eslint] v8.75.0</title>
@@ -138,54 +351,6 @@ You can read about our versioning strategy and releases on our website.]]></desc
 
 ... (truncated)]]></description>
     <pubDate>Mon, 07 Dec 2026 10:40:43 GMT</pubDate>
-  </item>
-  <item>
-    <title>[cloudflare/workers-sdk] @cloudflare/autoconfig@0.17.0</title>
-    <link>https://github.com/cloudflare/workers-sdk/releases/tag/%40cloudflare/autoconfig%400.17.0</link>
-    <guid isPermaLink="true">https://github.com/cloudflare/workers-sdk/releases/tag/%40cloudflare/autoconfig%400.17.0</guid>
-    <description><![CDATA[### Minor Changes
-
-- #17281 `8ee591d` Thanks @edmundhung! - Deploy static Astro sites on cf without the Cloudflare adapter
-
- On cf, an Astro site whose config sets `output: "static"` and no adapter is now built with `astro build` and deployed as a static site from `dist`, or the `outDir` its config sets, instead of having the Cloudflare adapter added. Such a site needs no Worker, and its Astro config is left unchanged. A config that cf can't read without running it, such as one built with `mergeConfig`, keeps the adapter setup.
-
-- #16892 `08a05ac` Thanks @edmundhung! - Support Nuxt with the `cf` CLI
-
- Autoconfig now sets up Nuxt projects for `cf` with Nuxt's Vite server builder and the Cloudflare Vite plugin. That builder is experimental and doesn't support Nuxt's server routes, middleware or plugins, so autoconfig stops with an error when a project has any of the `server/api/`, `server/routes/`, `server/middleware/` or `server/plugins/` folders.
-
-### Patch Changes
-
-- #17344 `a23df62` 
-
-... (truncated)]]></description>
-    <pubDate>Mon, 07 Dec 2026 10:31:33 GMT</pubDate>
-  </item>
-  <item>
-    <title>[OpenHands/OpenHands] v1.50.0</title>
-    <link>https://github.com/OpenHands/OpenHands/releases/tag/v1.50.0</link>
-    <guid isPermaLink="true">https://github.com/OpenHands/OpenHands/releases/tag/v1.50.0</guid>
-    <description><![CDATA[## 1.50.0 (2026-12-07)
-
-<!-- Release notes generated using configuration in .github/release.yml at main -->
-
-## What's Changed
-### Features
-* feat(settings): show running OpenHands package versions by @niebloomj in 
-### Bug Fixes
-* fix(chat): skip Web Speech dictation in the desktop app by @VascoSch92 in 
-* fix(chat): raise hook event detail labels to AA contrast on dark themes by @enyst in 
-* fix(runtime): suppress service restarts during stack shutdown by @stefanielizeth73-art in 
-* fix(settings): hide always-on stream toggle by @oleksii-tumanov in 
-* fix(frontend): escape findstr exclusion patterns and bound sort memory (#19823) by @tahabehzad in 
-* fix(vscode): probe editor availability on paused local conversations by @c2-07 in 
-### Maintenance
-* chore(deps): bump the tailwind group across 1 directory with 4 updates by @dependabot[bot] in 
-### Other Changes
-* refactor: name sidebar geometry contracts by @enyst in 
-* refactor: name conversation summary width contracts by @enyst in 
-
-... (truncated)]]></description>
-    <pubDate>Mon, 07 Dec 2026 10:13:23 GMT</pubDate>
   </item>
   <item>
     <title>[TanStack/router] Release 2026-12-05 18:58 (release-2026-12-05-1858)</title>
@@ -470,28 +635,6 @@ We invite you to try the `mongodb` library immediately, and report any issues to
     <pubDate>Wed, 02 Dec 2026 23:44:24 GMT</pubDate>
   </item>
   <item>
-    <title>[aardappel/goose] Goose v2026.5 (v2026.5)</title>
-    <link>https://github.com/aardappel/goose/releases/tag/v2026.5</link>
-    <guid isPermaLink="true">https://github.com/aardappel/goose/releases/tag/v2026.5</guid>
-    <description><![CDATA[Prebuilt compilers with the blessed packages (gfx, audio, ui, physics) compiled in. Unpack anywhere and put the directory on PATH; see "Install a release" in README.md for what each platform needs besides, and for checking a download against SHA256SUMS.
-
-
-## What's Changed
-* Cap formatter indentation for deeply nested input by @ChrisX101010 in 
-* Add trim for slice_pool<u8>, returning free spans to the OS by @johmaru in 
-* Add shared library build mode by @ChrisX101010 in 
-* Fix indefinite hang on std next_pow2, increase its performance, and expand its tests. by @Roadbobek in 
-* Add comparator block overload to std binary_search. by @Roadbobek in 
-* Fix unreachable break in TypeCheck::NoteBreak, record hasbreak flag in NoteBreak only when reachable. by @Roadbobek in 
-* Goose LSP: Reject renames that change resolved bindings by @elcharitas in 
-* Add src_file and src_line, the source location of a call by @Macho0x in 
-* Feature/numeric seperators by @MPALONDON in 
-* Reject bases outside 
-
-... (truncated)]]></description>
-    <pubDate>Wed, 02 Dec 2026 22:38:39 GMT</pubDate>
-  </item>
-  <item>
     <title>[adobe/react-spectrum] React Aria Components v1.23.0 (react-aria-components@1.23.0)</title>
     <link>https://github.com/adobe/react-spectrum/releases/tag/react-aria-components%401.23.0</link>
     <guid isPermaLink="true">https://github.com/adobe/react-spectrum/releases/tag/react-aria-components%401.23.0</guid>
@@ -704,13 +847,6 @@ This release fixes several request-validation and adapter edge cases (nullish UR
     <pubDate>Tue, 01 Dec 2026 18:51:16 GMT</pubDate>
   </item>
   <item>
-    <title>[denoland/rusty_v8] v158.0.0</title>
-    <link>https://github.com/denoland/rusty_v8/releases/tag/v158.0.0</link>
-    <guid isPermaLink="true">https://github.com/denoland/rusty_v8/releases/tag/v158.0.0</guid>
-    <description><![CDATA[No release notes provided.]]></description>
-    <pubDate>Tue, 01 Dec 2026 12:39:19 GMT</pubDate>
-  </item>
-  <item>
     <title>[uxfront-com/styleframe] @styleframe/theme@4.0.0</title>
     <link>https://github.com/uxfront-com/styleframe/releases/tag/%40styleframe/theme%404.0.0</link>
     <guid isPermaLink="true">https://github.com/uxfront-com/styleframe/releases/tag/%40styleframe/theme%404.0.0</guid>
@@ -894,212 +1030,6 @@ Median times of 0.65.0 → 0.66:
 
 ... (truncated)]]></description>
     <pubDate>Mon, 30 Nov 2026 06:51:37 GMT</pubDate>
-  </item>
-  <item>
-    <title>[tauri-apps/tauri] tauri-driver v2.2.0 (tauri-driver-v2.2.0)</title>
-    <link>https://github.com/tauri-apps/tauri/releases/tag/tauri-driver-v2.2.0</link>
-    <guid isPermaLink="true">https://github.com/tauri-apps/tauri/releases/tag/tauri-driver-v2.2.0</guid>
-    <description><![CDATA[<details>
-<summary><em><h4>Cargo Audit</h4></em></summary>
-
-```
-Fetching advisory database from `
- Loaded 1571 security advisories (from /home/runner/.cargo/advisory-db)
- Updating crates.io index
- Scanning Cargo.lock for vulnerabilities (1066 crate dependencies)
-Crate: chrono
-Version: 0.4.41
-Warning: unmaintained
-Title: chrono is unmaintained
-Date: 2026-09-14
-ID: RUSTSEC-2026-0543
-URL: 
-Solution: No fixed upgrade is available!
-
-Crate: fxhash
-Version: 0.2.1
-Warning: unmaintained
-Title: fxhash - no longer maintained
-Date: 2025-09-05
-ID: RUSTSEC-2025-0057
-URL: 
-Solution: No fixed upgrade is available!
-
-Crate: paste
-Version: 1.0.15
-Warning: unmaintained
-Title: paste - no longer maintained
-Date: 2024-10-07
-ID: RUSTSEC-2024-0436
-URL: 
-Solution: No fixed upgrade is available!
-
-Crate: zbus_names
-Version: 4.3.5
-Warning: unmaintained
-Title: `zbus_names` is unmaintained
-Date: 2026-10-16
-ID: RUSTSEC-2026-0371
-URL: 
-Solution: No fixed upgrade is available!
-
-Crate: zvariant
-Version: 5.15.1
-Warning: 
-
-... (truncated)]]></description>
-    <pubDate>Sat, 28 Nov 2026 13:33:56 GMT</pubDate>
-  </item>
-  <item>
-    <title>[nodejs/undici] v8.14.0</title>
-    <link>https://github.com/nodejs/undici/releases/tag/v8.14.0</link>
-    <guid isPermaLink="true">https://github.com/nodejs/undici/releases/tag/v8.14.0</guid>
-    <description><![CDATA[## What's Changed
-* fix(deduplicate): do not deduplicate requests with a body by @arshsmith1 in 
-* feat(decompress): add preserveHeaders option by @domenic in 
-* fix(fetch): preserve falsy abort reasons by @rome-xi in 
-* fix(socks5): handle bracketed IPv6 literals for proxy and target hosts by @hoanle0126 in 
-* fix(cache): restore backing list in place on failed batch operations by @hoanle0126 in 
-* build(deps-dev): bump fast-check from 4.10.2 to 4.10.3 by @dependabot[bot] in 
-* build(deps-dev): bump @fastify/busboy from 3.2.5 to 3.2.6 by @dependabot[bot] in 
-* build(deps-dev): bump borp from 1.0.0 to 1.0.1 by @dependabot[bot] in 
-* fix: destroy HTTP/1 sockets on error by @ferhatelmas in 
-* fix(h2): reset aborted streams with CANCEL by @gabedemesa in 
-* fix(http2): dispatch requests before SETTINGS up to the recommended 100 by @MIbtehajNasar in 
-* test(pool): cover a protocol probe whose request is rejected before dispatch by @MIbtehajNasar in 
-* docs: fix the urllib3 advisory and GOAW
-
-... (truncated)]]></description>
-    <pubDate>Fri, 27 Nov 2026 21:33:49 GMT</pubDate>
-  </item>
-  <item>
-    <title>[opencontainers/runc] runc v1.6.0 -- &quot;All&apos;s well that ends well.&quot; (v1.6.0)</title>
-    <link>https://github.com/opencontainers/runc/releases/tag/v1.6.0</link>
-    <guid isPermaLink="true">https://github.com/opencontainers/runc/releases/tag/v1.6.0</guid>
-    <description><![CDATA[This is the first stable release of the 1.6.z release branch of runc.
-It contains a handful of fixes and a few dependency bumps, including
-one fixing a medium security issue.
-
-This release follows our release and support policy (see RELEASES.md
-for more details). This means that, as of this release:
-
- * The runc 1.3.z (and earlier) release branches are now unsupported.
- * The runc 1.4.z release branch will now only receive high severity
- CVE fixes, and will no longer be supported in less than 6 months
- (end of April 2027).
- * The runc 1.5.z release branch will now only receive security and
- "significant" bugfixes.
- * Users are encouraged to plan migrating to runc 1.6.0 as soon as
- possible.
- * Despite this release being delayed by almost a month, users should
- still expect a runc 1.7.0 release in late April 2027.
-
-### Security ###
-
-This release includes github.com/moby/sys/user v0.5.1, which fixes the
-following medium-severity security issue:
-
-- [CVE-2026-135844]
-
-... (truncated)]]></description>
-    <pubDate>Fri, 27 Nov 2026 21:17:46 GMT</pubDate>
-  </item>
-  <item>
-    <title>[eslint/eslint] v10.16.0</title>
-    <link>https://github.com/eslint/eslint/releases/tag/v10.16.0</link>
-    <guid isPermaLink="true">https://github.com/eslint/eslint/releases/tag/v10.16.0</guid>
-    <description><![CDATA[## Features
-* `7fff57a` feat: add suggestions to `no-new-native-nonconstructor` (#21576) (Pixel)
-* `14e3533` feat: suggest comparing with both `null` and `undefined` in `eqeqeq` (#21577) (Pixel)
-* `0e2a431` feat: handle `TSImportEqualsDeclaration` type imports in `no-shadow` (#21564) (Lê Văn Xuân Hoàn)
-* `a6b2c6d` feat: add suggestions to `no-eq-null` (#21512) (Pixel)
-
-## Bug Fixes
-* `0b43c2d` fix: update dependency @eslint/config-array to ^0.23.7 (#21598) (renovate[bot])
-* `f692882` fix: handle trailing commas in no-unused-vars suggestions (#21570) (Lê Văn Xuân Hoàn)
-* `622db83` fix: add `ESLint.CalculatedConfig` type for `calculateConfigForFile` (#21483) (Pixel)
-* `0d401e5` fix: handle heritage and qualified types in `no-use-before-define` (#21536) (Lê Văn Xuân Hoàn)
-* `b377b08` fix: handle circular references when formatting config errors (#21569) (Lê Văn Xuân Hoàn)
-* `4820790` fix: handle TS assertions on callees in `no-invalid-this` (#21540) (Nitin Kumar)
-* `9fe69d8` fix: skip typ
-
-... (truncated)]]></description>
-    <pubDate>Fri, 27 Nov 2026 16:20:20 GMT</pubDate>
-  </item>
-  <item>
-    <title>[go-sql-driver/mysql] v1.11.0</title>
-    <link>https://github.com/go-sql-driver/mysql/releases/tag/v1.11.0</link>
-    <guid isPermaLink="true">https://github.com/go-sql-driver/mysql/releases/tag/v1.11.0</guid>
-    <description><![CDATA[Changes since v1.10.2.
-
-### Requirements
-
-* The driver now requires Go 1.25 or later. The minimum supported server
- versions are MySQL 8.0 and MariaDB 10.11. (#1803)
-
-### New features
-
-* Add the `tinyInt1IsBool` DSN parameter and `TinyInt1IsBool` functional option,
- disabled by default to preserve numeric `TINYINT` behavior. When enabled,
- signed, non-`ZEROFILL` `TINYINT(1)` columns report `BOOLEAN` and scan types
- `bool` or `sql.NullBool`; zero is returned as `false` and non-zero values as
- `true`. This applies to both text-protocol queries and prepared statements.
- For non-NULL values, enabling the option makes integer scans fail and string
- scans return `"false"` or `"true"` instead of numeric strings. (#1805, #1845)
-
-* Add a pluggable authentication system with the `AuthPlugin` interface,
- `AuthContext`, and `RegisterAuthPlugin`. Custom plugins receive the connection
- context and an immutable snapshot of the selected credentials, established
- transport, and configured RSA public ke
-
-... (truncated)]]></description>
-    <pubDate>Fri, 27 Nov 2026 12:55:45 GMT</pubDate>
-  </item>
-  <item>
-    <title>[project-tsurugi/tsurugidb] 1.14.0</title>
-    <link>https://github.com/project-tsurugi/tsurugidb/releases/tag/1.14.0</link>
-    <guid isPermaLink="true">https://github.com/project-tsurugi/tsurugidb/releases/tag/1.14.0</guid>
-    <description><![CDATA[### Release Notes
-- Tsurugi 1.14.0 - Release Notes (en)
-- Tsurugi 1.14.0 - Release Notes (ja)
-- Tsurugi 1.14.0 - Changelog
-- Tsurugi 1.14.0 - Known Issues (en)
-- Tsurugi 1.14.0 - Known Issues (ja)
-
-#### Download installer archive
-
-```sh
-curl -OL 
-```
-
-#### Download Docker image
-
-```sh
-docker pull ghcr.io/project-tsurugi/tsurugidb:1.14.0
-```
-
-> [!WARNING] 
-The `Source code (zip)` or `Source code (tar.gz)` in `Assets` are automatically generated links by GitHub, and these archives does not contain files needed for installation.]]></description>
-    <pubDate>Thu, 26 Nov 2026 23:49:52 GMT</pubDate>
-  </item>
-  <item>
-    <title>[cloudflare/vinext] @vinext/cloudflare@1.5.0</title>
-    <link>https://github.com/cloudflare/vinext/releases/tag/%40vinext/cloudflare%401.5.0</link>
-    <guid isPermaLink="true">https://github.com/cloudflare/vinext/releases/tag/%40vinext/cloudflare%401.5.0</guid>
-    <description><![CDATA[### Features
-
-- **Cloudflare:** support custom request headers during --warm-cache deploys (#4787)
-
-### Bug Fixes
-
-- **Build:** guard every output directory that vinext or Vite empties (#4778)
-- **Build:** write the build output under Vite's build.outDir (#4774)
-- **Cloudflare:** warm file-based metadata routes (#4788)
-
-### Contributors
-
-- @james-elicx]]></description>
-    <pubDate>Thu, 26 Nov 2026 13:58:55 GMT</pubDate>
   </item>
 </channel>
 </rss>
