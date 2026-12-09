@@ -5,8 +5,222 @@
   <link>https://github.rkunihiro.dev/</link>
   <description>Recent releases from repositories starred by rkunihiro</description>
   <language>ja</language>
-  <lastBuildDate>Tue, 08 Dec 2026 22:01:18 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 22:01:39 GMT</lastBuildDate>
   <atom:link href="https://github.rkunihiro.dev/feed/github-stars-release.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>[semgrep/semgrep] Release v1.189.0 (v1.189.0)</title>
+    <link>https://github.com/semgrep/semgrep/releases/tag/v1.189.0</link>
+    <guid isPermaLink="true">https://github.com/semgrep/semgrep/releases/tag/v1.189.0</guid>
+    <description><![CDATA[## 1.189.0 - 2026-12-09
+
+### ### Added
+
+- Supply Chain: a `Pipfile` that has no `Pipfile.lock` next to it is now scanned as a project instead of being left out. With `--allow-local-builds` and dependency paths on (as in lockfileless scans), pipenv locks the `[packages]` of a temporary copy of the `Pipfile` and installs from it (dev packages are not reported, so they are not locked): exact versions and transitive dependencies are reported, no `Pipfile.lock` or virtualenv is written into the scanned folder, and a pipenv failure is reported for that project. Such a `Pipfile` is not resolved, with an error that says why and asks for its `Pipfile.lock`, when the temporary copy might not resolve the same as the `Pipfile` in place: when it takes a package from a local path or file, when a `.env` file sits next to it, when a package source is not an ` or ` URL, when it does not fully parse, or when a package entry uses a key or value that pipenv would not read as a plain index requirement or a
+
+... (truncated)]]></description>
+    <pubDate>Wed, 09 Dec 2026 21:10:09 GMT</pubDate>
+  </item>
+  <item>
+    <title>[Comfy-Org/ComfyUI] v0.48.0</title>
+    <link>https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.0</link>
+    <guid isPermaLink="true">https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.0</guid>
+    <description><![CDATA[## Highlights
+
+* Ideogram 4.6
+* Spark attention on both Nvidia and AMD: use the "Model Sparse Attention" node.
+* Fast PAN2
+* 38 layers yue 2 finetune
+* Direct3D-V3
+* Many frontend node graph UX improvements.
+
+## What's Changed
+
+* background_removal: match BiRefNet's training normalization and resolution by @maromri in 
+* [Partner Nodes] feat(Viggle): add Video Remix nodes by @bigcat88 in 
+* [Partner Nodes] chore(Tripo): update price badges by @bigcat88 in 
+* [Partner Nodes] feat(Bria): add Bria Upscale Exact node by @bigcat88 in 
+* [Partner Nodes] feat(VEED): add Fabric H3 node by @bigcat88 in 
+* [Partner Nodes] chore(HeyGen): update HeyGen Video price badges by @bigcat88 in 
+* Warn when the served frontend is too old for the agent panel by @christian-byrne in 
+* [Partner Nodes] feat(ByteDance): add Talking Avatar node with OmniHuman 2.0 by @bigcat88 in 
+* fix(assets): an EXR with no frame skips its upload preview by @synap5e in 
+* chore: bump comfyui-workflow-templ
+
+... (truncated)]]></description>
+    <pubDate>Wed, 09 Dec 2026 20:37:32 GMT</pubDate>
+  </item>
+  <item>
+    <title>[aws/aws-sdk-go-v2] Release (2026-12-09) (release-2026-12-09)</title>
+    <link>https://github.com/aws/aws-sdk-go-v2/releases/tag/release-2026-12-09</link>
+    <guid isPermaLink="true">https://github.com/aws/aws-sdk-go-v2/releases/tag/release-2026-12-09</guid>
+    <description><![CDATA[## General Highlights
+* **Feature**: Build the legacy endpoint partition tables and region regular expressions lazily on first use instead of at package initialization, which reduces startup allocations and binary size.
+* **Feature**: Reduce the size of generated schema code. This does not change client behavior or the exported API.
+* **Dependency Update**: Updated to the latest SDK module versions
+
+## Module Highlights
+* `github.com/aws/aws-sdk-go-v2/service/agentregistry`: [v1.10.0](service/agentregistry/CHANGELOG.md#v1100-2026-12-09)
+ * **Feature**: Minor formatting changes, no functional change
+* `github.com/aws/aws-sdk-go-v2/service/agentregistrycontrol`: [v1.13.0](service/agentregistrycontrol/CHANGELOG.md#v1130-2026-12-09)
+ * **Feature**: Minor formatting changes, no functional difference
+* `github.com/aws/aws-sdk-go-v2/service/cloudformation`: [v1.88.0](service/cloudformation/CHANGELOG.md#v1880-2026-12-09)
+ * **Feature**: Adds the PutTypePolicy, GetTypePolicy, and DeleteTypePoli
+
+... (truncated)]]></description>
+    <pubDate>Wed, 09 Dec 2026 19:44:05 GMT</pubDate>
+  </item>
+  <item>
+    <title>[aws/aws-sdk-js-v3] v3.1188.0</title>
+    <link>https://github.com/aws/aws-sdk-js-v3/releases/tag/v3.1188.0</link>
+    <guid isPermaLink="true">https://github.com/aws/aws-sdk-js-v3/releases/tag/v3.1188.0</guid>
+    <description><![CDATA[#### 3.1188.0(2026-12-09)
+
+##### Documentation Changes
+
+* **client-elastic-load-balancing-v2:** Update documentation for ELB SslPolicies (a2ae2618)
+* on DOMParser polyfill (#8463) (e33f24e4)
+
+##### New Features
+
+* **clients:** update client endpoints as of 2026-12-09 (0be74d71)
+* **client-iotsitewise:** Adds RedrivePipelineExecution to resume a failed Scenario Discovery pipeline execution by re-running only failed compute nodes, DeletePipelineExecutionArtifacts to delete retained artifacts, and artifact retention configuration on pipelines and executions. (ede5891d)
+* **client-healthlake:** Updates documentation for AWS HealthLake backup and restore operations, adds a length constraint to the ProfileName parameter, and adds warnings to the TransformData documentation (5b5f5bc2)
+* **client-agent-registry-control:** Minor formatting changes, no functional difference (fbb8a59c)
+* **client-mailmanager:** Amazon SES Mail Manager now supports the Reply rule action. Use it in a rule set to se
+
+... (truncated)]]></description>
+    <pubDate>Wed, 09 Dec 2026 19:37:19 GMT</pubDate>
+  </item>
+  <item>
+    <title>[sindresorhus/got] v16.3.0</title>
+    <link>https://github.com/sindresorhus/got/releases/tag/v16.3.0</link>
+    <guid isPermaLink="true">https://github.com/sindresorhus/got/releases/tag/v16.3.0</guid>
+    <description><![CDATA[### Improvements
+
+- Support HTTP/2 over Unix sockets and accept already-connected TLS sockets from `createConnection` with certificate verification enabled by default.
+- Apply `timeout.read` to responses returned directly by hooks or custom request functions.
+- Improve TypeScript inference for `got.extend` and make response body fields optional on errors when Got could not read the body.
+- GET requests with a body and uploads written directly to `got.stream` now bypass the cache. Cached responses, including entries revalidated with a `304`, no longer update the cookie jar.
+
+### Fixes
+
+- Fix HTTP/2 session reuse, TLS hostname handling, and cleanup after cancellation or `GOAWAY`.
+- Preserve redirect history across retries and refresh body headers when a hook replaces the upload.
+- Fix cache key collisions between distinct request URLs and preserve conditional headers during revalidation.
+- Fix pagination with `prefixUrl` alone and skip the delay when `backoff` is `0`.
+- Fix 
+
+... (truncated)]]></description>
+    <pubDate>Wed, 09 Dec 2026 19:22:59 GMT</pubDate>
+  </item>
+  <item>
+    <title>[zed-industries/zed] v1.32.0</title>
+    <link>https://github.com/zed-industries/zed/releases/tag/v1.32.0</link>
+    <guid isPermaLink="true">https://github.com/zed-industries/zed/releases/tag/v1.32.0</guid>
+    <description><![CDATA[This week's release includes a quick way to compare new themes with your current one as you browse the theme picker, a way to switch between staged and unstaged changes in a single-file Git diff, and performance improvements across the app, from more responsive editing and rendering to lower memory use in large projects.
+
+## Features
+
+### Git
+
+- Improved single-file diffs opened from the Git Panel to show staged or unstaged changes based on the selected section. The diff toolbar now has a picker for switching between uncommitted, unstaged, and staged changes without opening a new tab. (#61507, #67661; thanks ApplY3D)
+- Improved scrolling performance with the Git blame gutter visible. (#67574; thanks ptweezy)
+
+### Collaboration
+
+- Improved performance when viewing a screen share on macOS. (#67568; thanks ptweezy)
+
+### Remote Development
+
+- Improved memory usage after closing files in remote projects. (#67440; thanks ptweezy)
+
+### macOS
+
+- Improved input latency on mac
+
+... (truncated)]]></description>
+    <pubDate>Wed, 09 Dec 2026 16:06:59 GMT</pubDate>
+  </item>
+  <item>
+    <title>[hrydgard/ppsspp] v2.0</title>
+    <link>https://github.com/hrydgard/ppsspp/releases/tag/v2.0</link>
+    <guid isPermaLink="true">https://github.com/hrydgard/ppsspp/releases/tag/v2.0</guid>
+    <description><![CDATA[PPSSPP is a cross-platform PSP emulator. See the release announcement for what's new, and the downloads page for all platforms.]]></description>
+    <pubDate>Wed, 09 Dec 2026 13:58:58 GMT</pubDate>
+  </item>
+  <item>
+    <title>[nodejs/node] 2026-12-09, Version 26.15.0 &apos;Lithium&apos; (LTS), @aduh95 (v26.15.0)</title>
+    <link>https://github.com/nodejs/node/releases/tag/v26.15.0</link>
+    <guid isPermaLink="true">https://github.com/nodejs/node/releases/tag/v26.15.0</guid>
+    <description><![CDATA[This is a security release.
+
+### Notable Changes
+
+* (CVE-2026-143941) http2: keep FileHandle alive during in-flight reads (Paolo Insogna) – High
+* (CVE-2026-143942) tls: reset authorized when renegotiating (Tim Perry) – High
+* (CVE-2026-143943) tls: handle bracketed IPv6 server identities (Paolo Insogna) – High
+* (CVE-2026-143948) crypto: avoid prompts when parsing public PEM (Filip Skokan) – High
+* (CVE-2026-143884) http2: detect termination after GOAWAY is sent (Antoine du Hamel) – Medium
+* (CVE-2026-143936) http2: retain inbound DATA memory until consumed (Paolo Insogna) – Medium
+* (CVE-2026-143937) tls: disable resumption for PSK servers with no session id context (Paolo Insogna) – Medium
+* (CVE-2026-143938) tls: treat an explicit empty ca list as own trust store (Paolo Insogna) – Medium
+* (CVE-2026-143940) tls: apply crl of a certificate-less context (Paolo Insogna) – Medium
+* (CVE-2026-143946) fs: harden the one-round-trip read and write jobs (Mohamed Sayed) – Medium
+* (CVE-2026-
+
+... (truncated)]]></description>
+    <pubDate>Wed, 09 Dec 2026 08:56:45 GMT</pubDate>
+  </item>
+  <item>
+    <title>[anomalyco/opencode] v2.5.0</title>
+    <link>https://github.com/anomalyco/opencode/releases/tag/v2.5.0</link>
+    <guid isPermaLink="true">https://github.com/anomalyco/opencode/releases/tag/v2.5.0</guid>
+    <description><![CDATA[### Highlights
+
+- **One connection per remote MCP server**: Remote MCP servers now share one connection across all your open directories instead of opening one per directory, which with many directories open added up to hundreds of connections. Set `pool: false` on a server to opt out. (#68977)
+- **Copilot Auto tiers**: Copilot Auto adds Efficiency, Balance and Intelligence variants, and models load for `COPILOT_GITHUB_TOKEN` connections. (#63093, #69152)
+- **Home search across the server**: Desktop Home search finds sessions by title across the whole server, not only the recent ones. (#68892, #69099)
+
+### Upgrade notes
+
+- **`plugin.use` policy is stricter.** It now checks what npm actually installs, so a Git or URL plugin needs an allow rule for its exact source (`github:acme/plugin`, `git+): wildcards such as `allow acme-*` no longer match Git or URL sources, and under `deny *` they're blocked. Aliases are checked as the real package (`x@npm:pkg` as `pkg`), and a spec npm can't parse
+
+... (truncated)]]></description>
+    <pubDate>Wed, 09 Dec 2026 05:18:41 GMT</pubDate>
+  </item>
+  <item>
+    <title>[openai/codex] 0.175.0 (rust-v0.175.0)</title>
+    <link>https://github.com/openai/codex/releases/tag/rust-v0.175.0</link>
+    <guid isPermaLink="true">https://github.com/openai/codex/releases/tag/rust-v0.175.0</guid>
+    <description><![CDATA[## New Features
+
+- Run Cloud tasks from scripts with `codex exec --cloud`, resume existing Cloud threads, and stream results as JSON. (#65586)
+- `/diff` now shows staged, unstaged, and untracked changes across the entire worktree, even from a subdirectory. (#65094, #65211)
+- Set `tui.max_conversation_width` in `config.toml` to limit the width of conversations and the prompt box on wide terminals. (#65216)
+- Configure Unicode keyboard shortcuts and explore modifier combinations and action labels in the shortcut guide. (#65112, #65176)
+- View rate limits reported by custom model providers in `/status`. (#65091)
+- Agent Plugins can now declare hooks in `plugin.json` using the existing hook approval flow. (#65316)
+
+## Bug Fixes
+
+- Keep the TUI responsive while loading image previews or pasting images from the Windows clipboard in WSL. (#65079, #65083, #65362)
+- Restore Ctrl+C and Ctrl+D on non-ASCII keyboard layouts in supported terminals. (#65162)
+- Preserve directories supplied with `--a
+
+... (truncated)]]></description>
+    <pubDate>Wed, 09 Dec 2026 01:53:45 GMT</pubDate>
+  </item>
+  <item>
+    <title>[fastapi/fastapi] 0.166.0</title>
+    <link>https://github.com/fastapi/fastapi/releases/tag/0.166.0</link>
+    <guid isPermaLink="true">https://github.com/fastapi/fastapi/releases/tag/0.166.0</guid>
+    <description><![CDATA[> FastAPI includes an official skill that helps coding agents use new features and recommended patterns for your installed version. Install it with `uvx library-skills` in your project. See Develop with AI.
+
+### Features
+
+* ✨ Add lifespan dependencies. PR #16891 by @tiangolo.]]></description>
+    <pubDate>Wed, 09 Dec 2026 00:19:57 GMT</pubDate>
+  </item>
   <item>
     <title>[MasterKale/SimpleWebAuthn] v14.2.0</title>
     <link>https://github.com/MasterKale/SimpleWebAuthn/releases/tag/v14.2.0</link>
@@ -19,66 +233,6 @@
 
 ... (truncated)]]></description>
     <pubDate>Tue, 08 Dec 2026 20:54:38 GMT</pubDate>
-  </item>
-  <item>
-    <title>[aws/aws-sdk-js-v3] v3.1187.0</title>
-    <link>https://github.com/aws/aws-sdk-js-v3/releases/tag/v3.1187.0</link>
-    <guid isPermaLink="true">https://github.com/aws/aws-sdk-js-v3/releases/tag/v3.1187.0</guid>
-    <description><![CDATA[#### 3.1187.0(2026-12-08)
-
-##### Documentation Changes
-
-* document clock skew correction in CLIENTS.md (#8461) (380207de)
-
-##### New Features
-
-* **clients:** update client endpoints as of 2026-12-08 (76f6fcb1)
-* **client-medialive:** AWS Elemental MediaLive adds motion graphics overlays for Smart crop outputs, letting you render separate HTML graphics on smart-cropped video descriptions. (16fa6a26)
-* **client-resiliencehubv2:** AWS Resilience Hub adds resilience scores for services, with configurable weights and thresholds, score history, and the score on each service. It also adds the "Failed to complete" test run status and a reasonCode field explaining why a test run did not pass. (b11df86b)
-* **client-startups:** Initial release of the AWS Startups service (97ba3a03)
-* **client-invoicing:** Adds the GetEinvoiceDocument operation, which returns one of your e-invoices as a document in a standard e-invoicing format, and adds the CUSTOM procurement portal option with optional contacts 
-
-... (truncated)]]></description>
-    <pubDate>Tue, 08 Dec 2026 20:11:57 GMT</pubDate>
-  </item>
-  <item>
-    <title>[aws/aws-sdk-go-v2] Release (2026-12-08) (release-2026-12-08)</title>
-    <link>https://github.com/aws/aws-sdk-go-v2/releases/tag/release-2026-12-08</link>
-    <guid isPermaLink="true">https://github.com/aws/aws-sdk-go-v2/releases/tag/release-2026-12-08</guid>
-    <description><![CDATA[## General Highlights
-* **Dependency Update**: Update to smithy-go v1.29.0.
-* **Dependency Update**: Updated to the latest SDK module versions
-
-## Module Highlights
-* `github.com/aws/aws-sdk-go-v2/service/connectcontactlens`: [v1.46.0](service/connectcontactlens/CHANGELOG.md#v1460-2026-12-08)
- * **Feature**: Amazon Connect Contact Lens real-time analysis now returns automated interaction summaries, interaction stage, and DTMF or voice input type for self-service IVR segments.
-* `github.com/aws/aws-sdk-go-v2/service/evs`: [v1.26.0](service/evs/CHANGELOG.md#v1260-2026-12-08)
- * **Feature**: Amazon EVS adds support for the i7ie.metal-24xl EC2 bare metal instance type for self-deployed VMware Cloud Foundation environments. This instance type uses local NVMe instance storage with vSAN, like i7i.metal-24xl.
-* `github.com/aws/aws-sdk-go-v2/service/invoicing`: [v1.26.0](service/invoicing/CHANGELOG.md#v1260-2026-12-08)
- * **Feature**: Adds the GetEinvoiceDocument operation, which returns one of
-
-... (truncated)]]></description>
-    <pubDate>Tue, 08 Dec 2026 19:45:05 GMT</pubDate>
-  </item>
-  <item>
-    <title>[cloudflare/workers-sdk] @cloudflare/build-output-utils@1.0.0</title>
-    <link>https://github.com/cloudflare/workers-sdk/releases/tag/%40cloudflare/build-output-utils%401.0.0</link>
-    <guid isPermaLink="true">https://github.com/cloudflare/workers-sdk/releases/tag/%40cloudflare/build-output-utils%401.0.0</guid>
-    <description><![CDATA[### Major Changes
-
-- #17463 `af3353f` Thanks @jamesopstad! - Release `@cloudflare/build-output-utils` 1.0
-
- This is the first stable release of the utilities for reading and writing Build Output v1. Releases are now published under the `latest` npm dist-tag instead of `rc`, and breaking changes will only be made in a new major version.
-
-### Patch Changes
-
-- #17450 `bf8dcea` Thanks @dependabot! - Update `DEFAULT_COMPAT_DATE` to 2026-12-07
-
- Use the bundled workerd release's compatibility date by default when scaffolding new projects or when no compatibility date is configured.
-
-- Updated dependencies [`ed127d7`, `af3353f`, `af3353f`, `bf8dcea`, `d45921e`]:
- - @cloudflare/config@1.0.0]]></description>
-    <pubDate>Tue, 08 Dec 2026 18:27:27 GMT</pubDate>
   </item>
   <item>
     <title>[modelcontextprotocol/typescript-sdk] @modelcontextprotocol/server-legacy@2.5.0</title>
@@ -620,21 +774,6 @@ We invite you to try the `mongodb` library immediately, and report any issues to
     <pubDate>Thu, 03 Dec 2026 05:42:54 GMT</pubDate>
   </item>
   <item>
-    <title>[semgrep/semgrep] Release v1.188.0 (v1.188.0)</title>
-    <link>https://github.com/semgrep/semgrep/releases/tag/v1.188.0</link>
-    <guid isPermaLink="true">https://github.com/semgrep/semgrep/releases/tag/v1.188.0</guid>
-    <description><![CDATA[## 1.188.0 - 2026-12-02
-
-### ### Changed
-
-- The `--x-parmap` flag, which selects process-based parallelism instead of the default multicore parallelism, is deprecated and will be removed soon. Semgrep now prints a warning when it is used. (deprecate-x-parmap)
-- In patterns, `$...X` inside an array, list or tuple literal (e.g. `[1, $...REST]`) now binds the remaining elements, as it already does among call arguments: the binding can be reused (`[$...A, 3, $...A]`) and interpolated in messages and fixes, and `metavariable-pattern` can search it with `language: generic` (as for `foo($...ARGS)`). Previously `$...X` there was read as a plain identifier and matched nothing. `...` inside a list or tuple pattern (e.g. OCaml `[1; ...; 9]`, Scala `case (1, ..., 9) =>`) now stands for any number of elements instead of exactly one. (list-metavar-ellipsis-and-dots)
-- Rule paths.include and paths.exclude patterns containing a non-trailing slash (such as 'a/b') now match relative to the project root.
-
-... (truncated)]]></description>
-    <pubDate>Wed, 02 Dec 2026 23:44:24 GMT</pubDate>
-  </item>
-  <item>
     <title>[adobe/react-spectrum] React Aria Components v1.23.0 (react-aria-components@1.23.0)</title>
     <link>https://github.com/adobe/react-spectrum/releases/tag/react-aria-components%401.23.0</link>
     <guid isPermaLink="true">https://github.com/adobe/react-spectrum/releases/tag/react-aria-components%401.23.0</guid>
@@ -655,52 +794,6 @@ Release Notes]]></description>
 
 ... (truncated)]]></description>
     <pubDate>Wed, 02 Dec 2026 16:59:31 GMT</pubDate>
-  </item>
-  <item>
-    <title>[vercel/next.js] v16.5.0</title>
-    <link>https://github.com/vercel/next.js/releases/tag/v16.5.0</link>
-    <guid isPermaLink="true">https://github.com/vercel/next.js/releases/tag/v16.5.0</guid>
-    <description><![CDATA[### Core Changes
-
-- Add more metadata to agent upgrade telemetry: #99925
-- perf: reduce build tree view allocations: #99930
-- fix: classify collapsed generated paths from child routes: #99864
-- Upgrade React from `d75b0697-20261006` to `b618bbb4-20261007`: #99879
-- Reland experimental custom webpack support: #99234
-- Don't parse error message lines as stack frames in the server error inspector: #99888
-- Turbopack: Remove webp feature flag, always build with webp enabled: #99964
-- Gate upgrade reminder rules with agentUpgrade: #99990
-- Enable network access for Codex upgrades: #100074
-- Make it possible to disable `turbopackGc`: #100067
-- fix: use EntryKeySide in EntryKey side field: #100053
-- fix: use removePathPrefix instead of regex: #100063
-- Fix root params detection on Windows: #100065
-- Durable use cache: exclude context for path and code hashes: #99898
-- Ensure `workStore.page` is unnormalized for generateStaticParams: #99881
-- fix(codemod): find bundled docs vi
-
-... (truncated)]]></description>
-    <pubDate>Wed, 02 Dec 2026 16:19:47 GMT</pubDate>
-  </item>
-  <item>
-    <title>[zed-industries/zed] v1.31.0</title>
-    <link>https://github.com/zed-industries/zed/releases/tag/v1.31.0</link>
-    <guid isPermaLink="true">https://github.com/zed-industries/zed/releases/tag/v1.31.0</guid>
-    <description><![CDATA[This week's release includes thread-only choices for agent models, profiles, and thinking effort, an Ultrafast response speed for supported OpenAI models, global agent skills in remote projects, faster project scanning, and performance improvements to app layout and terminal rendering.
-
-## Features
-
-### AI
-
-- Added thread-only choices in the Zed Agent's model, profile, and thinking effort pickers. Use `cmd-enter` or `cmd-click` on macOS, or `ctrl-enter` or `ctrl-click` on Linux and Windows, to change the current thread without changing your defaults. (#66869)
-- Added an Ultrafast response speed option for supported OpenAI and ChatGPT Subscription models. (#67184)
-- Added support for global skills from the remote machine's `~/.agents/skills` in SSH, WSL, and dev container projects. (#66767)
-- Added Markdown plans and subagent display for ACP agents. (#67291)
-- Added automatic discovery of Amazon Bedrock models through inference profiles. (#67258; thanks 5herlocked)
-- Added support for c
-
-... (truncated)]]></description>
-    <pubDate>Wed, 02 Dec 2026 16:05:52 GMT</pubDate>
   </item>
   <item>
     <title>[sveltejs/svelte] svelte@5.60.0</title>
@@ -804,28 +897,6 @@ This release fixes several request-validation and adapter edge cases (nullish UR
     <pubDate>Wed, 02 Dec 2026 05:05:17 GMT</pubDate>
   </item>
   <item>
-    <title>[Comfy-Org/ComfyUI] v0.47.0</title>
-    <link>https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.0</link>
-    <guid isPermaLink="true">https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.0</guid>
-    <description><![CDATA[## What's Changed
-* Add Partner Node PR title check by @christian-byrne in 
-* Preserve frontend contract evidence in CodeRabbit reviews by @christian-byrne in 
-* [Partner Nodes] feat(Tripo): add Smart UV node by @bigcat88 in 
-* [Partner Nodes] feat(Ideogram): add Ideogram 4.6 to the Ideogram Text to Image, Edit and Precise Edit nodes by @bigcat88 in 
-* Update workflow templates to v0.11.112 by @comfyui-wiki in 
-* [Partner Nodes] feat(Creatify): add Boreal-H3 and Aurora 2.0 nodes by @bigcat88 in 
-* [Partner Nodes] fix(validation): make aspect-ratio errors show the image size and the allowed range by @bigcat88 in 
-* Add a ModelMergeMiniMaxH3 node. by @comfyanonymous in 
-* Support SPZ v4 in File3DToSplat by @kijai in 
-* docs: restructure README, add docs/installation.md by @deepme987 in 
-* Add regression test for CVE-2024-12882 model download SSRF by @luke-mino-altherr in 
-* Bump comfyui-frontend-package to 1.59.10 by @comfy-pr-bot in 
-* [Partner Nodes] feat(Sync): move sync.
-
-... (truncated)]]></description>
-    <pubDate>Wed, 02 Dec 2026 04:46:26 GMT</pubDate>
-  </item>
-  <item>
     <title>[withastro/astro] @astrojs/vercel@12.0.0</title>
     <link>https://github.com/withastro/astro/releases/tag/%40astrojs/vercel%4012.0.0</link>
     <guid isPermaLink="true">https://github.com/withastro/astro/releases/tag/%40astrojs/vercel%4012.0.0</guid>
@@ -921,25 +992,6 @@ Median times of 0.65.0 → 0.66:
     <pubDate>Tue, 01 Dec 2026 03:04:20 GMT</pubDate>
   </item>
   <item>
-    <title>[nodejs/node] 2026-11-30, Version 24.23.0 &apos;Krypton&apos; (LTS), @aduh95 (v24.23.0)</title>
-    <link>https://github.com/nodejs/node/releases/tag/v24.23.0</link>
-    <guid isPermaLink="true">https://github.com/nodejs/node/releases/tag/v24.23.0</guid>
-    <description><![CDATA[### Notable Changes
-
-* \[`aefc7f00e3`] - **(SEMVER-MINOR)** **buffer**: add `Buffer.stringLength` (Matteo Collina) #66064
-* \[`39e3f12d8f`] - **(SEMVER-MINOR)** **buffer**: add `isLatin1` (James M Snell) #66298
-* \[`cf5baea512`] - **(SEMVER-MINOR)** **doc**: promote Alpine Linux to tier 2 support (Stewart X Addison) #63737
-* \[`2df322ae4b`] - **(SEMVER-MINOR)** **http**: add `isValidHeaderName` and isValidHeaderValue (James M Snell) #66334
-* \[`70f4890467`] - **(SEMVER-MINOR)** **perf\_hooks**: add `histogram.diff` (James M Snell) #66099
-* \[`f1732d2773`] - **(SEMVER-MINOR)** **perf\_hooks**: add `histogram.snapshot` (James M Snell) #66099
-* \[`6c131c036d`] - **(SEMVER-MINOR)** **perf\_hooks**: harden histogram CBOR import validation (James M Snell) #66098
-* \[`19646e46aa`] - **(SEMVER-MINOR)** **process**: return unregister fn from finalization (Matteo Collina) #66482
-* \[`0eedfdfdd0`] - **(SEMVER-MINOR)** **process**: graduate `process.ref`/`unref` from experimental (James M Snell) #
-
-... (truncated)]]></description>
-    <pubDate>Mon, 30 Nov 2026 23:07:40 GMT</pubDate>
-  </item>
-  <item>
     <title>[microsoft/windows-rs] 101</title>
     <link>https://github.com/microsoft/windows-rs/releases/tag/101</link>
     <guid isPermaLink="true">https://github.com/microsoft/windows-rs/releases/tag/101</guid>
@@ -959,77 +1011,6 @@ Median times of 0.65.0 → 0.66:
 
 ... (truncated)]]></description>
     <pubDate>Mon, 30 Nov 2026 18:12:42 GMT</pubDate>
-  </item>
-  <item>
-    <title>[markedjs/marked] v18.4.0</title>
-    <link>https://github.com/markedjs/marked/releases/tag/v18.4.0</link>
-    <guid isPermaLink="true">https://github.com/markedjs/marked/releases/tag/v18.4.0</guid>
-    <description><![CDATA[# 18.4.0 (2026-11-30)
-
-
-### Bug Fixes
-
-* allow lazy continuation after a list item with four spaces after the marker (#4270) (4a8402d)
-* allow zero-padded ordered lists starting at 1 to interrupt paragraphs (#4291) (8193cf0)
-* don't treat a backtick fence with a backtick in its info string as a fence opener (#4268) (9fb076a)
-* ignore undefined renderer, tokenizer, hooks, and extension methods in use (#4266) (7916f9f)
-* keep --option=value values attached to their option and check own defaults in CLI (#4265) (dd9fbbe)
-* keep strong after a word when it contains emphasis (#4285) (52ebce7)
-* keep text after a nested list tight inside a list item (#4269) (b1e75d6)
-* keep Unicode-only content lines in setext headings (#4251) (6d51a1b)
-* normalize line endings for inline parsing (#4283) (f3bfaf6)
-* normalize non-Error extension failures (#4147) (aff65af)
-* preserve distinct internal whitespace in reference labels (#4259) (d46a17d)
-* preserve lexer state when re-lexing quoted list continuatio
-
-... (truncated)]]></description>
-    <pubDate>Mon, 30 Nov 2026 17:03:42 GMT</pubDate>
-  </item>
-  <item>
-    <title>[floci-io/floci-gcp] 0.14.0</title>
-    <link>https://github.com/floci-io/floci-gcp/releases/tag/0.14.0</link>
-    <guid isPermaLink="true">https://github.com/floci-io/floci-gcp/releases/tag/0.14.0</guid>
-    <description><![CDATA[# 0.14.0 (2026-11-30)
-
-
-### Bug Fixes
-
-* **bigquery:** average a NUMERIC value as NUMERIC like BigQuery (#754) (edd4296)
-* **bigquery:** cast a STRUCT to a STRUCT type by field position like BigQuery (#733) (286ad32)
-* **bigquery:** check ORDER BY struct paths in a parenthesized query and not inside a subquery (#705) (eea2b8c)
-* **bigquery:** choose the REGEXP_EXTRACT capture group at run time for a computed pattern like BigQuery (#657) (aea2e00)
-* **bigquery:** close the scripting deviations from #632 (#660) (b48ffb9)
-* **bigquery:** coerce a lowercase t or z STRING parameter where compared with a TIMESTAMP like BigQuery (#670) (dbd70c9), closes #625
-* **bigquery:** coerce a lowercase timestamp parameter in IN, IS DISTINCT FROM and USING joins like BigQuery (#728) (196688a)
-* **bigquery:** coerce numeric results for float variables (#681) (cb01c3f)
-* **bigquery:** group by the select alias before a source column of the same name like BigQuery (#711) (316e643), closes #565
-* **bigquery
-
-... (truncated)]]></description>
-    <pubDate>Mon, 30 Nov 2026 16:02:44 GMT</pubDate>
-  </item>
-  <item>
-    <title>[floci-io/floci] 2.6.0</title>
-    <link>https://github.com/floci-io/floci/releases/tag/2.6.0</link>
-    <guid isPermaLink="true">https://github.com/floci-io/floci/releases/tag/2.6.0</guid>
-    <description><![CDATA[# 2.6.0 (2026-11-30)
-
-### Features
-
-* **account:** implement GetAccountInformation and PutAccountName (#8725) (93c1d39)
-* **apigateway:** generate REST and WebSocket model templates (#9089) (33d873b), closes #TODO #foreach
-* **athena:** check the Glue permissions a DDL statement needs as the caller (#8657) (ef07bfd)
-* **athena:** query and write S3 Tables catalogs (s3tablescatalog/<bucket>) (#8549) (35b03c6)
-* **athena:** run Iceberg CREATE TABLE, DML and VACUUM through Glue's Iceberg REST catalog (#8488) (8206115)
-* **bedrock:** add enforced guardrail configurations (#9449) (7c9382f), closes #7311
-* **bedrock:** include Nova Pro in the foundation model catalog (#9426) (fbbaee3), closes #9078
-* **cloudformation:** apply DynamoDB table ProvisionedThroughput and WarmThroughput (#9113) (f3c2189)
-* **cloudformation:** create and update AWS::EKS::Cluster with EKS Auto Mode (#9284) (ad65187)
-* **cloudformation:** forward ECS task volumes and mounts (#8601) (a35fcfd)
-* **cloudformation:** pro
-
-... (truncated)]]></description>
-    <pubDate>Mon, 30 Nov 2026 06:51:37 GMT</pubDate>
   </item>
 </channel>
 </rss>
