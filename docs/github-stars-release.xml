@@ -5,8 +5,288 @@
   <link>https://github.rkunihiro.dev/</link>
   <description>Recent releases from repositories starred by rkunihiro</description>
   <language>ja</language>
-  <lastBuildDate>Wed, 09 Dec 2026 22:01:39 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 22:01:42 GMT</lastBuildDate>
   <atom:link href="https://github.rkunihiro.dev/feed/github-stars-release.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>[microsoft/playwright] v1.66.0</title>
+    <link>https://github.com/microsoft/playwright/releases/tag/v1.66.0</link>
+    <guid isPermaLink="true">https://github.com/microsoft/playwright/releases/tag/v1.66.0</guid>
+    <description><![CDATA[## 🔁 More control over retries
+
+testConfig.retries, testProject.retries and the `retries` option of test.describe.configure now accept a list of rules that set the number of retries based on the error message. The largest matching `count` applies, and the latest failed attempt decides which rules match:
+
+```js
+// playwright.config.ts
+import { defineConfig } from '@playwright/test';
+
+export default defineConfig({
+ retries: [
+ { count: 1 },
+ { count: 3, condition: /Target crashed|worker process exited unexpectedly/ },
+ ],
+});
+```
+
+New `'deferred'` value for testConfig.retryStrategy queues retries after tests that have not yet run. Unlike `'isolated'`, deferred retries can run in parallel, up to the configured worker limit:
+
+```js
+// playwright.config.ts
+import { defineConfig } from '@playwright/test';
+
+export default defineConfig({
+ retries: 2,
+ retryStrategy: 'deferred',
+});
+```
+
+Learn more about conditional retries and retry strategies.
+
+## 🌐 Project-spe
+
+... (truncated)]]></description>
+    <pubDate>Thu, 10 Dec 2026 20:33:27 GMT</pubDate>
+  </item>
+  <item>
+    <title>[openai/codex] 0.176.0 (rust-v0.176.0)</title>
+    <link>https://github.com/openai/codex/releases/tag/rust-v0.176.0</link>
+    <guid isPermaLink="true">https://github.com/openai/codex/releases/tag/rust-v0.176.0</guid>
+    <description><![CDATA[## New Features
+
+- Approval requests now go directly to you by default. Automatic review remains available through `approvals_reviewer`. (#66480)
+- Search archived chats from the Agents overview, browse their history, and press `R` to restore them. (#65659, #66184, #66360)
+- Paste multiple image files at once and view images in the transcript pager. (#66122, #66189)
+- With `config_tools` enabled, edit and approve proposed reasoning effort and subagent limits for the current session or save them as defaults. (#65897, #65907, #65909, #66127)
+- Compatible terminals can reopen saved local Codex conversations when restoring a pane. (#66383)
+- `codex exec --json` now reports message phases and subagent creation events. (#65606, #66223)
+
+## Bug Fixes
+
+- Switching between threads no longer drops parts of streaming replies or sends pending input to the wrong conversation. (#65646, #66239, #66510)
+- Cloud sessions recover completed replies and queued input after reconnecting. (#66115)
+- Legacy M
+
+... (truncated)]]></description>
+    <pubDate>Thu, 10 Dec 2026 19:52:23 GMT</pubDate>
+  </item>
+  <item>
+    <title>[aws/aws-sdk-go-v2] Release (2026-12-10) (release-2026-12-10)</title>
+    <link>https://github.com/aws/aws-sdk-go-v2/releases/tag/release-2026-12-10</link>
+    <guid isPermaLink="true">https://github.com/aws/aws-sdk-go-v2/releases/tag/release-2026-12-10</guid>
+    <description><![CDATA[## General Highlights
+* **Dependency Update**: Updated to the latest SDK module versions
+
+## Module Highlights
+* `github.com/aws/aws-sdk-go-v2/service/athena`: [v1.71.0](service/athena/CHANGELOG.md#v1710-2026-12-10)
+ * **Feature**: Marks the AuthToken fields returned by GetSessionEndpoint and CreatePresignedNotebookUrl as sensitive, so SDKs and the AWS CLI no longer print the session token in logs or default output.
+* `github.com/aws/aws-sdk-go-v2/service/dsql`: [v1.25.0](service/dsql/CHANGELOG.md#v1250-2026-12-10)
+ * **Feature**: Adds support for point-in-time recovery (PITR) in Amazon Aurora DSQL. Create a new cluster from an existing or deleted cluster at a chosen point in time within the configured retention window of 1-35 days.
+* `github.com/aws/aws-sdk-go-v2/service/ec2`: [v1.354.0](service/ec2/CHANGELOG.md#v13540-2026-12-10)
+ * **Feature**: Adding new reserved volume parameters
+* `github.com/aws/aws-sdk-go-v2/service/elasticloadbalancingv2`: [v1.67.0](service/elasticloadbalancin
+
+... (truncated)]]></description>
+    <pubDate>Thu, 10 Dec 2026 19:41:45 GMT</pubDate>
+  </item>
+  <item>
+    <title>[aws/aws-sdk-js-v3] v3.1189.0</title>
+    <link>https://github.com/aws/aws-sdk-js-v3/releases/tag/v3.1189.0</link>
+    <guid isPermaLink="true">https://github.com/aws/aws-sdk-js-v3/releases/tag/v3.1189.0</guid>
+    <description><![CDATA[#### 3.1189.0(2026-12-10)
+
+##### Documentation Changes
+
+* **client-sesv2:** Fixes the CreateExportJob and ListExportJobs examples, adds a UTC time zone to the StartDate and EndDate values, and corrects the CreatedTimestamp value. (6ee91453)
+
+##### New Features
+
+* **clients:** update client endpoints as of 2026-12-10 (f603e0ae)
+* **client-athena:** Marks the AuthToken fields returned by GetSessionEndpoint and CreatePresignedNotebookUrl as sensitive, so SDKs and the AWS CLI no longer print the session token in logs or default output. (4268b328)
+* **client-s3vectors:** Amazon S3 Vectors now supports server access logging, providing you detailed records of the requests made to your vector buckets. (df1bf5ba)
+* **client-pca-connector-ad:** AWS Private CA Connector for Active Directory now supports FIPS endpoints in the AWS GovCloud (US-East) and AWS GovCloud (US-West) Regions. (baba3032)
+* **client-omics:** Adds the manifestLogStream field to the logLocation returned by GetRun. It names the
+
+... (truncated)]]></description>
+    <pubDate>Thu, 10 Dec 2026 19:39:33 GMT</pubDate>
+  </item>
+  <item>
+    <title>[googleapis/google-cloud-go] universalledger: v0.2.0 (universalledger/v0.2.0)</title>
+    <link>https://github.com/googleapis/google-cloud-go/releases/tag/universalledger/v0.2.0</link>
+    <guid isPermaLink="true">https://github.com/googleapis/google-cloud-go/releases/tag/universalledger/v0.2.0</guid>
+    <description><![CDATA[## 0.2.0 (2026-12-10)
+
+
+### Features
+
+* Update API sources and regenerate (#21123) (f29bf15)]]></description>
+    <pubDate>Thu, 10 Dec 2026 19:36:48 GMT</pubDate>
+  </item>
+  <item>
+    <title>[godotengine/godot] 4.8-stable</title>
+    <link>https://github.com/godotengine/godot/releases/tag/4.8-stable</link>
+    <guid isPermaLink="true">https://github.com/godotengine/godot/releases/tag/4.8-stable</guid>
+    <description><![CDATA[**Godot 4.8** is a feature release improving upon the previous version in many aspects, such as usability and performance. Feature releases also contain new features, but preserve compatibility with previous releases.
+
+Report bugs on GitHub after checking that they haven't been reported:
+- 
+
+----
+
+- Release notes
+- Complete changelog
+- Curated changelog
+
+----
+
+- **Download (GitHub):** Expand **Assets** below]]></description>
+    <pubDate>Thu, 10 Dec 2026 19:16:23 GMT</pubDate>
+  </item>
+  <item>
+    <title>[fastapi/fastapi] 0.167.0</title>
+    <link>https://github.com/fastapi/fastapi/releases/tag/0.167.0</link>
+    <guid isPermaLink="true">https://github.com/fastapi/fastapi/releases/tag/0.167.0</guid>
+    <description><![CDATA[> FastAPI includes an official skill that helps coding agents use new features and recommended patterns for your installed version. Install it with `uvx library-skills` in your project. See Develop with AI.
+
+### Features
+
+* ✨ Support `Annotated` dependencies in `dependencies=` lists. PR #16900 by @tiangolo.
+
+### Docs
+
+* 📝 Show how to share an HTTP client with lifespan dependencies. PR #16894 by @tiangolo.]]></description>
+    <pubDate>Thu, 10 Dec 2026 18:06:57 GMT</pubDate>
+  </item>
+  <item>
+    <title>[aaif-goose/goose] v1.63.0</title>
+    <link>https://github.com/aaif-goose/goose/releases/tag/v1.63.0</link>
+    <guid isPermaLink="true">https://github.com/aaif-goose/goose/releases/tag/v1.63.0</guid>
+    <description><![CDATA[## 🐛 **Bug Fixes**
+
+- Deliver subdirectory hints in tool results to preserve the prompt cache #14144
+- Avoid reloading ancestor hints #13223
+- Default to Claude Sonnet 5.5 for Anthropic provider #14126
+- Preserve reasoning item id in ThinkingContentBlock and replay #13683
+- Omit description field when MCP tool has no description #14079
+- Enable Chrono now feature explicitly in oi-kit #14124
+
+## 🔧 **Improvements**
+
+- Reduce the lean ACP binary size #14117
+- Update rustls and prefer post-quantum key exchange across the workspace #14115
+- Update serde_json to 1.0.157 #14099
+
+## 📚 **Documentation**
+
+- Clarify Desktop-only scope for allowlist #13576]]></description>
+    <pubDate>Thu, 10 Dec 2026 16:52:13 GMT</pubDate>
+  </item>
+  <item>
+    <title>[OpenHands/OpenHands] v1.52.0</title>
+    <link>https://github.com/OpenHands/OpenHands/releases/tag/v1.52.0</link>
+    <guid isPermaLink="true">https://github.com/OpenHands/OpenHands/releases/tag/v1.52.0</guid>
+    <description><![CDATA[## 1.52.0 (2026-12-10)
+
+<!-- Release notes generated using configuration in .github/release.yml at main -->
+
+## What's Changed
+### Features
+* feat(conversation): filter, group and attribute the conversations shared with a team org (OHE-4254) by @hieptl in 
+* feat(sidebar): start a new conversation in a new or the same workspace of a sandbox (OHE-4322) by @hieptl in 
+* feat(settings): consolidate agent setup on Agents page by @malhotra5 in 
+* feat(feature-policy): add a startup feature policy, gating Add Backend first by @DevinVinson in 
+* feat(projects): list projects in the sidebar instead of a projects page by @enyst in 
+* feat: rename Agents sidebar item and expose Edit by @malhotra5 in 
+* feat: add default LLM chooser for agent profiles by @malhotra5 in 
+* feat(projects): say plainly where each conversation stands in the sidebar by @enyst in 
+* feat(customize): browse the whole extensions catalog in one Marketplace by @VascoSch92 in 
+* feat(customize): add marketplaces from other r
+
+... (truncated)]]></description>
+    <pubDate>Thu, 10 Dec 2026 16:00:36 GMT</pubDate>
+  </item>
+  <item>
+    <title>[withastro/astro] @astrojs/node@11.2.0</title>
+    <link>https://github.com/withastro/astro/releases/tag/%40astrojs/node%4011.2.0</link>
+    <guid isPermaLink="true">https://github.com/withastro/astro/releases/tag/%40astrojs/node%4011.2.0</guid>
+    <description><![CDATA[### Minor Changes
+
+- #18323 `169c2fa` Thanks @florian-lefebvre! - Adds support for running a Node adapter build from a different directory or machine. You can move
+ `dist/` and run the server with `node dist/server/entry.mjs` without rebuilding. This release
+ requires Astro 7.5.0 or later.
+
+### Patch Changes
+
+- #18912 `fd92f5a` Thanks @astro-factory! - Fixes `staticHeaders` sending another page's `Content-Security-Policy` header to prerendered pages whose path is contained in another page's path (such as `/` or `/blog`), and sending no header for pages requested with a trailing slash
+
+- #18921 `2cb2de9` Thanks @tikipiya! - Fixes the `trailingSlash: 'never'` redirect for request paths that begin with `//` or a backslash. The standalone static handler no longer echoes those paths back into the `Location` header of a `301` response, which browsers would resolve as a scheme-relative URL pointing to an external host. The `trailingSlash: 'always'` branch already had a guard against these pat
+
+... (truncated)]]></description>
+    <pubDate>Thu, 10 Dec 2026 11:49:37 GMT</pubDate>
+  </item>
+  <item>
+    <title>[jsdom/jsdom] v31.1.0</title>
+    <link>https://github.com/jsdom/jsdom/releases/tag/v31.1.0</link>
+    <guid isPermaLink="true">https://github.com/jsdom/jsdom/releases/tag/v31.1.0</guid>
+    <description><![CDATA[- Added `window.matchMedia`, `MediaQueryList`, and `MediaQueryListEvent`. (@robin11030o)
+- Added `DOMMatrix`, `DOMMatrixReadOnly`, `DOMPoint`, `DOMPointReadOnly`, and the `WebKitCSSMatrix` alias.
+- Added `DOMQuad` and `DOMRectList`. `element.getClientRects` now returns an empty `DOMRectList`.
+- Added `ToggleEvent` and used it for `toggle` events on `<details>`. (@TastyHeadphones)
+- Added `element.setPointerCapture`, `element.releasePointerCapture`, and `element.hasPointerCapture`. jsdom's simulated mouse has no pressed buttons, so capture is never set. (@robin11030o)
+- Added support for `:user-valid` and `:user-invalid` after a submit button is activated or `form.requestSubmit` is called. (@kAbhishek5710)
+- Added CSS parsing support for `stretch` in sizing properties, 'text-autospace-size', and 'line-clamp' values such as `3 auto`.
+- Changed `<iframe>` viewports to use the iframe's content-box dimensions for `window.innerWidth`, `window.innerHeight`, media queries, and viewport units. 
+
+... (truncated)]]></description>
+    <pubDate>Thu, 10 Dec 2026 10:49:47 GMT</pubDate>
+  </item>
+  <item>
+    <title>[pnpm/pnpm] pnpm 12.29 (v12.29.0)</title>
+    <link>https://github.com/pnpm/pnpm/releases/tag/v12.29.0</link>
+    <guid isPermaLink="true">https://github.com/pnpm/pnpm/releases/tag/v12.29.0</guid>
+    <description><![CDATA[This release lets `pnpm install --filter` install only selected dependencies, builds the executables of `crate:` development dependencies, and adds `rustup` as a tool dependency. Crates that pnpm builds now honor `minimumReleaseAge`.
+
+### Minor Changes
+
+- `pnpm install --filter` accepts a selector that names direct dependencies, such as `--filter ".>eslint"` or `--filter "app>:prod"`. pnpm then installs only those dependencies of the selected projects, from the lockfile. A CI job can install the tools it needs without installing every dependency.
+
+- A `crate:<name>@<requirement>` entry of `devDependencies` now builds the executables of a crate and links them into `node_modules/.bin`. pnpm builds the crate with the `Cargo.lock` it is published with, and `pnpm-lock.yaml` records the checksum of the crate's archive, so an install from the lockfile builds the same crates, also with `--offline`. The build runs only when `allowBuilds` approves `crate:<name>` or `<name>@crate:<version>`
+
+... (truncated)]]></description>
+    <pubDate>Thu, 10 Dec 2026 00:48:31 GMT</pubDate>
+  </item>
+  <item>
+    <title>[github/spec-kit] Spec Kit - 1.5.0 (v1.5.0)</title>
+    <link>https://github.com/github/spec-kit/releases/tag/v1.5.0</link>
+    <guid isPermaLink="true">https://github.com/github/spec-kit/releases/tag/v1.5.0</guid>
+    <description><![CDATA[## Install
+
+```bash
+uv tool install specify-cli --from git+
+specify init my-project
+```
+
+## Deprecation
+
+PowerShell 5.1 support is deprecated. The next minor release will require PowerShell 7 or later.
+
+## What's Changed
+
+- chore: bump version to 1.5.0
+- Clarify PowerShell support in installation guides (#5789)
+- feat: deprecate Windows PowerShell 5.1 support (#5788)
+- docs: clarify workflow resume coordination (#5787)
+- Add CodeNeter to the community integrations catalog (#5786)
+- Treat trailing-whitespace YAML opening delimiters as front matter in rep (#5779)
+- fix: require the feature spec before generating a checklist (#5785)
+- Update DocGuard — CDD Enforcement to v0.52.0 (#5784)
+- Update Checkwright extension to v0.77.0 (#5783)
+- Add EPIC Framework Spec Quality extension to community catalog (#5777)
+- Update Quality Gates (Enforcement Layer) extension to v0.7.1 (#5775)
+- Update Checkwright extension to v0.76.0 (#5774)
+- Update Checkwright extension to v0.7
+
+... (truncated)]]></description>
+    <pubDate>Wed, 09 Dec 2026 23:04:14 GMT</pubDate>
+  </item>
   <item>
     <title>[semgrep/semgrep] Release v1.189.0 (v1.189.0)</title>
     <link>https://github.com/semgrep/semgrep/releases/tag/v1.189.0</link>
@@ -48,48 +328,6 @@
 
 ... (truncated)]]></description>
     <pubDate>Wed, 09 Dec 2026 20:37:32 GMT</pubDate>
-  </item>
-  <item>
-    <title>[aws/aws-sdk-go-v2] Release (2026-12-09) (release-2026-12-09)</title>
-    <link>https://github.com/aws/aws-sdk-go-v2/releases/tag/release-2026-12-09</link>
-    <guid isPermaLink="true">https://github.com/aws/aws-sdk-go-v2/releases/tag/release-2026-12-09</guid>
-    <description><![CDATA[## General Highlights
-* **Feature**: Build the legacy endpoint partition tables and region regular expressions lazily on first use instead of at package initialization, which reduces startup allocations and binary size.
-* **Feature**: Reduce the size of generated schema code. This does not change client behavior or the exported API.
-* **Dependency Update**: Updated to the latest SDK module versions
-
-## Module Highlights
-* `github.com/aws/aws-sdk-go-v2/service/agentregistry`: [v1.10.0](service/agentregistry/CHANGELOG.md#v1100-2026-12-09)
- * **Feature**: Minor formatting changes, no functional change
-* `github.com/aws/aws-sdk-go-v2/service/agentregistrycontrol`: [v1.13.0](service/agentregistrycontrol/CHANGELOG.md#v1130-2026-12-09)
- * **Feature**: Minor formatting changes, no functional difference
-* `github.com/aws/aws-sdk-go-v2/service/cloudformation`: [v1.88.0](service/cloudformation/CHANGELOG.md#v1880-2026-12-09)
- * **Feature**: Adds the PutTypePolicy, GetTypePolicy, and DeleteTypePoli
-
-... (truncated)]]></description>
-    <pubDate>Wed, 09 Dec 2026 19:44:05 GMT</pubDate>
-  </item>
-  <item>
-    <title>[aws/aws-sdk-js-v3] v3.1188.0</title>
-    <link>https://github.com/aws/aws-sdk-js-v3/releases/tag/v3.1188.0</link>
-    <guid isPermaLink="true">https://github.com/aws/aws-sdk-js-v3/releases/tag/v3.1188.0</guid>
-    <description><![CDATA[#### 3.1188.0(2026-12-09)
-
-##### Documentation Changes
-
-* **client-elastic-load-balancing-v2:** Update documentation for ELB SslPolicies (a2ae2618)
-* on DOMParser polyfill (#8463) (e33f24e4)
-
-##### New Features
-
-* **clients:** update client endpoints as of 2026-12-09 (0be74d71)
-* **client-iotsitewise:** Adds RedrivePipelineExecution to resume a failed Scenario Discovery pipeline execution by re-running only failed compute nodes, DeletePipelineExecutionArtifacts to delete retained artifacts, and artifact retention configuration on pipelines and executions. (ede5891d)
-* **client-healthlake:** Updates documentation for AWS HealthLake backup and restore operations, adds a length constraint to the ProfileName parameter, and adds warnings to the TransformData documentation (5b5f5bc2)
-* **client-agent-registry-control:** Minor formatting changes, no functional difference (fbb8a59c)
-* **client-mailmanager:** Amazon SES Mail Manager now supports the Reply rule action. Use it in a rule set to se
-
-... (truncated)]]></description>
-    <pubDate>Wed, 09 Dec 2026 19:37:19 GMT</pubDate>
   </item>
   <item>
     <title>[sindresorhus/got] v16.3.0</title>
@@ -145,7 +383,17 @@
     <title>[hrydgard/ppsspp] v2.0</title>
     <link>https://github.com/hrydgard/ppsspp/releases/tag/v2.0</link>
     <guid isPermaLink="true">https://github.com/hrydgard/ppsspp/releases/tag/v2.0</guid>
-    <description><![CDATA[PPSSPP is a cross-platform PSP emulator. See the release announcement for what's new, and the downloads page for all platforms.]]></description>
+    <description><![CDATA[PPSSPP is a cross-platform PSP emulator. See the release announcement for what's new, and the downloads page for all platforms.
+
+NOTE: It's recommended to use the official downloads on instead of these.
+
+NOTE: If you still want to run the Mac DMG from here:
+
+```
+xattr -dr com.apple.quarantine PPSSPPSDL.app.
+```
+
+This will be fixed for future releases.]]></description>
     <pubDate>Wed, 09 Dec 2026 13:58:58 GMT</pubDate>
   </item>
   <item>
@@ -187,39 +435,6 @@
 
 ... (truncated)]]></description>
     <pubDate>Wed, 09 Dec 2026 05:18:41 GMT</pubDate>
-  </item>
-  <item>
-    <title>[openai/codex] 0.175.0 (rust-v0.175.0)</title>
-    <link>https://github.com/openai/codex/releases/tag/rust-v0.175.0</link>
-    <guid isPermaLink="true">https://github.com/openai/codex/releases/tag/rust-v0.175.0</guid>
-    <description><![CDATA[## New Features
-
-- Run Cloud tasks from scripts with `codex exec --cloud`, resume existing Cloud threads, and stream results as JSON. (#65586)
-- `/diff` now shows staged, unstaged, and untracked changes across the entire worktree, even from a subdirectory. (#65094, #65211)
-- Set `tui.max_conversation_width` in `config.toml` to limit the width of conversations and the prompt box on wide terminals. (#65216)
-- Configure Unicode keyboard shortcuts and explore modifier combinations and action labels in the shortcut guide. (#65112, #65176)
-- View rate limits reported by custom model providers in `/status`. (#65091)
-- Agent Plugins can now declare hooks in `plugin.json` using the existing hook approval flow. (#65316)
-
-## Bug Fixes
-
-- Keep the TUI responsive while loading image previews or pasting images from the Windows clipboard in WSL. (#65079, #65083, #65362)
-- Restore Ctrl+C and Ctrl+D on non-ASCII keyboard layouts in supported terminals. (#65162)
-- Preserve directories supplied with `--a
-
-... (truncated)]]></description>
-    <pubDate>Wed, 09 Dec 2026 01:53:45 GMT</pubDate>
-  </item>
-  <item>
-    <title>[fastapi/fastapi] 0.166.0</title>
-    <link>https://github.com/fastapi/fastapi/releases/tag/0.166.0</link>
-    <guid isPermaLink="true">https://github.com/fastapi/fastapi/releases/tag/0.166.0</guid>
-    <description><![CDATA[> FastAPI includes an official skill that helps coding agents use new features and recommended patterns for your installed version. Install it with `uvx library-skills` in your project. See Develop with AI.
-
-### Features
-
-* ✨ Add lifespan dependencies. PR #16891 by @tiangolo.]]></description>
-    <pubDate>Wed, 09 Dec 2026 00:19:57 GMT</pubDate>
   </item>
   <item>
     <title>[MasterKale/SimpleWebAuthn] v14.2.0</title>
@@ -265,33 +480,6 @@
 - Updated dependencies:
  - @sveltejs/kit@3.5.2]]></description>
     <pubDate>Tue, 08 Dec 2026 15:11:29 GMT</pubDate>
-  </item>
-  <item>
-    <title>[OpenHands/OpenHands] v1.51.0</title>
-    <link>https://github.com/OpenHands/OpenHands/releases/tag/v1.51.0</link>
-    <guid isPermaLink="true">https://github.com/OpenHands/OpenHands/releases/tag/v1.51.0</guid>
-    <description><![CDATA[## 1.51.0 (2026-12-08)
-
-<!-- Release notes generated using configuration in .github/release.yml at main -->
-
-## What's Changed
-### Features
-* feat(projects): turn a conversation into a project by @enyst in 
-* feat(projects): start a new project from an existing conversation by @enyst in 
-### Bug Fixes
-* fix: checklist server persistence by @parkermerritt05 in 
-* fix(canvas): advance Debian snapshot for OpenSSL fixes by @neubig in 
-* fix(chat): link ACP auth errors to Cloud agent settings when locked to Cloud by @neubig in 
-* fix(events): take event source and execution status from the typescript-client by @enyst in 
-* fix(docker): require patched filelock in the Canvas image by @neubig in 
-* fix(command-menu): keep focus when opened over the mobile drawer by @VascoSch92 in 
-* fix(projects): fit the New and Edit project dialogs on a phone by @enyst in 
-### Maintenance
-* ci: run pr, PR Artifacts and release ready on pull_request by @enyst in 
-* chore(deps): bump @tanstack/react-virtual f
-
-... (truncated)]]></description>
-    <pubDate>Tue, 08 Dec 2026 14:47:47 GMT</pubDate>
   </item>
   <item>
     <title>[BabylonJS/Babylon.js] 9.39.0</title>
@@ -435,21 +623,6 @@ This is because the CommonJS bu
     <pubDate>Mon, 07 Dec 2026 23:23:39 GMT</pubDate>
   </item>
   <item>
-    <title>[pnpm/pnpm] pnpm 12.28 (v12.28.0)</title>
-    <link>https://github.com/pnpm/pnpm/releases/tag/v12.28.0</link>
-    <guid isPermaLink="true">https://github.com/pnpm/pnpm/releases/tag/v12.28.0</guid>
-    <description><![CDATA[This release installs `aqua:` and `gh-release:` tools globally, shows progress while pnpm resolves peer dependencies, and warns about settings that pnpm 13 will not read. It carries a security fix for a stack overflow that crafted JSON could trigger.
-
-### Minor Changes
-
-- `pnpm add -g` installs `aqua:` and `gh-release:` tools, such as `pnpm add -g just@aqua:casey/just`. Their commands are linked into the global bin directory as executables, and `pnpm update -g`, `pnpm remove -g`, `pnpm list -g`, and `pnpm outdated -g` handle them.
-
-- pnpm now warns about settings in `pnpm-workspace.yaml` that pnpm 13 will not read, and names what to use instead. The deprecated settings are `auditConfig`, `auditLevel`, `catalogPrune`, `cleanupUnusedCatalogs`, `dedupePeerDependents`, `dedupePeers`, `enableGlobalVirtualStore`, `ignoredOptionalDependencies`, `namedRegistries`, `nodeExperimentalPackageMap`, `nodePackageMapType`, `peerDependencyRules`, `registrySupportsTimeField`, `sideEffectsCacheRead
-
-... (truncated)]]></description>
-    <pubDate>Mon, 07 Dec 2026 21:14:40 GMT</pubDate>
-  </item>
-  <item>
     <title>[typescript-eslint/typescript-eslint] v8.75.0</title>
     <link>https://github.com/typescript-eslint/typescript-eslint/releases/tag/v8.75.0</link>
     <guid isPermaLink="true">https://github.com/typescript-eslint/typescript-eslint/releases/tag/v8.75.0</guid>
@@ -567,31 +740,6 @@ You can read about our versioning strategy and releases on our website.]]></desc
     <pubDate>Sat, 05 Dec 2026 03:45:55 GMT</pubDate>
   </item>
   <item>
-    <title>[googleapis/google-cloud-go] bigtable: v1.59.0 (bigtable/v1.59.0)</title>
-    <link>https://github.com/googleapis/google-cloud-go/releases/tag/bigtable/v1.59.0</link>
-    <guid isPermaLink="true">https://github.com/googleapis/google-cloud-go/releases/tag/bigtable/v1.59.0</guid>
-    <description><![CDATA[## 1.59.0 (2026-12-04)
-
-
-### Features
-
-* **bigtable:** Add classic-path fallback to accelerator daemon (#20598) (9b5aebf)
-* **bigtable:** Add session vRPC support for CheckAndMutateRow (#20763) (ff73329)
-* **bigtable:** Add session vRPC support for ReadModifyWriteRow (#20764) (e005421)
-* **bigtable:** Add support for per-scope session load for method scope (#20761) (7b44bc4)
-* **bigtable:** Add support for READ_WRITE session permission (#20762) (be3feab)
-* **bigtable:** Expose Metadata on PreparedStatement for 0-row queries (#20825) (719cfa3)
-* **bigtable:** Handle session load and unimplemented fallback in accelerator daemon (#20882) (b780840)
-* **bigtable:** SessionAwareScaleMonitor — size channel pool from live session count (#20278) (d4ffb33)
-* **bigtable:** Support multi-instance and per-RPC app profiles in accelerator daemon (#20881) (e933ba4)
-* Update API sources and regenerate (#20607) (395fc59)
-* Update API sources and regenerate (#20646) (4ad5d50)
-* Update API sources and reg
-
-... (truncated)]]></description>
-    <pubDate>Fri, 04 Dec 2026 21:33:14 GMT</pubDate>
-  </item>
-  <item>
     <title>[theMackabu/ant] v17.1.b2627520.0</title>
     <link>https://github.com/theMackabu/ant/releases/tag/v17.1.b2627520.0</link>
     <guid isPermaLink="true">https://github.com/theMackabu/ant/releases/tag/v17.1.b2627520.0</guid>
@@ -610,36 +758,6 @@ This release also adds backpressure to `Transform` and zlib streams, cuts compil
 
 ... (truncated)]]></description>
     <pubDate>Fri, 04 Dec 2026 21:21:34 GMT</pubDate>
-  </item>
-  <item>
-    <title>[aaif-goose/goose] v1.62.0</title>
-    <link>https://github.com/aaif-goose/goose/releases/tag/v1.62.0</link>
-    <guid isPermaLink="true">https://github.com/aaif-goose/goose/releases/tag/v1.62.0</guid>
-    <description><![CDATA[## ✨ Features
-
-- Show verified elicitation requesters in CLI #13926
-- Show verified elicitation requester in desktop #13922
-- Reuse existing window for recipe deep links #12919
-- Report the active run in session info (ACP) #12095
-- Add OPENAI_DAYBREAK to send access_programs.cyber #13854
-- Warn when reasoning consumes the output-token budget #11551
-
-## 🐛 Bug Fixes
-
-- Emit buffered tool call on [DONE] #13788
-- Preserve tool errors across session reloads #13946
-- Honor disabled extensions on session resume #13958
-- Include reasoning tokens reported outside completion_tokens (OpenAI) #13974
-- Handle output token limit stops (Google) #13947
-- Point Perplexity provider at the Agent API #13627
-- Send Z.AI thinking levels instead of token budgets #13805
-- Drop shut-down Groq models and default to gpt-oss-120b #13668
-- Cap capture memory in real-time with concurrent drain task (shell) #11795
-- Preserve selected ADC source during refresh (GCP) #12105
-- Disable project Agent creation and import
-
-... (truncated)]]></description>
-    <pubDate>Fri, 04 Dec 2026 18:39:36 GMT</pubDate>
   </item>
   <item>
     <title>[open-circle/valibot] v1.4.0 (i18n) (v1.4.0-i18n)</title>
@@ -897,27 +1015,6 @@ This release fixes several request-validation and adapter edge cases (nullish UR
     <pubDate>Wed, 02 Dec 2026 05:05:17 GMT</pubDate>
   </item>
   <item>
-    <title>[withastro/astro] @astrojs/vercel@12.0.0</title>
-    <link>https://github.com/withastro/astro/releases/tag/%40astrojs/vercel%4012.0.0</link>
-    <guid isPermaLink="true">https://github.com/withastro/astro/releases/tag/%40astrojs/vercel%4012.0.0</guid>
-    <description><![CDATA[### Major Changes
-
-- #18555 `ebcaf69` Thanks @ali-vercel! - Marks Node.js 20 as deprecated
- 
- Vercel deprecated Node.js 20 for builds and functions on October 1, 2026. Building with Node.js 20 now logs a deprecation warning that suggests upgrading to Node.js 26. Functions built with Node.js 20 still target `nodejs20.x`.
-
-- #18555 `ebcaf69` Thanks @ali-vercel! - Makes Node.js 26 the default runtime for Vercel functions
- 
- Building with Node.js 26 now deploys functions on `nodejs26.x`. Previously, the adapter warned that Node.js 26 is unsupported and deployed functions on `nodejs24.x`. This includes Vercel builds that run on Node.js 26 because of an open `engines.node` range, such as `>=22`.
- 
- Building with a Node.js version the adapter does not list, such as 23, 25 or 27, now falls back to `nodejs26.x` instead of `nodejs24.x`.
- 
- Builds on Node.js 22 and 24 are unchanged. To keep functions on Node.js 24, build with Node.js 24, for example by setting `"engines": { "node": "24.x" }` in y
-
-... (truncated)]]></description>
-    <pubDate>Tue, 01 Dec 2026 18:51:16 GMT</pubDate>
-  </item>
-  <item>
     <title>[uxfront-com/styleframe] @styleframe/theme@4.0.0</title>
     <link>https://github.com/uxfront-com/styleframe/releases/tag/%40styleframe/theme%404.0.0</link>
     <guid isPermaLink="true">https://github.com/uxfront-com/styleframe/releases/tag/%40styleframe/theme%404.0.0</guid>
@@ -925,92 +1022,6 @@ This release fixes several request-validation and adapter edge cases (nullish UR
 
 - #450 `8aa710f` Thanks @alexgrozav! - Move the component recipes (`useButtonRecipe` and the rest) out of `@styleframe/theme` and into `@inkline/theme`, so the theme package keeps to the design tokens, elements, modifiers, utilities and presets that every Styleframe project uses. The package keeps `createUseRecipe` and everything else it exports as they were, so you can still write your own recipes with it or with `recipe`. **Breaking:** install `@inkline/theme` and import the recipes from it instead, with the same names and options.]]></description>
     <pubDate>Tue, 01 Dec 2026 11:38:33 GMT</pubDate>
-  </item>
-  <item>
-    <title>[panva/node-oidc-provider] v9.16.0</title>
-    <link>https://github.com/panva/node-oidc-provider/releases/tag/v9.16.0</link>
-    <guid isPermaLink="true">https://github.com/panva/node-oidc-provider/releases/tag/v9.16.0</guid>
-    <description><![CDATA[### Features
-
-* recheck grant scopes during introspection (8579004)
-
-### Fixes
-
-* enforce granted scopes in oidc authorization (16a808e)
-* enforce resource authorization before rotation (e043f00)
-* honor claim rejections in oidc responses (f084637)
-* honor rejected scopes at credential issuance (7b13013)
-* narrow ciba approvals to granted scopes (c56c27c)
-* require granted offline access by default (ef90325)]]></description>
-    <pubDate>Tue, 01 Dec 2026 08:35:33 GMT</pubDate>
-  </item>
-  <item>
-    <title>[jdx/mise] v2026.12.0: Parallel inline scripts in tasks, CVSS v4 audit ratings, and removed 2026.12.0 deprecations (v2026.12.0)</title>
-    <link>https://github.com/jdx/mise/releases/tag/v2026.12.0</link>
-    <guid isPermaLink="true">https://github.com/jdx/mise/releases/tag/v2026.12.0</guid>
-    <description><![CDATA[Tasks can now run inline scripts in parallel, and monorepo tasks run with only their own project's `[env]`. `mise audit` can now rate advisories that have only a CVSS v4 vector. Downloads now retry when GitHub answers with status 618. This release also removes config spellings that were deprecated for removal in 2026.12.0. Read **Breaking Changes** before upgrading.
-
-## Breaking Changes
-
-Config forms deprecated for removal in 2026.12.0 are now gone. A config that uses the removed directive forms fails to parse, and the removed setting is ignored. #16293
-
-| Removed | Use instead |
-| --- | --- |
-| `[env] mise.file = ...` (`env.mise.*`) | `[env] _.file = ...` (`env._.*`) |
-| `value` in a `_.file`, `_.path` or `_.source` table, e.g. `_.file = { value = "a.json" }` | `_.file = { path = "a.json" }` |
-| `values` in those tables, e.g. `_.file = { values = ["a", "b"] }` | `_.file = { path = ["a", "b"] }` |
-| `shorthands_file` setting / `MISE_SHORTHANDS_FILE` | `[plugins]` in `mise.toml`, with t
-
-... (truncated)]]></description>
-    <pubDate>Tue, 01 Dec 2026 07:13:29 GMT</pubDate>
-  </item>
-  <item>
-    <title>[dprint/dprint] 0.66.0</title>
-    <link>https://github.com/dprint/dprint/releases/tag/0.66.0</link>
-    <guid isPermaLink="true">https://github.com/dprint/dprint/releases/tag/0.66.0</guid>
-    <description><![CDATA[dprint is a pluggable and configurable code formatting platform that unifies all your formatters.
-
-Version 0.66 is faster. It also adds ways to lock down what dprint downloads and installs, makes `dprint upgrade` safer, and improves the incremental cache.
-
-### Performance
-
-Most of this release went into reducing dprint's own overhead:
-
-- Plugins read, format, and handle files in batches on their own threads, instead of going through a single thread several times per file.
-- Large files are formatted first, so that one isn't left running alone at the end.
-- Gitignores are applied while reading directories in parallel, and files that can't match are skipped earlier.
-- File paths provided as arguments are resolved by listing directories instead of looking up each path.
-- Compiled plugins are memory mapped on Windows.
-- Files that haven't changed aren't opened on macOS when using the incremental cache.
-
-Median times of 0.65.0 → 0.66:
-
-| | Windows | Linux | macOS |
-| --- |
-
-... (truncated)]]></description>
-    <pubDate>Tue, 01 Dec 2026 03:04:20 GMT</pubDate>
-  </item>
-  <item>
-    <title>[microsoft/windows-rs] 101</title>
-    <link>https://github.com/microsoft/windows-rs/releases/tag/101</link>
-    <guid isPermaLink="true">https://github.com/microsoft/windows-rs/releases/tag/101</guid>
-    <description><![CDATA[All crates now share the same version. This release brings simpler binding generation, new text and picker APIs, and fixes across COM ownership and the UI crates.
-
-`windows` and `windows-sys` retain the previous metadata baseline; the newer header-generated metadata ships in `windows-default`. Both umbrella crates now require Rust 1.85.
-
-## Core and runtime
-
-| Crate | What's new |
-| --- | --- |
-| **windows** | Updated COM/WinRT generation and shared `DateTime`, `TimeSpan`, and `IReference` types. `VARIANT` and `PROPVARIANT` no longer clear themselves on drop. |
-| **windows-sys** | Regenerated raw bindings with updated linking support and Rust 2024. |
-| **windows-core** | Adds `init_sta`, `create_instance`, and borrowed `as_interface` conversions. Fixes COM, array, and downcast ownership. `Weak` is no longer `Send` or `Sync`. |
-| **windows-result** | Adds const `HRESULT::from_components`. `Error` now implements the standard error trait without requiring `std`. |
-| **windows-
-
-... (truncated)]]></description>
-    <pubDate>Mon, 30 Nov 2026 18:12:42 GMT</pubDate>
   </item>
 </channel>
 </rss>
