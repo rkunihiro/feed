@@ -5,8 +5,251 @@
   <link>https://github.rkunihiro.dev/</link>
   <description>Recent releases from repositories starred by rkunihiro</description>
   <language>ja</language>
-  <lastBuildDate>Thu, 10 Dec 2026 22:01:42 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 22:01:28 GMT</lastBuildDate>
   <atom:link href="https://github.rkunihiro.dev/feed/github-stars-release.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>[theMackabu/ant] v17.2.e0ad9358.0</title>
+    <link>https://github.com/theMackabu/ant/releases/tag/v17.2.e0ad9358.0</link>
+    <guid isPermaLink="true">https://github.com/theMackabu/ant/releases/tag/v17.2.e0ad9358.0</guid>
+    <description><![CDATA[> [!IMPORTANT]
+> This release fixes a sandbox escape in `ant:isolate`: code in a bare isolate, the default, could import `node:fs` and other built-ins and read host files. It also fixes a use-after-free in `Ant.serve` when a handler settles after `stop`. Upgrading is recommended for all users.
+
+Ant 17.2 adds a C embedding ABI, with packages for Rust, Zig, C++, Go, Swift, Python, .NET, Java, Ruby, and Lua. Bare isolates are now sealed, so hosts decide which modules untrusted code can load.
+
+This release also adds full-duplex request bodies in `fetch` and `Ant.serve`, WebSocket ping keepalive, cheaper `node:crypto` calls, and `ant completions`.
+
+#### Breaking changes and upgrade notes
+
+- **Bare isolates are sealed.** An `ant:isolate` isolate created without `globals: 'ant'` resolves no modules: static imports, `import`, `require`, and `import.meta.resolve` fail unless the host installs a loader. Embedders install one with `Ant_Module_SetLoader`.
+- **Interrupted scripts throw a 
+
+... (truncated)]]></description>
+    <pubDate>Fri, 11 Dec 2026 21:44:43 GMT</pubDate>
+  </item>
+  <item>
+    <title>[eslint/eslint] v10.17.0</title>
+    <link>https://github.com/eslint/eslint/releases/tag/v10.17.0</link>
+    <guid isPermaLink="true">https://github.com/eslint/eslint/releases/tag/v10.17.0</guid>
+    <description><![CDATA[## Features
+* `290ed4d` feat: skip autofixes for rules suppressed in the suppressions file (#21358) (sethamus)
+* `eb0edf1` feat: handle astral letters in `func-name-matching` (#21498) (sethamus)
+* `0360aa7` feat: report `__proto__` in destructuring patterns in `no-proto` (#21617) (Pixel)
+
+## Bug Fixes
+* `2bfbdbf` fix: upgrade `eslint-scope` to version 9.1.3 (#21666) (Francesco Trotta)
+* `2fbb04e` fix: separate `return` from `super` in `constructor-super` (#21644) (Lê Văn Xuân Hoàn)
+* `3ee1e0c` fix: prevent ASI issues in `arrow-body-style` autofix (#21528) (Valentin)
+* `bb05bb1` fix: capitalized-comments autofix for HTML-like comments (#21648) (Santhosh D)
+* `f1c75b6` fix: support `JSON` callbacks in `no-invalid-this` (#21634) (xbinaryx)
+* `5eb4e48` fix: include --no-inline-config and --quiet in cache validity (#21448) (bhabishnu)
+* `1a62ad4` fix: match AST node type selectors case-insensitively (#21603) (Lê Văn Xuân Hoàn)
+* `305477f` fix: handle AccessorProperty in astUtils (#21609) (S
+
+... (truncated)]]></description>
+    <pubDate>Fri, 11 Dec 2026 19:36:35 GMT</pubDate>
+  </item>
+  <item>
+    <title>[bluesky-social/atproto] @atproto/xrpc@0.9.0</title>
+    <link>https://github.com/bluesky-social/atproto/releases/tag/%40atproto/xrpc%400.9.0</link>
+    <guid isPermaLink="true">https://github.com/bluesky-social/atproto/releases/tag/%40atproto/xrpc%400.9.0</guid>
+    <description><![CDATA[### Minor Changes
+
+- #5593 `7896473` Thanks @devinivy! - Breaking (types): `fetchHandler` only accepts a path (`` `/${string}` ``), not an absolute URL. This applies to the `FetchHandler` and `FetchHandlerObject` types (and so `SessionManager` and `Agent#fetchHandler`), and to `CredentialSession#fetchHandler`, `PasswordSession#fetchHandler` and `OAuthSession#fetchHandler`. Credentials added by a session are meant for its service only: use `fetch` for requests to other origins.]]></description>
+    <pubDate>Fri, 11 Dec 2026 18:36:46 GMT</pubDate>
+  </item>
+  <item>
+    <title>[iii-hq/iii] iii 0.28.0 (iii/v0.28.0)</title>
+    <link>https://github.com/iii-hq/iii/releases/tag/iii/v0.28.0</link>
+    <guid isPermaLink="true">https://github.com/iii-hq/iii/releases/tag/iii/v0.28.0</guid>
+    <description><![CDATA[## What's Changed
+* docs: date the 0.27.0 changelog and pin the tutorial to the 0.27 SDKs by @guibeira in 
+* feat(website): how to diagnose context rot in long-running AI agents blog post by @arihantcodes in 
+* fix(observability): redact credentials in URL values of recorded payloads by @sergiofilhowz in 
+* fix(website): retire the Thanksgiving iii mark from the header and footer by @arihantcodes in 
+* docs: replace README header with iii logo and remove Chinese README by @anthonyiscoding in 
+* feat(registry): iii-registry crate for private installs and `iii registry login` by @sergiofilhowz in 
+* feat(compose): compose::* draws its progress into iii call's streams by @guibeira in 
+* feat(website): track install command copies and email signups in GA4 and PostHog by @anthonyiscoding in 
+* fix(website): deduplicate email_submit in GA4/PostHog and attach PostHog email via $set_once by @anthonyiscoding in 
+* feat(website): add IPv4-only CloudFront PostHog proxy at e.iii.dev by @anthonyisc
+
+... (truncated)]]></description>
+    <pubDate>Fri, 11 Dec 2026 17:41:18 GMT</pubDate>
+  </item>
+  <item>
+    <title>[withastro/astro] @astrojs/cloudflare@15.0.0</title>
+    <link>https://github.com/withastro/astro/releases/tag/%40astrojs/cloudflare%4015.0.0</link>
+    <guid isPermaLink="true">https://github.com/withastro/astro/releases/tag/%40astrojs/cloudflare%4015.0.0</guid>
+    <description><![CDATA[### Major Changes
+
+- #18119 `b02f436` Thanks @jamesopstad! - Updates the adapter to use v2 of `@cloudflare/vite-plugin` and support deployment with `cf`.
+ 
+ Projects should replace Wrangler configuration with `cloudflare.config.ts`, importing configuration utilities from `cf/config`. `cf` should also be used in place of Wrangler for deployment.
+ 
+ The adapter’s `configPath` option has been removed. Configuration is always loaded from a `cloudflare.config.ts` file in the project root.
+ 
+ `wrangler` is no longer a peer dependency of `@astrojs/cloudflare`.
+
+### Patch Changes
+
+- #19031 `69749d8` Thanks @ematipico! - Updates the integration to use the stable version of the `@cloudflare/vite-plugin`
+
+- #18754 `d342812` Thanks @edmundhung! - Updates `@cloudflare/vite-plugin` to `2.0.0-rc.0`. Build output is now written to `.cloudflare/output/v1/`. Rebuild existing projects before running `astro preview` or deploying with `cf`.
+
+- #18450 `2938cdb` Thanks @ematipico! - Updates the peer dependen
+
+... (truncated)]]></description>
+    <pubDate>Fri, 11 Dec 2026 17:07:57 GMT</pubDate>
+  </item>
+  <item>
+    <title>[servo/servo] v0.9.0</title>
+    <link>https://github.com/servo/servo/releases/tag/v0.9.0</link>
+    <guid isPermaLink="true">https://github.com/servo/servo/releases/tag/v0.9.0</guid>
+    <description><![CDATA[Servo v0.9.0 is ready, containing all the changes from November. 
+
+## Trying out the Servo Tech Demo
+
+[troubleshooting guide]: 
+
+### Linux
+
+If you see an error `loading shared libraries` when starting servo on Linux, please refer to the [troubleshooting guide].
+
+### HarmonyOS
+
+Please note that the `servo-aarch64-linux-ohos.hap` attached here is signed for OpenHarmony, not HarmonyOS.
+For HarmonyOS self-signing is currently required - You can download the `servo-aarch64-linux-ohos.so` shared library and use DevEco Studio to follow the instructions in the ArkTS Servo Demo repository
+
+## What's Changed
+
+Please see our November blog post for more details <>.
+
+### Highlights
+
+- the popover attribute (including the popoverTargetElement and commandForElement properties), light dismiss for popovers and dialogs, closing with Esc, and modal dialogs now block the rest of the page (@skyz1, @TimvdLippe, @lukewarlow, #49432, #49611, #49640, #49975, #50044, #50148)
+- :user-valid,
+
+... (truncated)]]></description>
+    <pubDate>Fri, 11 Dec 2026 09:38:23 GMT</pubDate>
+  </item>
+  <item>
+    <title>[OpenHands/OpenHands] v1.53.0</title>
+    <link>https://github.com/OpenHands/OpenHands/releases/tag/v1.53.0</link>
+    <guid isPermaLink="true">https://github.com/OpenHands/OpenHands/releases/tag/v1.53.0</guid>
+    <description><![CDATA[## 1.53.0 (2026-12-11)
+
+<!-- Release notes generated using configuration in .github/release.yml at main -->
+
+## What's Changed
+### Features
+* feat(automations): Edit and delete custom event sources in Automate by @DevinVinson in 
+### Bug Fixes
+* fix(digitalocean): keep sign-in text buttons readable on hover in light themes by @enyst in 
+* fix(agents): keep LLM names clear of the Default radio on phones by @enyst in 
+* fix: Gate unified Agents UI on rollout flag by @malhotra5 in 
+### Documentation
+* docs(verify-openhands): map maintenance 2026-12-10 by @enyst in 
+### Maintenance
+* chore(deps): bump vite from 8.4.0 to 8.4.1 by @dependabot[bot] in 
+* chore(deps): bump axios from 1.21.1 to 1.22.0 by @dependabot[bot] in 
+* chore(deps): bump posthog-js from 1.456.5 to 1.456.7 by @dependabot[bot] in 
+* chore(deps): bump lucide-react from 1.85.0 to 1.86.0 by @dependabot[bot] in 
+* chore(deps-dev): bump @testing-library/user-event from 14.6.13 to 14.6.14 in the testing group by @dependabot[bot]
+
+... (truncated)]]></description>
+    <pubDate>Fri, 11 Dec 2026 02:24:09 GMT</pubDate>
+  </item>
+  <item>
+    <title>[jsdom/jsdom] v31.2.0</title>
+    <link>https://github.com/jsdom/jsdom/releases/tag/v31.2.0</link>
+    <guid isPermaLink="true">https://github.com/jsdom/jsdom/releases/tag/v31.2.0</guid>
+    <description><![CDATA[- Added support for exclusive `<details>` accordions using `name=""`, including the `details.name` property. (@robin11030o)]]></description>
+    <pubDate>Fri, 11 Dec 2026 01:24:54 GMT</pubDate>
+  </item>
+  <item>
+    <title>[openai/codex] 0.177.0 (rust-v0.177.0)</title>
+    <link>https://github.com/openai/codex/releases/tag/rust-v0.177.0</link>
+    <guid isPermaLink="true">https://github.com/openai/codex/releases/tag/rust-v0.177.0</guid>
+    <description><![CDATA[## New Features
+
+- Search installed ChatGPT plugins with `/plugins` in Cloud and mention them using autocomplete. (#66558, #66567, #66589)
+- Switch between conversations, side chats, and Command Center tasks while preserving live output and editor state. (#66555, #66565, #66586, #66599)
+- Use numeric counts such as `3w` and `2dd` in Vim mode, alongside new `P`, `X`, and `S` bindings. (#66562, #66588)
+- View automation review cards and task statuses in Dot conversations. (#66536)
+- Export OpenTelemetry signals through your managed gateway using existing credentials. (#66513)
+
+## Bug Fixes
+
+- Ensure steering messages sent during automatic compaction reach the next model request. (#66531)
+- Preserve plugin mentions when recalling, editing, and resubmitting prompts. (#66559)
+- Allow five minutes for loading project instructions, preventing premature timeouts on slow environments. (#66604)
+- Prevent hook-controlled shell and patch arguments from leaking into model metadata. (#66517)
+- Prese
+
+... (truncated)]]></description>
+    <pubDate>Fri, 11 Dec 2026 00:32:06 GMT</pubDate>
+  </item>
+  <item>
+    <title>[mongodb/mongo-go-driver] MongoDB Go Driver 2.11.0 (v2.11.0)</title>
+    <link>https://github.com/mongodb/mongo-go-driver/releases/tag/v2.11.0</link>
+    <guid isPermaLink="true">https://github.com/mongodb/mongo-go-driver/releases/tag/v2.11.0</guid>
+    <description><![CDATA[The MongoDB Go Driver Team is pleased to release version 2.11.0 of the official MongoDB Go Driver.
+
+## Release Highlights
+
+This release adds support for configurable DNS SRV hostname validation, validates against using protected delimiter character in hello commands by adding AppendDriverInfoErr, and makes errors returned by mongo.Connect more usable without leaking any sensitive information from the connection string.
+
+### Support configurable DNS SRV hostname validation
+Adds two new configurations that override the default DNS SRV hostname validation built into the driver:
+* `srvAllowedHostsSuffix` / SetSRVAllowedHostsSuffix - allows specifying a different domain name suffix that DNS SRV hostnames must match.
+* SetSRVHostValidator - a custom callback that defines which DNS SRV hostnames are valid
+
+### Handle missing fields in `Client` metadata
+Calling AppendDriverInfoErr now preserves the mapping between framework name and version when the version is empty.
+
+### Improve
+
+... (truncated)]]></description>
+    <pubDate>Thu, 10 Dec 2026 23:02:02 GMT</pubDate>
+  </item>
+  <item>
+    <title>[cli/cli] GitHub CLI 2.107.0 (v2.107.0)</title>
+    <link>https://github.com/cli/cli/releases/tag/v2.107.0</link>
+    <guid isPermaLink="true">https://github.com/cli/cli/releases/tag/v2.107.0</guid>
+    <description><![CDATA[## Create SHA-256 repositories
+
+GitHub now supports SHA-256 Git repositories in public preview on github.com and GHE.com. Use the new `--hash-algorithm` flag when creating a repository or extension:
+
+```shell
+# Create a repository that uses SHA-256 object IDs
+gh repo create my-project --private --hash-algorithm sha256
+
+# Create an extension repository that uses SHA-256 object IDs
+gh extension create --hash-algorithm sha256 my-extension
+```
+
+`gh repo create --source` now preserves the local repository's object format, and `gh pr create --fill` supports 64-character SHA-256 commit IDs.
+
+## Attach files to pull request reviews
+
+`gh pr review` now accepts `--attach` for images and videos:
+
+```shell
+# Request changes with an attached screenshot
+gh pr review 123 --request-changes --attach './login.png#The login error state'
+```
+
+Repeat `--attach` to upload multiple files.
+
+## What's Changed
+
+### ✨ Features
+
+* Add SHA-256 repository support to `gh repo create`, `gh extension create`, and `gh 
+
+... (truncated)]]></description>
+    <pubDate>Thu, 10 Dec 2026 22:12:56 GMT</pubDate>
+  </item>
   <item>
     <title>[microsoft/playwright] v1.66.0</title>
     <link>https://github.com/microsoft/playwright/releases/tag/v1.66.0</link>
@@ -45,28 +288,6 @@ Learn more about conditional retries and retry strategies.
 
 ... (truncated)]]></description>
     <pubDate>Thu, 10 Dec 2026 20:33:27 GMT</pubDate>
-  </item>
-  <item>
-    <title>[openai/codex] 0.176.0 (rust-v0.176.0)</title>
-    <link>https://github.com/openai/codex/releases/tag/rust-v0.176.0</link>
-    <guid isPermaLink="true">https://github.com/openai/codex/releases/tag/rust-v0.176.0</guid>
-    <description><![CDATA[## New Features
-
-- Approval requests now go directly to you by default. Automatic review remains available through `approvals_reviewer`. (#66480)
-- Search archived chats from the Agents overview, browse their history, and press `R` to restore them. (#65659, #66184, #66360)
-- Paste multiple image files at once and view images in the transcript pager. (#66122, #66189)
-- With `config_tools` enabled, edit and approve proposed reasoning effort and subagent limits for the current session or save them as defaults. (#65897, #65907, #65909, #66127)
-- Compatible terminals can reopen saved local Codex conversations when restoring a pane. (#66383)
-- `codex exec --json` now reports message phases and subagent creation events. (#65606, #66223)
-
-## Bug Fixes
-
-- Switching between threads no longer drops parts of streaming replies or sends pending input to the wrong conversation. (#65646, #66239, #66510)
-- Cloud sessions recover completed replies and queued input after reconnecting. (#66115)
-- Legacy M
-
-... (truncated)]]></description>
-    <pubDate>Thu, 10 Dec 2026 19:52:23 GMT</pubDate>
   </item>
   <item>
     <title>[aws/aws-sdk-go-v2] Release (2026-12-10) (release-2026-12-10)</title>
@@ -178,65 +399,6 @@ Report bugs on GitHub after checking that they haven't been reported:
 
 - Clarify Desktop-only scope for allowlist #13576]]></description>
     <pubDate>Thu, 10 Dec 2026 16:52:13 GMT</pubDate>
-  </item>
-  <item>
-    <title>[OpenHands/OpenHands] v1.52.0</title>
-    <link>https://github.com/OpenHands/OpenHands/releases/tag/v1.52.0</link>
-    <guid isPermaLink="true">https://github.com/OpenHands/OpenHands/releases/tag/v1.52.0</guid>
-    <description><![CDATA[## 1.52.0 (2026-12-10)
-
-<!-- Release notes generated using configuration in .github/release.yml at main -->
-
-## What's Changed
-### Features
-* feat(conversation): filter, group and attribute the conversations shared with a team org (OHE-4254) by @hieptl in 
-* feat(sidebar): start a new conversation in a new or the same workspace of a sandbox (OHE-4322) by @hieptl in 
-* feat(settings): consolidate agent setup on Agents page by @malhotra5 in 
-* feat(feature-policy): add a startup feature policy, gating Add Backend first by @DevinVinson in 
-* feat(projects): list projects in the sidebar instead of a projects page by @enyst in 
-* feat: rename Agents sidebar item and expose Edit by @malhotra5 in 
-* feat: add default LLM chooser for agent profiles by @malhotra5 in 
-* feat(projects): say plainly where each conversation stands in the sidebar by @enyst in 
-* feat(customize): browse the whole extensions catalog in one Marketplace by @VascoSch92 in 
-* feat(customize): add marketplaces from other r
-
-... (truncated)]]></description>
-    <pubDate>Thu, 10 Dec 2026 16:00:36 GMT</pubDate>
-  </item>
-  <item>
-    <title>[withastro/astro] @astrojs/node@11.2.0</title>
-    <link>https://github.com/withastro/astro/releases/tag/%40astrojs/node%4011.2.0</link>
-    <guid isPermaLink="true">https://github.com/withastro/astro/releases/tag/%40astrojs/node%4011.2.0</guid>
-    <description><![CDATA[### Minor Changes
-
-- #18323 `169c2fa` Thanks @florian-lefebvre! - Adds support for running a Node adapter build from a different directory or machine. You can move
- `dist/` and run the server with `node dist/server/entry.mjs` without rebuilding. This release
- requires Astro 7.5.0 or later.
-
-### Patch Changes
-
-- #18912 `fd92f5a` Thanks @astro-factory! - Fixes `staticHeaders` sending another page's `Content-Security-Policy` header to prerendered pages whose path is contained in another page's path (such as `/` or `/blog`), and sending no header for pages requested with a trailing slash
-
-- #18921 `2cb2de9` Thanks @tikipiya! - Fixes the `trailingSlash: 'never'` redirect for request paths that begin with `//` or a backslash. The standalone static handler no longer echoes those paths back into the `Location` header of a `301` response, which browsers would resolve as a scheme-relative URL pointing to an external host. The `trailingSlash: 'always'` branch already had a guard against these pat
-
-... (truncated)]]></description>
-    <pubDate>Thu, 10 Dec 2026 11:49:37 GMT</pubDate>
-  </item>
-  <item>
-    <title>[jsdom/jsdom] v31.1.0</title>
-    <link>https://github.com/jsdom/jsdom/releases/tag/v31.1.0</link>
-    <guid isPermaLink="true">https://github.com/jsdom/jsdom/releases/tag/v31.1.0</guid>
-    <description><![CDATA[- Added `window.matchMedia`, `MediaQueryList`, and `MediaQueryListEvent`. (@robin11030o)
-- Added `DOMMatrix`, `DOMMatrixReadOnly`, `DOMPoint`, `DOMPointReadOnly`, and the `WebKitCSSMatrix` alias.
-- Added `DOMQuad` and `DOMRectList`. `element.getClientRects` now returns an empty `DOMRectList`.
-- Added `ToggleEvent` and used it for `toggle` events on `<details>`. (@TastyHeadphones)
-- Added `element.setPointerCapture`, `element.releasePointerCapture`, and `element.hasPointerCapture`. jsdom's simulated mouse has no pressed buttons, so capture is never set. (@robin11030o)
-- Added support for `:user-valid` and `:user-invalid` after a submit button is activated or `form.requestSubmit` is called. (@kAbhishek5710)
-- Added CSS parsing support for `stretch` in sizing properties, 'text-autospace-size', and 'line-clamp' values such as `3 auto`.
-- Changed `<iframe>` viewports to use the iframe's content-box dimensions for `window.innerWidth`, `window.innerHeight`, media queries, and viewport units. 
-
-... (truncated)]]></description>
-    <pubDate>Thu, 10 Dec 2026 10:49:47 GMT</pubDate>
   </item>
   <item>
     <title>[pnpm/pnpm] pnpm 12.29 (v12.29.0)</title>
@@ -740,26 +902,6 @@ You can read about our versioning strategy and releases on our website.]]></desc
     <pubDate>Sat, 05 Dec 2026 03:45:55 GMT</pubDate>
   </item>
   <item>
-    <title>[theMackabu/ant] v17.1.b2627520.0</title>
-    <link>https://github.com/theMackabu/ant/releases/tag/v17.1.b2627520.0</link>
-    <guid isPermaLink="true">https://github.com/theMackabu/ant/releases/tag/v17.1.b2627520.0</guid>
-    <description><![CDATA[Ant 17.1 replaces the `Intl` stub with ECMA-402 on ICU4X, with English locale data built in. `for await`, async generators, and `using` declarations now follow the spec and run faster, and a RegExp without the `u` flag matches UTF-16 code units.
-
-This release also adds backpressure to `Transform` and zlib streams, cuts compile time and memory for large bundles, and fixes JIT crashes in functions with more than 1 MB of machine code.
-
-#### Breaking changes and upgrade notes
-
-- **`Intl` supports English only:**
- - Other locales resolve to `en-US`, and `supportedLocalesOf` returns only English tags.
- - Only the `gregory` and `iso8601` calendars are supported. A request for another calendar reports `gregory`.
- - `toLocaleString` on Number, BigInt, Date, String, Array, and Temporal values, and `localeCompare`, go through `Intl` when you pass locales or options.
- - A build without `-Dintl` has no `Intl` global and ignores locale arguments.
-- **A RegExp without the `u` or `v` flag m
-
-... (truncated)]]></description>
-    <pubDate>Fri, 04 Dec 2026 21:21:34 GMT</pubDate>
-  </item>
-  <item>
     <title>[open-circle/valibot] v1.4.0 (i18n) (v1.4.0-i18n)</title>
     <link>https://github.com/open-circle/valibot/releases/tag/v1.4.0-i18n</link>
     <guid isPermaLink="true">https://github.com/open-circle/valibot/releases/tag/v1.4.0-i18n</guid>
@@ -899,129 +1041,6 @@ We invite you to try the `mongodb` library immediately, and report any issues to
 
 Release Notes]]></description>
     <pubDate>Wed, 02 Dec 2026 17:20:59 GMT</pubDate>
-  </item>
-  <item>
-    <title>[meta/lexical] v0.54.0</title>
-    <link>https://github.com/meta/lexical/releases/tag/v0.54.0</link>
-    <guid isPermaLink="true">https://github.com/meta/lexical/releases/tag/v0.54.0</guid>
-    <description><![CDATA[v0.54.0 is the monthly release and collects the work since v0.53.0. Its headline is **`@lexical/y`**, an experimental collaboration binding for Yjs 14 (`@y/y`) that ships to npm for the first time in this release, with headless, migration, offline and server entry points beside it. Around that, the release is a large correctness pass over Markdown export escaping, HTML import, text entities, tables and the reconciler; it adds block handles for showing a document to a model, mark flavors, `QuoteContainerNode` and `$deepCopy`; and it drops `@experimental` from the DOM import pipeline, named slots, compact JSON export and the `$config` serialization schema.
-
-**Upgrading from v0.53.0: one breaking change can affect you.** The CJK-friendly Markdown punctuation default (#9735) is the only breaking entry outside `@lexical/y`. Every other one below is in `@lexical/y`, which did not exist in v0.53.0, so those apply only to apps that tracked it through nightly or pkg.pr.new builds.
-
-### Brea
-
-... (truncated)]]></description>
-    <pubDate>Wed, 02 Dec 2026 16:59:31 GMT</pubDate>
-  </item>
-  <item>
-    <title>[sveltejs/svelte] svelte@5.60.0</title>
-    <link>https://github.com/sveltejs/svelte/releases/tag/svelte%405.60.0</link>
-    <guid isPermaLink="true">https://github.com/sveltejs/svelte/releases/tag/svelte%405.60.0</guid>
-    <description><![CDATA[### Minor Changes
-
-- feat: allow `bind:this` in custom renderers (#19467)
-
-### Patch Changes
-
-- fix: remove more browser globals access in custom renderers accessible code (#19458)
-
-- fix: preserve function-valued spread attributes with custom renderers (#19433)
-
-- fix: make `svelte/internal/init-operations` a noop on the server (#19449)
-
-- fix: pass `checked`, `selected`, `value`, `defaultChecked` and `defaultValue` to custom renderers as-is (#19437)
-
-- chore: tree-shake unused async features (#19453)
-
-- fix: capture FLIP sizes before any sibling leaves flex flow (#18267)
-
-- fix: report a useful error when bundlers remove DOM initialization side effects (#19492)
-
-- perf: handle diamond-shaped graphs when checking deriveds for dirtyness (#19311)
-
-- fix: don't require a `renderer` in `mount` options when `strictNullChecks` is disabled (#19473)
-
-- fix: synchronize `$effect.pending` with resolved content commits (#19497)
-
-- fix: keep hydrating after a boundary catches an error from a mism
-
-... (truncated)]]></description>
-    <pubDate>Wed, 02 Dec 2026 15:42:12 GMT</pubDate>
-  </item>
-  <item>
-    <title>[axios/axios] v1.22.0</title>
-    <link>https://github.com/axios/axios/releases/tag/v1.22.0</link>
-    <guid isPermaLink="true">https://github.com/axios/axios/releases/tag/v1.22.0</guid>
-    <description><![CDATA[## v1.22.0 (December 2, 2026)
-
-This release fixes several request-validation and adapter edge cases (nullish URLs, negative timeouts, fetch stream cleanup), ports five recent v0.x fixes to v1.x, removes `proxy-from-env` as a runtime dependency, and includes documentation updates and routine dependency bumps.
-
-## 🐛 Bug Fixes
-
-* **Nullish Request URL:** Built-in adapters now reject a request whose `url` is `null` or `undefined` with `AxiosError` / `ERR_INVALID_URL` before anything is sent. Previously `axios.get(null, { params })` built a query-only URL that browsers resolved against the current page, XHR requested `./null`, and the Node HTTP adapter threw a native `TypeError`. `axios.getUri` now applies the same check and throws for configs the request would reject. A `baseURL`, a `socketPath`, a custom adapter, or an empty-string URL behave as before. (__#11237__, __#11453__)
-* **Node HTTP Adapter, Negative Timeouts:** A negative `timeout` (including fractional values such as `-
-
-... (truncated)]]></description>
-    <pubDate>Wed, 02 Dec 2026 07:35:55 GMT</pubDate>
-  </item>
-  <item>
-    <title>[open-cli-tools/concurrently] v10.1.0</title>
-    <link>https://github.com/open-cli-tools/concurrently/releases/tag/v10.1.0</link>
-    <guid isPermaLink="true">https://github.com/open-cli-tools/concurrently/releases/tag/v10.1.0</guid>
-    <description><![CDATA[## What's Changed
-* feat: add --show to whitelist selected command output by @Angelguirao in 
-* fix: decode multi-byte characters split across output chunks by @afshaarahmed in 
-* chore: add Dependabot configuration by @chernojagne in 
-* fix: settle completion for already-aborted signals by @anticipate218 in 
-* chore(deps): bump yargs to 18.2.0 by @gustavohenke in 
-* fix: don't run a Deno task twice when a script has the same name by @afshaarahmed in 
-* fix: don't print undefined after an unclosed quote in the timestamp format by @Vineet829 in 
-* Expose logs as an observable by @gustavohenke in 
-* fix: keep grouped output in order when a command restarts by @afshaarahmed in 
-* docs: explain how to route logs by command by @akzarma in 
-* fix: run at least one process when a percent max-processes rounds to zero by @derdossi in 
-
-## New Contributors
-* @Angelguirao made their first contribution in 
-* @afshaarahmed made their first contribution in 
-* @chernojagne made their 
-
-... (truncated)]]></description>
-    <pubDate>Wed, 02 Dec 2026 05:52:40 GMT</pubDate>
-  </item>
-  <item>
-    <title>[vercel-labs/skills] v1.10.0</title>
-    <link>https://github.com/vercel-labs/skills/releases/tag/v1.10.0</link>
-    <guid isPermaLink="true">https://github.com/vercel-labs/skills/releases/tag/v1.10.0</guid>
-    <description><![CDATA[## Changelog
-
-- test: isolate CLI test env with a passthrough allowlist (#2926)
-- fix(git): harden clone arguments and submodule protocols (#2925)
-- fix(github): scope API host per request and validate GH_HOST and owner/repo (#2924)
-- fix(telemetry): only report public sources and strip URL credentials (#2923)
-- fix(wellknown): bound download sizes, check URL schemes and tar entries (#2922)
-- feat(security): unify audit details, consent, and --bypass-audit across add, update, and use (#2919)
-- test: isolate test workers from the real agent home folders (#2918)
-- feat(api): expose skill search (#2916)
-- fix(well-known): report rate-limited discovery indexes (#2915)
-- feat(update): filter skills by source (#2913)
-- feat(install): record missing commit pins when restoring from the lock (#2912)
-- feat(api): report installed skill status and targets (#2911)
-- feat(api): return lock file paths from listSkills (#2910)
-- fix(lock): migrate global locks instead of discarding them (#2908)
-- refa
-
-... (truncated)]]></description>
-    <pubDate>Wed, 02 Dec 2026 05:05:17 GMT</pubDate>
-  </item>
-  <item>
-    <title>[uxfront-com/styleframe] @styleframe/theme@4.0.0</title>
-    <link>https://github.com/uxfront-com/styleframe/releases/tag/%40styleframe/theme%404.0.0</link>
-    <guid isPermaLink="true">https://github.com/uxfront-com/styleframe/releases/tag/%40styleframe/theme%404.0.0</guid>
-    <description><![CDATA[### Major Changes
-
-- #450 `8aa710f` Thanks @alexgrozav! - Move the component recipes (`useButtonRecipe` and the rest) out of `@styleframe/theme` and into `@inkline/theme`, so the theme package keeps to the design tokens, elements, modifiers, utilities and presets that every Styleframe project uses. The package keeps `createUseRecipe` and everything else it exports as they were, so you can still write your own recipes with it or with `recipe`. **Breaking:** install `@inkline/theme` and import the recipes from it instead, with the same names and options.]]></description>
-    <pubDate>Tue, 01 Dec 2026 11:38:33 GMT</pubDate>
   </item>
 </channel>
 </rss>
