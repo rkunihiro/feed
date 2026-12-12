@@ -5,8 +5,74 @@
   <link>https://github.rkunihiro.dev/</link>
   <description>Recent releases from repositories starred by rkunihiro</description>
   <language>ja</language>
-  <lastBuildDate>Fri, 11 Dec 2026 22:01:28 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 12 Dec 2026 22:01:21 GMT</lastBuildDate>
   <atom:link href="https://github.rkunihiro.dev/feed/github-stars-release.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>[dprint/dprint] 0.67.0</title>
+    <link>https://github.com/dprint/dprint/releases/tag/0.67.0</link>
+    <guid isPermaLink="true">https://github.com/dprint/dprint/releases/tag/0.67.0</guid>
+    <description><![CDATA[## Changes
+
+* perf: match `*{.ext1,.ext2}` file name associations without the glob matcher (#1591)
+* fix: use musl builds of process plugins without glibc's dynamic loader (#1599)
+* fix: suggest DPRINT_CACHE_DIR when the cache directory can't be created (#1600)
+* fix(npm): support HTTP registries without curl (#1605)
+* perf(npm): replace the node process with dprint when launching via bin.cjs (#1607)
+* perf: compute the plugin cache signature once per run (#1608)
+* fix: use the musl build of a process plugin that has no glibc build (#1609)
+* feat: allow referencing a process plugin's executable by its path (#1601)
+* fix: don't update local plugins (#1610)
+* feat: allow a local process plugin manifest to reference executables (#1611)
+* feat: don't require checksums for local process plugins (#1612)
+* feat: process plugin manifest entry for any platform with a command (#1620)
+
+
+## Install
+
+Run `dprint upgrade` or see 
+
+## Verification
+
+These artifacts have build pro
+
+... (truncated)]]></description>
+    <pubDate>Sat, 12 Dec 2026 20:32:51 GMT</pubDate>
+  </item>
+  <item>
+    <title>[OpenHands/OpenHands] v1.54.0</title>
+    <link>https://github.com/OpenHands/OpenHands/releases/tag/v1.54.0</link>
+    <guid isPermaLink="true">https://github.com/OpenHands/OpenHands/releases/tag/v1.54.0</guid>
+    <description><![CDATA[## 1.54.0 (2026-12-12)
+
+<!-- Release notes generated using configuration in .github/release.yml at main -->
+
+## What's Changed
+### Features
+* feat(projects): keep Projects' own profiles out of normal conversations' pickers by @enyst in 
+* feat(git-panel): use the self-hosted GitLab host for merge requests, issues, and links by @neubig in 
+* feat(acp): surface all SDK ACP providers and generalize model discovery by @neubig in 
+* feat(settings): set a default conversation budget on a new Conversation limits page by @neubig in 
+### Bug Fixes
+* fix(automations): label the webhook URL plainly in Edit event source by @enyst in 
+* fix(chat): keep Show Agent Tools & Metadata off Home after leaving a conversation by @enyst in 
+* fix(automations): wrap long event source names in their card and the Delete dialog by @enyst in 
+* fix(automations): leave optional integrations out of the connect count and pluralize it by @liamcuster in 
+* fix(chat): link the composer git chips to the self-hosted GitL
+
+... (truncated)]]></description>
+    <pubDate>Sat, 12 Dec 2026 19:42:56 GMT</pubDate>
+  </item>
+  <item>
+    <title>[fastapi/fastapi] 0.168.0</title>
+    <link>https://github.com/fastapi/fastapi/releases/tag/0.168.0</link>
+    <guid isPermaLink="true">https://github.com/fastapi/fastapi/releases/tag/0.168.0</guid>
+    <description><![CDATA[> FastAPI includes an official skill that helps coding agents use new features and recommended patterns for your installed version. Install it with `uvx library-skills` in your project. See Develop with AI.
+
+### Features
+
+* ✨ Support `@contextmanager` and `@asynccontextmanager` dependencies. PR #16904 by @tiangolo.]]></description>
+    <pubDate>Fri, 11 Dec 2026 22:44:55 GMT</pubDate>
+  </item>
   <item>
     <title>[theMackabu/ant] v17.2.e0ad9358.0</title>
     <link>https://github.com/theMackabu/ant/releases/tag/v17.2.e0ad9358.0</link>
@@ -131,33 +197,6 @@ Please see our November blog post for more details <>.
 
 ... (truncated)]]></description>
     <pubDate>Fri, 11 Dec 2026 09:38:23 GMT</pubDate>
-  </item>
-  <item>
-    <title>[OpenHands/OpenHands] v1.53.0</title>
-    <link>https://github.com/OpenHands/OpenHands/releases/tag/v1.53.0</link>
-    <guid isPermaLink="true">https://github.com/OpenHands/OpenHands/releases/tag/v1.53.0</guid>
-    <description><![CDATA[## 1.53.0 (2026-12-11)
-
-<!-- Release notes generated using configuration in .github/release.yml at main -->
-
-## What's Changed
-### Features
-* feat(automations): Edit and delete custom event sources in Automate by @DevinVinson in 
-### Bug Fixes
-* fix(digitalocean): keep sign-in text buttons readable on hover in light themes by @enyst in 
-* fix(agents): keep LLM names clear of the Default radio on phones by @enyst in 
-* fix: Gate unified Agents UI on rollout flag by @malhotra5 in 
-### Documentation
-* docs(verify-openhands): map maintenance 2026-12-10 by @enyst in 
-### Maintenance
-* chore(deps): bump vite from 8.4.0 to 8.4.1 by @dependabot[bot] in 
-* chore(deps): bump axios from 1.21.1 to 1.22.0 by @dependabot[bot] in 
-* chore(deps): bump posthog-js from 1.456.5 to 1.456.7 by @dependabot[bot] in 
-* chore(deps): bump lucide-react from 1.85.0 to 1.86.0 by @dependabot[bot] in 
-* chore(deps-dev): bump @testing-library/user-event from 14.6.13 to 14.6.14 in the testing group by @dependabot[bot]
-
-... (truncated)]]></description>
-    <pubDate>Fri, 11 Dec 2026 02:24:09 GMT</pubDate>
   </item>
   <item>
     <title>[jsdom/jsdom] v31.2.0</title>
@@ -360,21 +399,6 @@ Report bugs on GitHub after checking that they haven't been reported:
 
 - **Download (GitHub):** Expand **Assets** below]]></description>
     <pubDate>Thu, 10 Dec 2026 19:16:23 GMT</pubDate>
-  </item>
-  <item>
-    <title>[fastapi/fastapi] 0.167.0</title>
-    <link>https://github.com/fastapi/fastapi/releases/tag/0.167.0</link>
-    <guid isPermaLink="true">https://github.com/fastapi/fastapi/releases/tag/0.167.0</guid>
-    <description><![CDATA[> FastAPI includes an official skill that helps coding agents use new features and recommended patterns for your installed version. Install it with `uvx library-skills` in your project. See Develop with AI.
-
-### Features
-
-* ✨ Support `Annotated` dependencies in `dependencies=` lists. PR #16900 by @tiangolo.
-
-### Docs
-
-* 📝 Show how to share an HTTP client with lifespan dependencies. PR #16894 by @tiangolo.]]></description>
-    <pubDate>Thu, 10 Dec 2026 18:06:57 GMT</pubDate>
   </item>
   <item>
     <title>[aaif-goose/goose] v1.63.0</title>
@@ -1032,15 +1056,6 @@ We invite you to try the `mongodb` library immediately, and report any issues to
 * Keep package exports such as `langsmith/client` and `langsmith/client.mjs` distinct when they resolve to different files. (#1519)
 * Purge idle npm packages when disk space is low. Packages in use by running builds are kept. (#1522)]]></description>
     <pubDate>Thu, 03 Dec 2026 05:42:54 GMT</pubDate>
-  </item>
-  <item>
-    <title>[adobe/react-spectrum] React Aria Components v1.23.0 (react-aria-components@1.23.0)</title>
-    <link>https://github.com/adobe/react-spectrum/releases/tag/react-aria-components%401.23.0</link>
-    <guid isPermaLink="true">https://github.com/adobe/react-spectrum/releases/tag/react-aria-components%401.23.0</guid>
-    <description><![CDATA[This release adds two new components to the library for multi-step processes: ProgressList and Wizard! In addition, it adds editable Slider values, handle-only drag and drop for collections, focus events for collection items, customizable focus restoration, and many bug fixes.
-
-Release Notes]]></description>
-    <pubDate>Wed, 02 Dec 2026 17:20:59 GMT</pubDate>
   </item>
 </channel>
 </rss>
