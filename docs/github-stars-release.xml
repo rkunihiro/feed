@@ -5,8 +5,87 @@
   <link>https://github.rkunihiro.dev/</link>
   <description>Recent releases from repositories starred by rkunihiro</description>
   <language>ja</language>
-  <lastBuildDate>Sat, 12 Dec 2026 22:01:21 GMT</lastBuildDate>
+  <lastBuildDate>Sun, 13 Dec 2026 22:01:26 GMT</lastBuildDate>
   <atom:link href="https://github.rkunihiro.dev/feed/github-stars-release.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>[jsdom/jsdom] v31.3.0</title>
+    <link>https://github.com/jsdom/jsdom/releases/tag/v31.3.0</link>
+    <guid isPermaLink="true">https://github.com/jsdom/jsdom/releases/tag/v31.3.0</guid>
+    <description><![CDATA[- Removed `window.XPathException` and support for constructing `XPathExpression` and `XPathResult` directly, to match browser behavior. Use `document.createExpression` to compile an expression and `document.evaluate` or `expression.evaluate` to get a result.
+- Added support for XPath namespace resolvers, including `document.createNSResolver`. Compiling an expression now throws exceptions for unresolved prefixes and unknown functions.
+- Added support for HTML named character references such as `&ouml;` in XML documents with certain XHTML or MathML doctypes.
+- Improved the performance of `new JSDOM` for small documents.
+- Improved shadow DOM slot assignment performance, especially for components with many named slots.
+- Improved `getComputedStyle` performance on pages with many `@scope` rules. (@arunkarthik-n)
+- Fixed several XPath bugs involving case-sensitive XML names, `name` and `local-name` without arguments, and multiple predicates. For example, `//div[@class='sub'][1]` now s
+
+... (truncated)]]></description>
+    <pubDate>Sun, 13 Dec 2026 09:29:02 GMT</pubDate>
+  </item>
+  <item>
+    <title>[sveltejs/svelte] svelte@5.61.0</title>
+    <link>https://github.com/sveltejs/svelte/releases/tag/svelte%405.61.0</link>
+    <guid isPermaLink="true">https://github.com/sveltejs/svelte/releases/tag/svelte%405.61.0</guid>
+    <description><![CDATA[### Minor Changes
+
+- feat: read latest values in teardown functions with `$state.eager(...)` (#19500)
+
+### Patch Changes
+
+- fix: defer scheduling effects in pending batches until they are processed (#19572)
+
+- fix: detach nested `$effect.root` instead of destroying it when a block effect re-runs (#19657)
+
+- fix: preserve direct effect self-invalidation when sibling deriveds are connected (#19645)
+
+- fix: relax `Bindings` generic in `Component` to prevent giant unions (#19638)
+
+- fix: prevent an effect teardown from running twice when it destroys its own root (#19577)
+
+- chore: warn that `flushSync` will become a no-op in invalid positions in Svelte 6 (#19647)
+
+- fix: reject `fork.commit` with `fork_timing` when called inside an effect or blocked flush context (#19659)
+
+- fix: preserve unused selector comment endings when removing functional global selectors (#19655)
+
+- fix: guard against null batch in `schedule_effect` (#18863)
+
+- fix: remove unnecessary spaces from element/component t
+
+... (truncated)]]></description>
+    <pubDate>Sun, 13 Dec 2026 01:17:40 GMT</pubDate>
+  </item>
+  <item>
+    <title>[sindresorhus/eslint-plugin-unicorn] v81.0.0</title>
+    <link>https://github.com/sindresorhus/eslint-plugin-unicorn/releases/tag/v81.0.0</link>
+    <guid isPermaLink="true">https://github.com/sindresorhus/eslint-plugin-unicorn/releases/tag/v81.0.0</guid>
+    <description><![CDATA[## Breaking
+
+- `no-null`: Report the `null` type (#4024) d71eac8e
+	- TypeScript types like `string | null` are now reported, with a suggestion to use `undefined`. You may see new reports.
+
+## New rules
+
+- `no-two-element-array-literal-loop` (#4083) f49e51ed
+- `no-caught-error-message-rewrite` (#4080) dd4d53f3
+- `prefer-map-get` (#4059) 79a239ba
+- `prefer-named-character-references` (#4039) b82aeaac
+- `prefer-string-coercion` (#4038) e34a6a8f
+- `no-adjacent-block-comments` (#4036) 0bfc6c93
+- `no-magic-escape-sequences` (#4030) c0c1432d f2242f76
+
+## Improvements
+
+- Fix duplicate reports when a loader evaluates the plugin's modules more than once (#4079) 893afb79
+- Read `package.json` changes between lint runs, so editors do not need to restart ESLint 471911bf
+- Improve performance
+- `custom-error-definition`: Add `checkNamePlacement` option (#4081) efb8b73a
+- `no-missing-local-resource`: Add `ignore` option, and skip paths outside the project (#4016) a5119851
+- `no-
+
+... (truncated)]]></description>
+    <pubDate>Sat, 12 Dec 2026 22:34:54 GMT</pubDate>
+  </item>
   <item>
     <title>[dprint/dprint] 0.67.0</title>
     <link>https://github.com/dprint/dprint/releases/tag/0.67.0</link>
@@ -197,13 +276,6 @@ Please see our November blog post for more details <>.
 
 ... (truncated)]]></description>
     <pubDate>Fri, 11 Dec 2026 09:38:23 GMT</pubDate>
-  </item>
-  <item>
-    <title>[jsdom/jsdom] v31.2.0</title>
-    <link>https://github.com/jsdom/jsdom/releases/tag/v31.2.0</link>
-    <guid isPermaLink="true">https://github.com/jsdom/jsdom/releases/tag/v31.2.0</guid>
-    <description><![CDATA[- Added support for exclusive `<details>` accordions using `name=""`, including the `details.name` property. (@robin11030o)]]></description>
-    <pubDate>Fri, 11 Dec 2026 01:24:54 GMT</pubDate>
   </item>
   <item>
     <title>[openai/codex] 0.177.0 (rust-v0.177.0)</title>
@@ -1024,38 +1096,6 @@ We invite you to try the `mongodb` library immediately, and report any issues to
 
 ... (truncated)]]></description>
     <pubDate>Thu, 03 Dec 2026 16:31:25 GMT</pubDate>
-  </item>
-  <item>
-    <title>[bluesky-social/social-app] v1.139.0 (1.139.0)</title>
-    <link>https://github.com/bluesky-social/social-app/releases/tag/1.139.0</link>
-    <guid isPermaLink="true">https://github.com/bluesky-social/social-app/releases/tag/1.139.0</guid>
-    <description><![CDATA[## What's Changed
-* Add pluralization for languages that need it, such as esperanto by @estrattonbailey in 
-* [APP-4012] Fix Firefox exiting video fullscreen right after entering it by @mozzius in 
-* Add recommendation feedback to Atmosphere Discover and Explore by @estrattonbailey in 
-* Migrate Expo media library API by @mozzius in 
-* Migrate Expo file system API by @mozzius in 
-* Remove expo-media-library patch by @mozzius in 
-* [APP-3492] Backport react-native#59776 for the addViewAt "already has a parent" crash by @mozzius in 
-* Update Atmosphere metrics and photo app handoff by @estrattonbailey in 
-* [APP-3542] Virtualize the web List by @mozzius in 
-* [APP-3543] Compile the web List with React Compiler by @mozzius in 
-* [APP-3544] Keep find-in-page working in the virtualized web List by @mozzius in 
-* Fix the missing zoom transition on the alt text sheet by @mozzius in 
-* [APP-3190] Remove legacy image compression path by @mozzius in 
-* [APP-4049] Clear leftover com
-
-... (truncated)]]></description>
-    <pubDate>Thu, 03 Dec 2026 12:45:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>[esm-dev/esm.sh] Server v140_4 (v140_4)</title>
-    <link>https://github.com/esm-dev/esm.sh/releases/tag/v140_4</link>
-    <guid isPermaLink="true">https://github.com/esm-dev/esm.sh/releases/tag/v140_4</guid>
-    <description><![CDATA[* Fix relative module worker URLs so MapLibre GL can load its worker. (#1518)
-* Keep package exports such as `langsmith/client` and `langsmith/client.mjs` distinct when they resolve to different files. (#1519)
-* Purge idle npm packages when disk space is low. Packages in use by running builds are kept. (#1522)]]></description>
-    <pubDate>Thu, 03 Dec 2026 05:42:54 GMT</pubDate>
   </item>
 </channel>
 </rss>
