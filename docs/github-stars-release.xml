@@ -5,8 +5,180 @@
   <link>https://github.rkunihiro.dev/</link>
   <description>Recent releases from repositories starred by rkunihiro</description>
   <language>ja</language>
-  <lastBuildDate>Sun, 13 Dec 2026 22:01:26 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 14 Dec 2026 22:01:46 GMT</lastBuildDate>
   <atom:link href="https://github.rkunihiro.dev/feed/github-stars-release.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>[aws/aws-sdk-go-v2] Release (2026-12-14) (release-2026-12-14)</title>
+    <link>https://github.com/aws/aws-sdk-go-v2/releases/tag/release-2026-12-14</link>
+    <guid isPermaLink="true">https://github.com/aws/aws-sdk-go-v2/releases/tag/release-2026-12-14</guid>
+    <description><![CDATA[## General Highlights
+* **Feature**: Add new cred caching refresh/invalidate behavior for in scope credential providers
+* **Dependency Update**: Update to smithy-go v1.30.0.
+* **Dependency Update**: Update to smithy-go v1.30.1.
+* **Dependency Update**: Updated to the latest SDK module versions
+
+## Module Highlights
+* `github.com/aws/aws-sdk-go-v2`: v1.50.0
+ * **Bug Fix**: Use the request ID from an XML error response body, when the response has no request ID header, for services using schema serde with the restXml, awsQuery or ec2Query protocols.
+* `github.com/aws/aws-sdk-go-v2/service/cloudfront`: [v1.80.0](service/cloudfront/CHANGELOG.md#v1800-2026-12-14)
+ * **Feature**: Enable schema-based (de)serialization for this service.
+* `github.com/aws/aws-sdk-go-v2/service/continuum`: [v1.3.0](service/continuum/CHANGELOG.md#v130-2026-12-14)
+ * **Feature**: Adds support for Continuum for penetration testing in the Continuum SDK
+* `github.com/aws/aws-sdk-go-v2/service/costexplorer`: [v1.78.0](
+
+... (truncated)]]></description>
+    <pubDate>Mon, 14 Dec 2026 19:51:37 GMT</pubDate>
+  </item>
+  <item>
+    <title>[aws/aws-sdk-js-v3] v3.1190.0</title>
+    <link>https://github.com/aws/aws-sdk-js-v3/releases/tag/v3.1190.0</link>
+    <guid isPermaLink="true">https://github.com/aws/aws-sdk-js-v3/releases/tag/v3.1190.0</guid>
+    <description><![CDATA[#### 3.1190.0(2026-12-14)
+
+##### Documentation Changes
+
+* **client-cost-explorer:** Adds the SERVICE dimension and product attributes to Cost Category rules, for categorizing costs by service name and by Amazon Bedrock model, provider, inference type, and feature. (e7083c35)
+* **client-dsql:** Update the documentation of the point-in-time recover feature. (4162b232)
+* **client-s3:** Update the GetPart API reference, that objects in Archive Access tier or Deep Archive Access tier of the Intelligent Tiering storage class specifically are not supported. (9f0f3a9b)
+
+##### New Features
+
+* **clients:** update client endpoints as of 2026-12-14 (6c6da405)
+* **client-license-manager-linux-subscriptions:** Documentation update release for AWS service (566ff0d8)
+* **client-network-firewall:** Adds support for Logical Operators in Container Associations. Customer can now combine conditions with AND, OR and NOT to build more precise filters and rules. (d2fc6b10)
+* **client-route-53:** Add paginator
+
+... (truncated)]]></description>
+    <pubDate>Mon, 14 Dec 2026 19:48:18 GMT</pubDate>
+  </item>
+  <item>
+    <title>[googleapis/google-cloud-go] notebooks: v1.21.0 (notebooks/v1.21.0)</title>
+    <link>https://github.com/googleapis/google-cloud-go/releases/tag/notebooks/v1.21.0</link>
+    <guid isPermaLink="true">https://github.com/googleapis/google-cloud-go/releases/tag/notebooks/v1.21.0</guid>
+    <description><![CDATA[## 1.21.0 (2026-12-14)
+
+
+### Features
+
+* Update librarian version to v0.58.0 (#21162) (a8a77c4)]]></description>
+    <pubDate>Mon, 14 Dec 2026 18:43:36 GMT</pubDate>
+  </item>
+  <item>
+    <title>[fastify/fastify-vite] @fastify/vite@10.1.0</title>
+    <link>https://github.com/fastify/fastify-vite/releases/tag/%40fastify/vite%4010.1.0</link>
+    <guid isPermaLink="true">https://github.com/fastify/fastify-vite/releases/tag/%40fastify/vite%4010.1.0</guid>
+    <description><![CDATA[### Minor Changes
+
+- f9c6cf0: Isolate Vite HMR WebSocket upgrades from other server upgrade listeners (such as `@fastify/websocket`) in development mode, including after Vite server restarts.]]></description>
+    <pubDate>Mon, 14 Dec 2026 18:34:41 GMT</pubDate>
+  </item>
+  <item>
+    <title>[typescript-eslint/typescript-eslint] v8.76.0</title>
+    <link>https://github.com/typescript-eslint/typescript-eslint/releases/tag/v8.76.0</link>
+    <guid isPermaLink="true">https://github.com/typescript-eslint/typescript-eslint/releases/tag/v8.76.0</guid>
+    <description><![CDATA[## 8.76.0 (2026-12-14)
+
+### 🚀 Features
+
+- **eslint-plugin:** [strict-boolean-expressions] add allowEnum option (#13132)
+- **eslint-plugin:** type rule listeners automatically (#13340)
+- **type-utils:** support RegExp in `TypeOrValueSpecifier` (#13328)
+- **typescript-estree:** add `runExternalCode` option to `projectService.EXPERIMENTAL_backend` for tsgo (#13174)
+- **typescript-estree:** add tsrs as an experimental native backend (#13359)
+
+### 🩹 Fixes
+
+- **eslint-plugin:** [no-unsafe-class-instance-assignment] guard recursive type comparisons (#13229)
+- **eslint-plugin:** [no-unnecessary-type-parameters] resolve the return type before the type predicate (#13282)
+- **eslint-plugin:** [no-base-to-string] recognize [Symbol.toPrimitive] declared in classes and object literals (#13295)
+- **eslint-plugin:** [no-unnecessary-type-assertion] allow non-null assertions on unconstrained generics (#13298)
+- **eslint-plugin:** [no-unnecessary-type-assertion] improve performance (#13310)
+- **eslint-
+
+... (truncated)]]></description>
+    <pubDate>Mon, 14 Dec 2026 17:04:36 GMT</pubDate>
+  </item>
+  <item>
+    <title>[BabylonJS/Babylon.js] 9.40.0</title>
+    <link>https://github.com/BabylonJS/Babylon.js/releases/tag/9.40.0</link>
+    <guid isPermaLink="true">https://github.com/BabylonJS/Babylon.js/releases/tag/9.40.0</guid>
+    <description><![CDATA[### Addons
+
+- chore(deps): update age-eligible dependencies - by RaananW (#19387)
+
+### Core
+
+- Register BaseTexture.sphericalPolynomial for Native and DDS cube textures - [_Bug Fix_] by RaananW (#19366)
+- Encode linear PBR reflectance textures as sRGB in the glTF exporter - by waywardmonkeys (#19266)
+- Gaussian Splatting: wait for a render target camera's first sort after the first render - by marns (#19337)
+- XR layers: destroy a removed layer once the render state without it is in effect - by matthargett (#19244)
+- Meshes/Scene: keep Mesh & InstancedMesh hidden classes stable across optional features and cloning - by matthargett (#19343)
+- WebGPU: report WGSL compilation errors of render effects through onError - by Popov72 (#19345)
+- Add opt-in lazy pointer-up picking after drags - [_New Feature_] by Popov72 (#19309)
+- Add opt-in lazy pointer-up picking after drags - by Popov72 (#19356)
+- Fix SphericalPolynomial.scaleInPlace and addAmbient not reaching the shader (stale cached harmo
+
+... (truncated)]]></description>
+    <pubDate>Mon, 14 Dec 2026 17:03:54 GMT</pubDate>
+  </item>
+  <item>
+    <title>[oxc-project/oxc] oxlint v1.98.0 (oxlint_v1.98.0)</title>
+    <link>https://github.com/oxc-project/oxc/releases/tag/oxlint_v1.98.0</link>
+    <guid isPermaLink="true">https://github.com/oxc-project/oxc/releases/tag/oxlint_v1.98.0</guid>
+    <description><![CDATA[### 💥 BREAKING CHANGES
+
+- cba4c31 oxlint: [**BREAKING**] Change bare `--no-ignore` to disable all ignore sources (#25357) (Yuji Sugiura)
+- 147b401 allocator: [**BREAKING**] Release fixed-size blocks in `Arena`'s drop (#31074) (overlookmotel)
+
+### 🚀 Features
+
+- bffc6f0 minifier: Inline single-use function declarations at direct calls in nested functions (#31214) (Cameron)
+- 6f11f75 napi/parser, linter/plugins: Make raw transfer supported on all NodeJS versions and Bun (#31166) (overlookmotel)
+- c2d4d16 oxlint: Support `--no-ignore=<KIND>` (#25356) (Yuji Sugiura)
+- b963584 allocator, napi/parser, oxlint/plugins: Fixed-size allocators use `mmap` on Linux (#31150) (overlookmotel)
+- a2a6b1c linter: Support typescript variant of no-unused-private-class-members (#29845) (Alexander S.)
+
+### 🐛 Bug Fixes
+
+- 396e972 linter: Preserve TypeScript warnings in `--type-check` (#31232) (Cameron)
+- d2bc467 linter/plugins: Check runtime supports JS plugins before loading them (#31172) (overlookmotel)
+-
+
+... (truncated)]]></description>
+    <pubDate>Mon, 14 Dec 2026 12:25:36 GMT</pubDate>
+  </item>
+  <item>
+    <title>[lynx-family/lynx] 4.3.0</title>
+    <link>https://github.com/lynx-family/lynx/releases/tag/4.3.0</link>
+    <guid isPermaLink="true">https://github.com/lynx-family/lynx/releases/tag/4.3.0</guid>
+    <description><![CDATA[No release notes provided.]]></description>
+    <pubDate>Mon, 14 Dec 2026 09:11:21 GMT</pubDate>
+  </item>
+  <item>
+    <title>[vercel-labs/skills] v1.11.0</title>
+    <link>https://github.com/vercel-labs/skills/releases/tag/v1.11.0</link>
+    <guid isPermaLink="true">https://github.com/vercel-labs/skills/releases/tag/v1.11.0</guid>
+    <description><![CDATA[## Changelog
+
+- test(gitignore): force core.ignorecase=false in git check-ignore parity test (#3099)
+- fix(gitignore): read bracket expressions the way git does (#3087)
+- fix(list): honor agent filters for shared skill directories (#3082)
+- fix(api): keep the GitHub rate-limit tip out of stdout (#3076)
+- docs(remove): fix the multi-agent removal example (#3071)
+- fix(remove): honor the telemetry opt-out before looking up repo visibility (#3064)
+- fix(git): mention missing repositories in clone access errors (#3055)
+- fix(update): exit 1 when a global source cannot be fetched (#3047)
+- fix(sync): stop reconciliation on invalid root package manifests (#3041)
+- fix(config): honor --no-config for explicit config files (#3040)
+- test: prune redundant tests via mutation kill matrix (#3032)
+- chore(deps): upgrade dependencies (#3031)
+- refactor(agents): make definitions lazy and src/ agent-agnostic (#3029)
+- fix(audit): warn when GitHub cannot confirm a repo is public (#3027)
+- fix(security):
+
+... (truncated)]]></description>
+    <pubDate>Mon, 14 Dec 2026 05:32:03 GMT</pubDate>
+  </item>
   <item>
     <title>[jsdom/jsdom] v31.3.0</title>
     <link>https://github.com/jsdom/jsdom/releases/tag/v31.3.0</link>
@@ -401,58 +573,6 @@ Learn more about conditional retries and retry strategies.
     <pubDate>Thu, 10 Dec 2026 20:33:27 GMT</pubDate>
   </item>
   <item>
-    <title>[aws/aws-sdk-go-v2] Release (2026-12-10) (release-2026-12-10)</title>
-    <link>https://github.com/aws/aws-sdk-go-v2/releases/tag/release-2026-12-10</link>
-    <guid isPermaLink="true">https://github.com/aws/aws-sdk-go-v2/releases/tag/release-2026-12-10</guid>
-    <description><![CDATA[## General Highlights
-* **Dependency Update**: Updated to the latest SDK module versions
-
-## Module Highlights
-* `github.com/aws/aws-sdk-go-v2/service/athena`: [v1.71.0](service/athena/CHANGELOG.md#v1710-2026-12-10)
- * **Feature**: Marks the AuthToken fields returned by GetSessionEndpoint and CreatePresignedNotebookUrl as sensitive, so SDKs and the AWS CLI no longer print the session token in logs or default output.
-* `github.com/aws/aws-sdk-go-v2/service/dsql`: [v1.25.0](service/dsql/CHANGELOG.md#v1250-2026-12-10)
- * **Feature**: Adds support for point-in-time recovery (PITR) in Amazon Aurora DSQL. Create a new cluster from an existing or deleted cluster at a chosen point in time within the configured retention window of 1-35 days.
-* `github.com/aws/aws-sdk-go-v2/service/ec2`: [v1.354.0](service/ec2/CHANGELOG.md#v13540-2026-12-10)
- * **Feature**: Adding new reserved volume parameters
-* `github.com/aws/aws-sdk-go-v2/service/elasticloadbalancingv2`: [v1.67.0](service/elasticloadbalancin
-
-... (truncated)]]></description>
-    <pubDate>Thu, 10 Dec 2026 19:41:45 GMT</pubDate>
-  </item>
-  <item>
-    <title>[aws/aws-sdk-js-v3] v3.1189.0</title>
-    <link>https://github.com/aws/aws-sdk-js-v3/releases/tag/v3.1189.0</link>
-    <guid isPermaLink="true">https://github.com/aws/aws-sdk-js-v3/releases/tag/v3.1189.0</guid>
-    <description><![CDATA[#### 3.1189.0(2026-12-10)
-
-##### Documentation Changes
-
-* **client-sesv2:** Fixes the CreateExportJob and ListExportJobs examples, adds a UTC time zone to the StartDate and EndDate values, and corrects the CreatedTimestamp value. (6ee91453)
-
-##### New Features
-
-* **clients:** update client endpoints as of 2026-12-10 (f603e0ae)
-* **client-athena:** Marks the AuthToken fields returned by GetSessionEndpoint and CreatePresignedNotebookUrl as sensitive, so SDKs and the AWS CLI no longer print the session token in logs or default output. (4268b328)
-* **client-s3vectors:** Amazon S3 Vectors now supports server access logging, providing you detailed records of the requests made to your vector buckets. (df1bf5ba)
-* **client-pca-connector-ad:** AWS Private CA Connector for Active Directory now supports FIPS endpoints in the AWS GovCloud (US-East) and AWS GovCloud (US-West) Regions. (baba3032)
-* **client-omics:** Adds the manifestLogStream field to the logLocation returned by GetRun. It names the
-
-... (truncated)]]></description>
-    <pubDate>Thu, 10 Dec 2026 19:39:33 GMT</pubDate>
-  </item>
-  <item>
-    <title>[googleapis/google-cloud-go] universalledger: v0.2.0 (universalledger/v0.2.0)</title>
-    <link>https://github.com/googleapis/google-cloud-go/releases/tag/universalledger/v0.2.0</link>
-    <guid isPermaLink="true">https://github.com/googleapis/google-cloud-go/releases/tag/universalledger/v0.2.0</guid>
-    <description><![CDATA[## 0.2.0 (2026-12-10)
-
-
-### Features
-
-* Update API sources and regenerate (#21123) (f29bf15)]]></description>
-    <pubDate>Thu, 10 Dec 2026 19:36:48 GMT</pubDate>
-  </item>
-  <item>
     <title>[godotengine/godot] 4.8-stable</title>
     <link>https://github.com/godotengine/godot/releases/tag/4.8-stable</link>
     <guid isPermaLink="true">https://github.com/godotengine/godot/releases/tag/4.8-stable</guid>
@@ -740,31 +860,6 @@ This will be fixed for future releases.]]></description>
     <pubDate>Tue, 08 Dec 2026 15:11:29 GMT</pubDate>
   </item>
   <item>
-    <title>[BabylonJS/Babylon.js] 9.39.0</title>
-    <link>https://github.com/BabylonJS/Babylon.js/releases/tag/9.39.0</link>
-    <guid isPermaLink="true">https://github.com/BabylonJS/Babylon.js/releases/tag/9.39.0</guid>
-    <description><![CDATA[### Addons
-
-- Fix typos in comments - by JayPokale (#19339)
-
-### Core
-
-- NodeMaterial: convert a vec4 to linear space in WGSL - by enriqxxx (#19347)
-- Fix WebGPU GPU picking render-target coordinates - [_Bug Fix_] by Popov72 (#19341)
-- Fix black screenshots when switching away from a camera with SSAO2 - by waywardmonkeys (#19235)
-- Fix typos in comments - by JayPokale (#19339)
-- EffectWrapper.updateEffect: release the effect it replaces, so it leaves the compiled effects cache - by vladosskins178 (#19324)
-- Floating origin: keep the offset matrix update flag while its inputs are unchanged - by vladosskins178 (#19316)
-- Use the current camera for opaque and alpha-test distance sorts - by matthargett (#19291)
-- Honor projectionLayerInit.textureUsage in WebGPU XR sessions - by matthargett (#19296)
-- Apply shadow maps to OpenPBRMaterial - by waywardmonkeys (#19242)
-- Issue the clear of a camera's target lazily, after the render targets rendered first - by matthargett (#19297)
-- Reuse uncha
-
-... (truncated)]]></description>
-    <pubDate>Tue, 08 Dec 2026 14:09:38 GMT</pubDate>
-  </item>
-  <item>
     <title>[denoland/rusty_v8] v158.1.0</title>
     <link>https://github.com/denoland/rusty_v8/releases/tag/v158.1.0</link>
     <guid isPermaLink="true">https://github.com/denoland/rusty_v8/releases/tag/v158.1.0</guid>
@@ -835,39 +930,6 @@ yutaro1985 さんからは再現の手順と直し方の案をそえて、diff �
     <pubDate>Tue, 08 Dec 2026 07:18:18 GMT</pubDate>
   </item>
   <item>
-    <title>[honojs/hono] v5.0.0</title>
-    <link>https://github.com/honojs/hono/releases/tag/v5.0.0</link>
-    <guid isPermaLink="true">https://github.com/honojs/hono/releases/tag/v5.0.0</guid>
-    <description><![CDATA[Hono v5.0.0 is now available! Smaller, and the first agent-first Hono.
-
-This is a major release. Hono gets smaller. The package is about half the size: `hono` is ESM only, the runtime adapters move to their own packages, and deprecated APIs are removed. It also adds a new way to write handlers and Signals for Hono JSX. And with Hono CLI 1.0, the new starter templates and the Hono skills, Hono is agent-first.
-
-1. ESM only
-2. Runtime adapters in `@hono/*` packages
-3. `hono/handler` and `defineHandler`
-4. Signals for Hono JSX
-5. Agent-first
-
-There are breaking changes. Please read the Migration Guide before you upgrade.
-
-## About half the size
-
-The `hono` package is about half the size of v4.
-
-<img width="1800" height="900" alt="size" src="" />
-
-| | v4.13.23 | v5.0.0 | |
-| -------------- | -------- | ------- | -------- |
-| Install size | 1.32 MB | 0.71 MB | **-46%** |
-| Files | 577 | 318 | -45% |
-| Tarball | 251 KB | 172 KB | -32% |
-
-This is because the CommonJS bu
-
-... (truncated)]]></description>
-    <pubDate>Tue, 08 Dec 2026 02:22:51 GMT</pubDate>
-  </item>
-  <item>
     <title>[open-webui/open-webui] v0.14.0</title>
     <link>https://github.com/open-webui/open-webui/releases/tag/v0.14.0</link>
     <guid isPermaLink="true">https://github.com/open-webui/open-webui/releases/tag/v0.14.0</guid>
@@ -881,61 +943,11 @@ This is because the CommonJS bu
     <pubDate>Mon, 07 Dec 2026 23:23:39 GMT</pubDate>
   </item>
   <item>
-    <title>[typescript-eslint/typescript-eslint] v8.75.0</title>
-    <link>https://github.com/typescript-eslint/typescript-eslint/releases/tag/v8.75.0</link>
-    <guid isPermaLink="true">https://github.com/typescript-eslint/typescript-eslint/releases/tag/v8.75.0</guid>
-    <description><![CDATA[## 8.75.0 (2026-12-07)
-
-### 🚀 Features
-
-- **eslint-plugin:** [no-unused-vars] suggest removing unused type aliases and interfaces (#13205)
-
-### 🩹 Fixes
-
-- **rule-tester:** preserve explicit skip when dependencyConstraints are present (#13273)
-- **typescript-estree:** match TypeScript's file name lowercasing (#13198)
-
-### ❤️ Thank You
-
-- Dip Pansuriya @DipPansuriya
-- Emir Turhan @suspect-otw
-- Evyatar Daud @StyleShit
-- YosefHayim @YosefHayim
-
-See GitHub Releases for more information.
-
-You can read about our versioning strategy and releases on our website.]]></description>
-    <pubDate>Mon, 07 Dec 2026 17:04:03 GMT</pubDate>
-  </item>
-  <item>
     <title>[uptrace/uptrace] v2.2.0</title>
     <link>https://github.com/uptrace/uptrace/releases/tag/v2.2.0</link>
     <guid isPermaLink="true">https://github.com/uptrace/uptrace/releases/tag/v2.2.0</guid>
     <description><![CDATA[CHANGELOG]]></description>
     <pubDate>Mon, 07 Dec 2026 13:23:24 GMT</pubDate>
-  </item>
-  <item>
-    <title>[oxc-project/oxc] oxlint v1.97.0 (oxlint_v1.97.0)</title>
-    <link>https://github.com/oxc-project/oxc/releases/tag/oxlint_v1.97.0</link>
-    <guid isPermaLink="true">https://github.com/oxc-project/oxc/releases/tag/oxlint_v1.97.0</guid>
-    <description><![CDATA[### 🚀 Features
-
-- ee6af97 parser: Support attributes on ambient modules (#26247) (Cameron)
-- f2bbaf0 linter/jsdoc/require-hyphen-before-param-description: Enforce hyphens before descriptions (#30284) (Jonghyeon Ko)
-- 97ca2c8 linter/jsdoc/no-bad-blocks: Report incorrect JSDoc comment openers (#30287) (Jonghyeon Ko)
-- 18a2ee2 linter/jsdoc/require-asterisk-prefix: Enforce JSDoc asterisk prefixes (#30288) (Jonghyeon Ko)
-- b872ffa napi: Expose structured diagnostic codes (#30564) (Boshen)
-
-### 🐛 Bug Fixes
-
-- 41fd3b0 linter/jsdoc/require-returns: Report documented overloads and treat Promise<void> as valueless (#30848) (oxc-captain[bot])
-- a9b7122 linter/jsdoc/require-param: Check rest params, TS parameter properties, and continuation-line tag names (#30849) (oxc-captain[bot])
-- 9116f9d oxlint: Skip non-regular files when collecting lint paths (#30855) (oxc-captain[bot])
-- 403df19 linter/jsdoc/empty-tags: Allow JSDoc-block final asterisks (#30844) (oxc-captain[bot])
-- 2fec1a2
-
-... (truncated)]]></description>
-    <pubDate>Mon, 07 Dec 2026 10:40:43 GMT</pubDate>
   </item>
   <item>
     <title>[TanStack/router] Release 2026-12-05 18:58 (release-2026-12-05-1858)</title>
@@ -1066,36 +1078,6 @@ We have updated the preference for what data is included, and the order in which
 
 We invite you to try the `mongodb` library immediately, and report any issues to the NODE project.]]></description>
     <pubDate>Thu, 03 Dec 2026 22:35:55 GMT</pubDate>
-  </item>
-  <item>
-    <title>[coreos/go-oidc] v3.22.0</title>
-    <link>https://github.com/coreos/go-oidc/releases/tag/v3.22.0</link>
-    <guid isPermaLink="true">https://github.com/coreos/go-oidc/releases/tag/v3.22.0</guid>
-    <description><![CDATA[## What's Changed
-* Support ML-DSA signing algorithms by @Hayden-IO in 
-* oidc: update various CI checks by @ericchiang in 
-
-## New Contributors
-* @Hayden-IO made their first contribution in 
-
-**Full Changelog**:]]></description>
-    <pubDate>Thu, 03 Dec 2026 17:44:17 GMT</pubDate>
-  </item>
-  <item>
-    <title>[vercel-labs/scriptc] v0.5.0</title>
-    <link>https://github.com/vercel-labs/scriptc/releases/tag/v0.5.0</link>
-    <guid isPermaLink="true">https://github.com/vercel-labs/scriptc/releases/tag/v0.5.0</guid>
-    <description><![CDATA[## 0.5.0
-
-### Highlights
-
-- **Strict mode:** `--strict` fails the build on every untyped or `any` value and dynamic-tier fallback anywhere, every conversion that copies, every SC61xx performance hint and every Node island, with an explicit per-line `// scriptc-allow <code>` escape.
-- **Node.js parity:** the global `WebSocket` client, `CompressionStream`/`DecompressionStream`, `Intl.ListFormat`, `fs.Utf8Stream` and `fs.openAsBlob`, the crypto DH and X448 key surfaces with ML-KEM encapsulation, TLS session tickets and certificate revocation lists, async-iterable HTTP and HTTP/2 streams with ALTSVC and ORIGIN frames, `module.stripTypeScriptTypes`, and Node islands on Windows x64.
-- **TypeScript:** legacy class, method, property and parameter decorators lower, generic function values instantiated with the enclosing type parameters compile, and mapped sources compile under `--strict`.
-- **Faster builds:** cold release builds compile faster in the LLVM backend, unchanged compile partitions s
-
-... (truncated)]]></description>
-    <pubDate>Thu, 03 Dec 2026 16:31:25 GMT</pubDate>
   </item>
 </channel>
 </rss>
