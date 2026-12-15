@@ -5,51 +5,212 @@
   <link>https://github.rkunihiro.dev/</link>
   <description>Recent releases from repositories starred by rkunihiro</description>
   <language>ja</language>
-  <lastBuildDate>Mon, 14 Dec 2026 22:01:46 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 15 Dec 2026 22:01:32 GMT</lastBuildDate>
   <atom:link href="https://github.rkunihiro.dev/feed/github-stars-release.xml" rel="self" type="application/rss+xml" />
   <item>
-    <title>[aws/aws-sdk-go-v2] Release (2026-12-14) (release-2026-12-14)</title>
-    <link>https://github.com/aws/aws-sdk-go-v2/releases/tag/release-2026-12-14</link>
-    <guid isPermaLink="true">https://github.com/aws/aws-sdk-go-v2/releases/tag/release-2026-12-14</guid>
+    <title>[Seldaek/monolog] 3.14.0</title>
+    <link>https://github.com/Seldaek/monolog/releases/tag/3.14.0</link>
+    <guid isPermaLink="true">https://github.com/Seldaek/monolog/releases/tag/3.14.0</guid>
+    <description><![CDATA[* Security: Fixed `DeduplicationHandler`'s default store in the shared temp dir being shared and writable across users of a host: its name now includes the user id, it is skipped (records pass through) when it is a symlink or owned by another user, and planted future-dated entries no longer suppress records (#2109)
+ * Security: Fixed `MailHandler` choosing between text/html and text/plain from the first byte of the formatted body, which let a log message starting with `<` turn a plain-text mail into HTML, the content type now comes from the formatter (#2105)
+ * Added `useRfc5424Level` to `NormalizerFormatter`-based formatters (JSON, line, Logstash, scalar) and `FluentdFormatter` to write RFC 5424 severities (0-7) instead of Monolog's internal level values, plus `Level::fromRFC5424Level` (#2080)
+ * Added IPv6 address support to `SyslogUdpHandler` (#2125)
+ * Added support for elasticsearch/elasticsearch and ruflin/elastica 9 (#2129)
+ * Added `LineFormatter::getFormat` (#2105)
+ * Ad
+
+... (truncated)]]></description>
+    <pubDate>Tue, 15 Dec 2026 21:56:49 GMT</pubDate>
+  </item>
+  <item>
+    <title>[vercel-labs/scriptc] v0.6.0</title>
+    <link>https://github.com/vercel-labs/scriptc/releases/tag/v0.6.0</link>
+    <guid isPermaLink="true">https://github.com/vercel-labs/scriptc/releases/tag/v0.6.0</guid>
+    <description><![CDATA[## 0.6.0
+
+### Highlights
+
+- **Node.js parity:** the global `URLPattern` class, `process.listeners`, `process.listenerCount` and `process.removeAllListeners`, `postMessage` transfer lists, `child_process` diagnostics channel events, `TextEncoder.encodeInto`, `String.prototype.isWellFormed` and `toWellFormed`, and a Unix socket path up to the full `sun_path` length.
+- **TypeScript:** the DOM input event parameter types compile, a generic class's constructor parameters instantiate for each specialization, and an enum declared in a companion declaration file is read from its module.
+- **Runtime speed:** a regular expression over a one-byte subject compiles into a small program, element-wise typed-array updates run as vector loops, and the main heap uses huge pages from 8 MiB.
+- **Build speed:** a program lowers in sharded units that merge in order, repeated compile analyses are computed once per program, and generated code stays off thread-local storage unless a worker can start.
+
+### Feat
+
+... (truncated)]]></description>
+    <pubDate>Tue, 15 Dec 2026 21:34:07 GMT</pubDate>
+  </item>
+  <item>
+    <title>[aws/aws-sdk-go-v2] Release (2026-12-15) (release-2026-12-15)</title>
+    <link>https://github.com/aws/aws-sdk-go-v2/releases/tag/release-2026-12-15</link>
+    <guid isPermaLink="true">https://github.com/aws/aws-sdk-go-v2/releases/tag/release-2026-12-15</guid>
     <description><![CDATA[## General Highlights
-* **Feature**: Add new cred caching refresh/invalidate behavior for in scope credential providers
-* **Dependency Update**: Update to smithy-go v1.30.0.
-* **Dependency Update**: Update to smithy-go v1.30.1.
+* **Dependency Update**: Update to smithy-go v1.31.0.
 * **Dependency Update**: Updated to the latest SDK module versions
 
 ## Module Highlights
-* `github.com/aws/aws-sdk-go-v2`: v1.50.0
- * **Bug Fix**: Use the request ID from an XML error response body, when the response has no request ID header, for services using schema serde with the restXml, awsQuery or ec2Query protocols.
-* `github.com/aws/aws-sdk-go-v2/service/cloudfront`: [v1.80.0](service/cloudfront/CHANGELOG.md#v1800-2026-12-14)
- * **Feature**: Enable schema-based (de)serialization for this service.
-* `github.com/aws/aws-sdk-go-v2/service/continuum`: [v1.3.0](service/continuum/CHANGELOG.md#v130-2026-12-14)
- * **Feature**: Adds support for Continuum for penetration testing in the Continuum SDK
-* `github.com/aws/aws-sdk-go-v2/service/costexplorer`: [v1.78.0](
+* `github.com/aws/aws-sdk-go-v2`: v1.51.0
+ * **Feature**: Deprecate the `aws/protocol/ec2query`, `aws/protocol/xml`, `aws/protocol/restjson`, `aws/protocol/eventstream` and `aws/protocol/eventstream/eventstreamapi` packages and the S3 XML error helpers in `service/internal/s3shared`. Generated clients no longer use them.
+ * **Bug Fix**: Remove the S3 Express session token, SSE-C customer key, and SSO bearer token headers, in addition to X-Amz-Security-Token, when a 307 or 308 redirect leaves the original host, and keep them removed on later redirects in the chain.
+ * **Bug Fix**: Serialize the `ttl` in the `amz-sdk-request` header as UTC. Previously it was formatted in the context deadline's location (typically local time) while carrying a `Z` suffix.
+* `github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream`: [v1.8.0](aws/p
 
 ... (truncated)]]></description>
-    <pubDate>Mon, 14 Dec 2026 19:51:37 GMT</pubDate>
+    <pubDate>Tue, 15 Dec 2026 20:22:14 GMT</pubDate>
   </item>
   <item>
-    <title>[aws/aws-sdk-js-v3] v3.1190.0</title>
-    <link>https://github.com/aws/aws-sdk-js-v3/releases/tag/v3.1190.0</link>
-    <guid isPermaLink="true">https://github.com/aws/aws-sdk-js-v3/releases/tag/v3.1190.0</guid>
-    <description><![CDATA[#### 3.1190.0(2026-12-14)
-
-##### Documentation Changes
-
-* **client-cost-explorer:** Adds the SERVICE dimension and product attributes to Cost Category rules, for categorizing costs by service name and by Amazon Bedrock model, provider, inference type, and feature. (e7083c35)
-* **client-dsql:** Update the documentation of the point-in-time recover feature. (4162b232)
-* **client-s3:** Update the GetPart API reference, that objects in Archive Access tier or Deep Archive Access tier of the Intelligent Tiering storage class specifically are not supported. (9f0f3a9b)
+    <title>[aws/aws-sdk-js-v3] v3.1191.0</title>
+    <link>https://github.com/aws/aws-sdk-js-v3/releases/tag/v3.1191.0</link>
+    <guid isPermaLink="true">https://github.com/aws/aws-sdk-js-v3/releases/tag/v3.1191.0</guid>
+    <description><![CDATA[#### 3.1191.0(2026-12-15)
 
 ##### New Features
 
-* **clients:** update client endpoints as of 2026-12-14 (6c6da405)
-* **client-license-manager-linux-subscriptions:** Documentation update release for AWS service (566ff0d8)
-* **client-network-firewall:** Adds support for Logical Operators in Container Associations. Customer can now combine conditions with AND, OR and NOT to build more precise filters and rules. (d2fc6b10)
-* **client-route-53:** Add paginator
+* **clients:** update client endpoints as of 2026-12-15 (f372091a)
+* **client-coda-access:** Introducing AWS IAM CODA Access, which gives service providers scoped, short-term access to the customer accounts delegated to them, with CloudTrail audit visibility. (44aeaeaa)
+* **client-marketplace-catalog:** This release enhances the ListEntities API to support EntityId, Name, ReleaseDate, AvailabilityEndDate, BuyerAccounts, State, LastModifiedDate, TargetAgreementId, TargetAgreementIntent, AcceptanceStrategy filters for the Principal Offer entity type. (a2ae18c7)
+* **client-devops-agent:** Adds notification policies. Set notificationPolicy on AssociateService or UpdateAssociation to turn off an integration's notifications or filter them by priority, triage outcome and source. (fcbcc4c4)
+* **client-appstream:** Adds WNO (Workspace Network Optimizer) Stack Level Setting to Workspaces Applications (75e324e1)
+* **client-sagemaker:** Adds EventBrid
 
 ... (truncated)]]></description>
-    <pubDate>Mon, 14 Dec 2026 19:48:18 GMT</pubDate>
+    <pubDate>Tue, 15 Dec 2026 19:43:43 GMT</pubDate>
+  </item>
+  <item>
+    <title>[floci-io/floci-gcp] 0.15.0</title>
+    <link>https://github.com/floci-io/floci-gcp/releases/tag/0.15.0</link>
+    <guid isPermaLink="true">https://github.com/floci-io/floci-gcp/releases/tag/0.15.0</guid>
+    <description><![CDATA[# 0.15.0 (2026-12-15)
+
+
+### Bug Fixes
+
+* **bigquery:** expand a SELECT AS STRUCT subquery with .* like BigQuery (#834) (25de9ea), closes #569
+* **bigquery:** filter HAVING on a subscript of an aggregate like BigQuery (#833) (dd26ac6), closes #568
+* **bigquery:** give a later set operation branch over a derived table or nested sort the first branch's names like BigQuery (#864) (d637f2e)
+* **bigquery:** match a typed ARRAY<STRUCT> literal's elements by position like BigQuery (#841) (357f788), closes #733 #826
+* **bigquery:** name a declared _field_N after a repeated field like BigQuery (#863) (171fa1b)
+* **bigquery:** name a missing field under an outer typed STRUCT constructor in ORDER BY like BigQuery (#813) (59e5a00)
+* **bigquery:** name a nested declared STRUCT's repeated field _field_N like BigQuery (#838) (2f103a8), closes #831
+* **bigquery:** name a nested STRUCT's missing field in ORDER BY like BigQuery (#774) (1f02d91), closes #731
+* **bigquery:** name a repeated STRUCT construc
+
+... (truncated)]]></description>
+    <pubDate>Tue, 15 Dec 2026 13:24:25 GMT</pubDate>
+  </item>
+  <item>
+    <title>[uxfront-com/styleframe] @styleframe/scanner@3.3.0</title>
+    <link>https://github.com/uxfront-com/styleframe/releases/tag/%40styleframe/scanner%403.3.0</link>
+    <guid isPermaLink="true">https://github.com/uxfront-com/styleframe/releases/tag/%40styleframe/scanner%403.3.0</guid>
+    <description><![CDATA[### Minor Changes
+
+- #470 `46bab7a` Thanks @alexgrozav! - Add custom property utilities to the scanner. A class like `_--content-width:[40rem]` now sets `--content-width: 40rem`, with modifiers and `[@token]` values too, and `UTILITY_CLASS_PATTERN` and `createDynamicUtilities` pick it up with no config. `classNameToCssSelector` now escapes every printable ASCII character other than letters, digits, `-` and `_`, so a class like `_width:[@size.lg]` gets a valid selector. Every selector that was valid before stays the same. The `[@token]` form needs the `@styleframe/core` from the same release.]]></description>
+    <pubDate>Tue, 15 Dec 2026 09:04:30 GMT</pubDate>
+  </item>
+  <item>
+    <title>[nestjs/nest] v12.7.0</title>
+    <link>https://github.com/nestjs/nest/releases/tag/v12.7.0</link>
+    <guid isPermaLink="true">https://github.com/nestjs/nest/releases/tag/v12.7.0</guid>
+    <description><![CDATA[## v12.7.0 (2026-12-15)
+
+#### Notable changes
+
+**New options**
+* MQTT and Redis: `maxMessageSize` (16 MiB by default; in characters for Redis) for incoming messages and replies. The server logs and skips a larger message, and a request whose reply is larger fails only when it times out – 0c32774dd2
+* Custom HTTP adapters can implement `hasRouteConstraints(handler)`, so that duplicate routes told apart by `@RouteConstraints` are both registered under a route conflict policy. `FastifyAdapter` does – 9b234f7b2f
+
+**New defaults and behaviour changes**
+* Upload field names nest at most 5 levels deep by default (`a[b][c]` has 2), on every adapter. The limit was 32; `limits.fieldNestingDepth` raises it – 534f6a4de7
+* Upload interceptors on Express and Node answer a file whose name holds a NUL character with a 400, before the file filter and the storage engine run – d54e570fc6
+* `ParseFilePipe` gives its validators the files of `FileFieldsInterceptor` one at a time instead of the whole object.
+
+... (truncated)]]></description>
+    <pubDate>Tue, 15 Dec 2026 09:03:07 GMT</pubDate>
+  </item>
+  <item>
+    <title>[microsoft/apm] v0.41.0</title>
+    <link>https://github.com/microsoft/apm/releases/tag/v0.41.0</link>
+    <guid isPermaLink="true">https://github.com/microsoft/apm/releases/tag/v0.41.0</guid>
+    <description><![CDATA[<!-- Release notes generated using configuration in .github/release.yml at v0.41.0 -->
+
+## What's Changed
+### 🔧 Other Changes
+* apm 0.41 train 1 by @danielmeppiel in 
+* test(perf): restore the dropped journeys in place so their count rows stop flipping by @danielmeppiel in 
+* feat(json): shape snapshots and schema_version for every JSON output (#6310) by @danielmeppiel in 
+* fix(cache): verify long Windows checkout paths and report unreadable files by @danielmeppiel in 
+* fix(audit): distinguish policy warnings from clean passes in CI JSON by @danielmeppiel in 
+* audit: evaluate fail-closed policy checks before fail-fast exits by @danielmeppiel in 
+* ci(real-harness): authenticate Copilot with the run's GITHUB_TOKEN by @danielmeppiel in 
+* fix(archive): say when a kept staging folder may be deleted by @danielmeppiel in 
+* ci: scope code scanning to shipped code by @danielmeppiel in 
+* apm 0.41 train 2 by @danielmeppiel in 
+* test(perf): AA_JITTER wording names hashed_bytes and the cro
+
+... (truncated)]]></description>
+    <pubDate>Tue, 15 Dec 2026 08:20:40 GMT</pubDate>
+  </item>
+  <item>
+    <title>[floci-io/floci] 2.7.0</title>
+    <link>https://github.com/floci-io/floci/releases/tag/2.7.0</link>
+    <guid isPermaLink="true">https://github.com/floci-io/floci/releases/tag/2.7.0</guid>
+    <description><![CDATA[# 2.7.0 (2026-12-15)
+
+### Features
+
+* **account:** implement SendPhoneNumberVerification and VerifyPhoneNumber (#10315) (4948083)
+* **apigateway:** evaluate REST API resource policies on execute-api calls (#10782) (196e1b2)
+* **appconfig:** persist and filter hosted configuration version labels (#10860) (22f47e1)
+* **athena:** add to_iso8601 and with_timezone (#10055) (295cce5)
+* **athena:** run on floci-duck 1.1.0 and name each statement's type (#11161) (49a26a4)
+* **athena:** serve the REST-JSON protocol beside JSON 1.1 (#10499) (b5787d3)
+* **bedrock-runtime:** add a cli backend that answers Converse with a local command (#10593) (6ab00fb)
+* **bedrock-runtime:** answer InvokeModel with the cli backend (#10763) (4273b44)
+* **bedrock-runtime:** answer InvokeModelWithResponseStream with the cli backend (#10948) (ceff642)
+* **bedrock-runtime:** pass an application inference profile's models to the cli command (#11149) (8dc17b7), closes #11053
+* **bedrock-runtime:** send retry headers whe
+
+... (truncated)]]></description>
+    <pubDate>Tue, 15 Dec 2026 06:48:25 GMT</pubDate>
+  </item>
+  <item>
+    <title>[Comfy-Org/ComfyUI] v0.49.0</title>
+    <link>https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.0</link>
+    <guid isPermaLink="true">https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.0</guid>
+    <description><![CDATA[## Highlights
+* ACE Music V1 Flash
+* Seemless Tiling nodes that work on many modern models to generate seemless textures. Use the "Seemless Tiling" and "Seemless Tiling (VAE)" nodes. Supported model families: Flux, Ideogram, Krea, MOSS, Qwen Image, Z image, Minimax Image.
+* Spark attention now works on GPUs as old as the 20 and 16 series. If you don't know what spark attention is try the "Model Sparse Attention" node in your favourite video workflow and enjoy the speed boost at the cost of some quality.
+* Various fixes, improvements and optimizations.
+
+## What's Changed
+* Update workflow templates to v0.11.131 by @comfyui-wiki in 
+* Make SaveLoRA report its saved file and fix its file numbering by @guill in 
+* Temporary workaround for turing GPUs crashing in ideogram. by @comfyanonymous in 
+* Fix lint issue. by @comfyanonymous in 
+* Bump comfyui-frontend-package to 1.61.17 by @comfy-pr-bot in 
+* [Partner Nodes] feat(BFL): add FLUX 3.1 Video nodes by @bigcat88 in 
+* [Partne
+
+... (truncated)]]></description>
+    <pubDate>Tue, 15 Dec 2026 01:20:26 GMT</pubDate>
+  </item>
+  <item>
+    <title>[bluesky-social/atproto] @atproto/dev-env@0.9.0</title>
+    <link>https://github.com/bluesky-social/atproto/releases/tag/%40atproto/dev-env%400.9.0</link>
+    <guid isPermaLink="true">https://github.com/bluesky-social/atproto/releases/tag/%40atproto/dev-env%400.9.0</guid>
+    <description><![CDATA[### Minor Changes
+
+- #6161 `545fb4d` Thanks @matthieusieben! - Services listen on a port the OS picks, or take over a socket bound before they are configured (`ReservedPort`), rather than on port numbers picked ahead of time, which another process could bind first. `TestBsky` indexes a PDS's repos once `subscribeRepos` is called, rather than subscribing to `repoProvider` from its config, and `BskyConfig` drops `repoProvider` and `pdsPort`.
+
+### Patch Changes
+
+- #6170 `c2aca27` Thanks @matthieusieben! - `TestNetwork` creates the DIDs of the ozone and lexicon-authority accounts on the PLC, rather than on a third-party PDS that it started to host them until they migrated to its PDS. The PDSes of `TestNetworkNoAppView` are configured with the lexicon authority's DID from the start.
+- Updated dependencies [`280ff3a`, `7cbe6ac`, `0679eda`, `545fb4d`, `6cac99b`, `0d3ed47`, `14ffd74`, `ce1adfc`, `0679eda`]:
+ - @atproto/bsky@0.5.38
+ - @atproto/ozone@0.16.17
+ - @atproto/pds@0.7.1]]></description>
+    <pubDate>Mon, 14 Dec 2026 23:37:04 GMT</pubDate>
   </item>
   <item>
     <title>[googleapis/google-cloud-go] notebooks: v1.21.0 (notebooks/v1.21.0)</title>
@@ -158,23 +319,13 @@
     <title>[vercel-labs/skills] v1.11.0</title>
     <link>https://github.com/vercel-labs/skills/releases/tag/v1.11.0</link>
     <guid isPermaLink="true">https://github.com/vercel-labs/skills/releases/tag/v1.11.0</guid>
-    <description><![CDATA[## Changelog
+    <description><![CDATA[## Highlights
 
-- test(gitignore): force core.ignorecase=false in git check-ignore parity test (#3099)
-- fix(gitignore): read bracket expressions the way git does (#3087)
-- fix(list): honor agent filters for shared skill directories (#3082)
-- fix(api): keep the GitHub rate-limit tip out of stdout (#3076)
-- docs(remove): fix the multi-agent removal example (#3071)
-- fix(remove): honor the telemetry opt-out before looking up repo visibility (#3064)
-- fix(git): mention missing repositories in clone access errors (#3055)
-- fix(update): exit 1 when a global source cannot be fetched (#3047)
-- fix(sync): stop reconciliation on invalid root package manifests (#3041)
-- fix(config): honor --no-config for explicit config files (#3040)
-- test: prune redundant tests via mutation kill matrix (#3032)
-- chore(deps): upgrade dependencies (#3031)
-- refactor(agents): make definitions lazy and src/ agent-agnostic (#3029)
-- fix(audit): warn when GitHub cannot confirm a repo is public (#3027)
-- fix(security):
+- **Layered YAML configuration & `skills config`** (#2980, #3040): Configure defaults globally (`~/.config/skills/config.yaml`) or per project (`./skills.config.yaml`) with `skills config`, a bundled JSON Schema, and a `loadConfig` API.
+- **Automatic `.gitignore` management** (#2944, #3087): `skills sync` automatically keeps vendored skills ignored in a managed `.gitignore` block, and `skills add --gitignore` supports ignoring added project skills.
+- **Skill exclusions** (#2892): Skip unwanted skills by name or glob via `skills add --exclude` or `exclude` in config / API.
+- **Performance & startup** (#3010, #3012, #3029, #1390, #626): ~2.3x faster CLI startup (91% smaller initial entry chunk), up to 11x faster multi-agent installs, up to 5.7x faster listing, and up to 10x faster no-op `skills update` checks.
+- **Security & zero transitive runtime deps** (#2965, #3031, #3025, #3001, #2992): Upgraded `tar` to v8 (resolving 20 security advisories and eliminating all transit
 
 ... (truncated)]]></description>
     <pubDate>Mon, 14 Dec 2026 05:32:03 GMT</pubDate>
@@ -366,15 +517,6 @@ This release also adds full-duplex request bodies in `fetch` and `Ant.serve`, We
     <pubDate>Fri, 11 Dec 2026 19:36:35 GMT</pubDate>
   </item>
   <item>
-    <title>[bluesky-social/atproto] @atproto/xrpc@0.9.0</title>
-    <link>https://github.com/bluesky-social/atproto/releases/tag/%40atproto/xrpc%400.9.0</link>
-    <guid isPermaLink="true">https://github.com/bluesky-social/atproto/releases/tag/%40atproto/xrpc%400.9.0</guid>
-    <description><![CDATA[### Minor Changes
-
-- #5593 `7896473` Thanks @devinivy! - Breaking (types): `fetchHandler` only accepts a path (`` `/${string}` ``), not an absolute URL. This applies to the `FetchHandler` and `FetchHandlerObject` types (and so `SessionManager` and `Agent#fetchHandler`), and to `CredentialSession#fetchHandler`, `PasswordSession#fetchHandler` and `OAuthSession#fetchHandler`. Credentials added by a session are meant for its service only: use `fetch` for requests to other origins.]]></description>
-    <pubDate>Fri, 11 Dec 2026 18:36:46 GMT</pubDate>
-  </item>
-  <item>
     <title>[iii-hq/iii] iii 0.28.0 (iii/v0.28.0)</title>
     <link>https://github.com/iii-hq/iii/releases/tag/iii/v0.28.0</link>
     <guid isPermaLink="true">https://github.com/iii-hq/iii/releases/tag/iii/v0.28.0</guid>
@@ -448,29 +590,6 @@ Please see our November blog post for more details <>.
 
 ... (truncated)]]></description>
     <pubDate>Fri, 11 Dec 2026 09:38:23 GMT</pubDate>
-  </item>
-  <item>
-    <title>[openai/codex] 0.177.0 (rust-v0.177.0)</title>
-    <link>https://github.com/openai/codex/releases/tag/rust-v0.177.0</link>
-    <guid isPermaLink="true">https://github.com/openai/codex/releases/tag/rust-v0.177.0</guid>
-    <description><![CDATA[## New Features
-
-- Search installed ChatGPT plugins with `/plugins` in Cloud and mention them using autocomplete. (#66558, #66567, #66589)
-- Switch between conversations, side chats, and Command Center tasks while preserving live output and editor state. (#66555, #66565, #66586, #66599)
-- Use numeric counts such as `3w` and `2dd` in Vim mode, alongside new `P`, `X`, and `S` bindings. (#66562, #66588)
-- View automation review cards and task statuses in Dot conversations. (#66536)
-- Export OpenTelemetry signals through your managed gateway using existing credentials. (#66513)
-
-## Bug Fixes
-
-- Ensure steering messages sent during automatic compaction reach the next model request. (#66531)
-- Preserve plugin mentions when recalling, editing, and resubmitting prompts. (#66559)
-- Allow five minutes for loading project instructions, preventing premature timeouts on slow environments. (#66604)
-- Prevent hook-controlled shell and patch arguments from leaking into model metadata. (#66517)
-- Prese
-
-... (truncated)]]></description>
-    <pubDate>Fri, 11 Dec 2026 00:32:06 GMT</pubDate>
   </item>
   <item>
     <title>[mongodb/mongo-go-driver] MongoDB Go Driver 2.11.0 (v2.11.0)</title>
@@ -679,35 +798,6 @@ PowerShell 5.1 support is deprecated. The next minor release will require PowerS
     <pubDate>Wed, 09 Dec 2026 21:10:09 GMT</pubDate>
   </item>
   <item>
-    <title>[Comfy-Org/ComfyUI] v0.48.0</title>
-    <link>https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.0</link>
-    <guid isPermaLink="true">https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.0</guid>
-    <description><![CDATA[## Highlights
-
-* Ideogram 4.6
-* Spark attention on both Nvidia and AMD: use the "Model Sparse Attention" node.
-* Fast PAN2
-* 38 layers yue 2 finetune
-* Direct3D-V3
-* Many frontend node graph UX improvements.
-
-## What's Changed
-
-* background_removal: match BiRefNet's training normalization and resolution by @maromri in 
-* [Partner Nodes] feat(Viggle): add Video Remix nodes by @bigcat88 in 
-* [Partner Nodes] chore(Tripo): update price badges by @bigcat88 in 
-* [Partner Nodes] feat(Bria): add Bria Upscale Exact node by @bigcat88 in 
-* [Partner Nodes] feat(VEED): add Fabric H3 node by @bigcat88 in 
-* [Partner Nodes] chore(HeyGen): update HeyGen Video price badges by @bigcat88 in 
-* Warn when the served frontend is too old for the agent panel by @christian-byrne in 
-* [Partner Nodes] feat(ByteDance): add Talking Avatar node with OmniHuman 2.0 by @bigcat88 in 
-* fix(assets): an EXR with no frame skips its upload preview by @synap5e in 
-* chore: bump comfyui-workflow-templ
-
-... (truncated)]]></description>
-    <pubDate>Wed, 09 Dec 2026 20:37:32 GMT</pubDate>
-  </item>
-  <item>
     <title>[sindresorhus/got] v16.3.0</title>
     <link>https://github.com/sindresorhus/got/releases/tag/v16.3.0</link>
     <guid isPermaLink="true">https://github.com/sindresorhus/got/releases/tag/v16.3.0</guid>
@@ -890,23 +980,6 @@ yutaro1985 さんからは再現の手順と直し方の案をそえて、diff �
     <pubDate>Tue, 08 Dec 2026 08:55:26 GMT</pubDate>
   </item>
   <item>
-    <title>[microsoft/apm] v0.40.0</title>
-    <link>https://github.com/microsoft/apm/releases/tag/v0.40.0</link>
-    <guid isPermaLink="true">https://github.com/microsoft/apm/releases/tag/v0.40.0</guid>
-    <description><![CDATA[### Highlights
-
-- `apm list` is now an offline inventory of your agent config: every skill, agent, instruction, hook, plugin and MCP server on disk for each detected harness, at project and user scope, grouped by folder with package, pin and lock state; `-f json` gives a versioned document. (#5812, #5916)
-- New `pi` target for the Pi coding agent: skills in `.agents/skills/`, prompts in `.pi/prompts/`, instructions in `AGENTS.md` and MCP servers in `.pi/mcp.json` (user scope under `~/.pi/agent/` or `$PI_CODING_AGENT_DIR`); auto-detected and part of `--target all`. (closes #2908, #5771, #5785, #5906)
-- `apm install` is faster, most of all with many local plugins: fewer modules at start-up, one walk per package, copy-on-write clones, and reuse of verified local plugin copies and stored records for the `apm compile -g` hint. (#5839, #5840, #5841, #5842, #5843, #5849, #5852, #5858, #5866, #5870, #5876)
-
-### Breaking changes and upgrade notes
-
-- Bare `apm list` no longer prints `apm.yml` sc
-
-... (truncated)]]></description>
-    <pubDate>Tue, 08 Dec 2026 07:29:21 GMT</pubDate>
-  </item>
-  <item>
     <title>[aardappel/goose] Goose v2026.6 (v2026.6)</title>
     <link>https://github.com/aardappel/goose/releases/tag/v2026.6</link>
     <guid isPermaLink="true">https://github.com/aardappel/goose/releases/tag/v2026.6</guid>
@@ -948,136 +1021,6 @@ yutaro1985 さんからは再現の手順と直し方の案をそえて、diff �
     <guid isPermaLink="true">https://github.com/uptrace/uptrace/releases/tag/v2.2.0</guid>
     <description><![CDATA[CHANGELOG]]></description>
     <pubDate>Mon, 07 Dec 2026 13:23:24 GMT</pubDate>
-  </item>
-  <item>
-    <title>[TanStack/router] Release 2026-12-05 18:58 (release-2026-12-05-1858)</title>
-    <link>https://github.com/TanStack/router/releases/tag/release-2026-12-05-1858</link>
-    <guid isPermaLink="true">https://github.com/TanStack/router/releases/tag/release-2026-12-05-1858</guid>
-    <description><![CDATA[Release 2026-12-05 18:58
-
-## Changes
-
-### Features
-
-- react-router: add structuralSharing option to useRouteContext and clarify docs (#9081) (53169f5942) by @schiller-manuel
-- eslint-plugin-router: add type-aware prefer-structural-sharing rule (#9080) (69491384ce) by @schiller-manuel
-- eslint-plugin-router: add React-only no-unselected-router-state rule and React configs (#9077) (430068e494) by @schiller-manuel
-
-### Fix
-
-- react-router: guard React.use lookup with an `in` check (#9011) (75f1d84f17) by @hai-x
-- router-devtools: lay out the embedded panel in a fixed-height container (#9028) (982e626333) by @schiller-manuel
-
-### Refactor
-
-- router: remove the unimplemented preloadIntentProximity options (#9031) (7d3d3cac8c) by @schiller-manuel
-
-### Chore
-
-- upgrade @tanstack/vite-config to 0.7.1 (#9030) (a47dc36d03) by @schiller-manuel
-
-
-## Packages
-
-- @tanstack/eslint-plugin-router@1.163.0
-- @tanstack/react-router@1.171.0
-- @tanstack/react-router-devtools@1.167.5
-- @tanstack/react-start@
-
-... (truncated)]]></description>
-    <pubDate>Sat, 05 Dec 2026 18:59:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>[Aivis-Project/AivisSpeech] 1.3.0</title>
-    <link>https://github.com/Aivis-Project/AivisSpeech/releases/tag/1.3.0</link>
-    <guid isPermaLink="true">https://github.com/Aivis-Project/AivisSpeech/releases/tag/1.3.0</guid>
-    <description><![CDATA[## What's Changed
-* 🚀 **macOS 版を Apple の公証を受けた状態で配布するようになり、macOS Sequoia 以降でもセキュリティ設定を変更せずにそのまま起動できるように改善**
-* 🚀 **アップデート通知ダイヤログの「アップデート」ボタンから、新しいバージョンのインストーラーをダウンロードして起動できるように改善（Windows・macOS 版で、このバージョンの次のアップデートから利用できます）**
-* 🚀 **音声合成モデル管理画面にモデルの更新確認・アップデート・ロード/アンロード機能を追加**
-* 🚀 **ユーザー辞書のインポート・エクスポート機能を追加**
-* 🚀 **ユーザー辞書で複数のアクセント句を持つ単語の登録・変更に対応**
-* 🚀 **ユーザー辞書で対応する品詞の種類を拡充し、品詞タイプを選択できるように改善**
-* 🚀 **Engine: 日本語読み推定エンジンの性能を大幅に改善し、読み間違いミスを AivisSpeech Engine 1.2.0 との比較で約半分にまで削減（社内ベンチマークでの読み誤り率 (CER) を 1.25% から 0.64% に削減 / 公開ベンチマーク JKYB-Parakeet でのターゲット正解率で 99.90% を達成）**
-* 🚀 **Engine: 高性能な同形異音語推定エンジン「tsqyomi（ツクヨミ）」を搭載し、文脈によって読みが変わる単語（「人気（ニンキ／ヒトケ）」「国立（コクリツ／クニタチ）」「上手（ジョウズ／ウワテ／カミテ）」など）を、文脈に合わせて読み分けられるように改良**
-* 🚀 **Engine: 内蔵辞書を全面的に刷新し、固有名詞・新語・一般的な単語の読みとアクセントの推定精度を大幅に改善**
-* 🚀 **Engine: テキストの正規化処理を大幅に改善し、日付・時刻・数字の範囲・電話番号・郵便番号・住所・単位・記号・英単語などを含む文をより正しく読めるように改良**
-* ✨ キャッシュを削除して再生成するボタン、読み・アクセントをリセットするボタンを追加
-* ✨ テキスト欄のコンテキストメニューからテキスト欄を複製・削除できるように改善
-* ✨ 音声合成モデル管理画面の UI を大幅に改善（デフォルトモデルバッジ表示・デフ
-
-... (truncated)]]></description>
-    <pubDate>Sat, 05 Dec 2026 03:45:55 GMT</pubDate>
-  </item>
-  <item>
-    <title>[open-circle/valibot] v1.4.0 (i18n) (v1.4.0-i18n)</title>
-    <link>https://github.com/open-circle/valibot/releases/tag/v1.4.0-i18n</link>
-    <guid isPermaLink="true">https://github.com/open-circle/valibot/releases/tag/v1.4.0-i18n</guid>
-    <description><![CDATA[Many thanks to @MaxFreedomPollard, @MilindChatrabhuji, @yslpn and @aleksanderd for contributing to this release.
-
-- Add translations for `partialCheckAsync`, `rawCheckAsync` and `rawTransformAsync` actions (pull request #1645)
-- Add translations for `trimmed` and `nonTrimmed` actions (pull request #1761)
-- Change Valibot peer dependency and generated JSR imports to v1.6.0
-- Change `exports` of `package.json` to use a subpath pattern for each language to reduce its size and improve the module resolution time (pull request #1770)]]></description>
-    <pubDate>Fri, 04 Dec 2026 07:19:31 GMT</pubDate>
-  </item>
-  <item>
-    <title>[remix-run/remix] ui v0.15.0 (ui@0.15.0)</title>
-    <link>https://github.com/remix-run/remix/releases/tag/ui%400.15.0</link>
-    <guid isPermaLink="true">https://github.com/remix-run/remix/releases/tag/ui%400.15.0</guid>
-    <description><![CDATA[### Minor Changes
-
-- BREAKING CHANGE: Popovers, menus, selects, and comboboxes now render ordinary DOM elements instead of native top-layer popovers. Use the matching Portal component to escape clipping ancestors, and wrap each popup surface in its matching context component, as shown below. The context is required for inline rendering too. (#12170)
-
- Replace `:popover-open` styles with `[data-state="open"]`. Use `[data-open]` for styles that should remain during exit animations. Native `beforetoggle` and `toggle` events no longer fire.
-
- Place the surface context inside the Portal. Omit the Portal when the surface can remain inline.
-
- Popovers:
-
- ```diff
- import * as popover from '@remix-run/ui/popover'
-
- <popover.Context>
- <button mix={popover.anchor({ placement: 'bottom-start' })}>Open popover</button>
- - <div mix={popover.surface({ open, onHide })}>Content</div>
- + <popover.Portal>
- + <popover.SurfaceContext>
- + <div mix={popover.surface({ open, onHide })}>Content</div>
- + </popove
-
-... (truncated)]]></description>
-    <pubDate>Fri, 04 Dec 2026 02:27:40 GMT</pubDate>
-  </item>
-  <item>
-    <title>[mongodb/node-mongodb-native] v7.10.0</title>
-    <link>https://github.com/mongodb/node-mongodb-native/releases/tag/v7.10.0</link>
-    <guid isPermaLink="true">https://github.com/mongodb/node-mongodb-native/releases/tag/v7.10.0</guid>
-    <description><![CDATA[## 7.10.0 (2026-12-03)
-
-The MongoDB Node.js team is pleased to announce version 7.10.0 of the `mongodb` package!
-
-## Release Notes
-
-
-
-### AI agent identifier now in client handshake metadata
-The Node.js driver now includes additional runtime environment details, including AI agent information, when connecting to MongoDB. This provides better visibility into the applications and environments using the driver.
-
-### Metadata truncation order fixed
-We have updated the preference for what data is included, and the order in which it is inserted in handshake metadata between the driver and the server, when there is not enough room to fit everything.
-
-### Features
-
-* **NODE-7875:** environment variables in the handshake metadata (#5052) (1721c9a)
-## Documentation
-
-* Reference
-* API
-* Changelog
-
-We invite you to try the `mongodb` library immediately, and report any issues to the NODE project.]]></description>
-    <pubDate>Thu, 03 Dec 2026 22:35:55 GMT</pubDate>
   </item>
 </channel>
 </rss>
