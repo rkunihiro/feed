@@ -5,8 +5,230 @@
   <link>https://github.rkunihiro.dev/</link>
   <description>Recent releases from repositories starred by rkunihiro</description>
   <language>ja</language>
-  <lastBuildDate>Tue, 15 Dec 2026 22:01:32 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 22:01:23 GMT</lastBuildDate>
   <atom:link href="https://github.rkunihiro.dev/feed/github-stars-release.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>[googleapis/google-cloud-go] pubsub: v2.10.0 (pubsub/v2.10.0)</title>
+    <link>https://github.com/googleapis/google-cloud-go/releases/tag/pubsub/v2.10.0</link>
+    <guid isPermaLink="true">https://github.com/googleapis/google-cloud-go/releases/tag/pubsub/v2.10.0</guid>
+    <description><![CDATA[## 2.10.0 (2026-12-16)
+
+
+### Features
+
+* **all:** Bump gapic-generator-go to v0.67.1 (#21174) (1d5c1dd)]]></description>
+    <pubDate>Wed, 16 Dec 2026 21:58:02 GMT</pubDate>
+  </item>
+  <item>
+    <title>[cli/cli] GitHub CLI 2.108.0 (v2.108.0)</title>
+    <link>https://github.com/cli/cli/releases/tag/v2.108.0</link>
+    <guid isPermaLink="true">https://github.com/cli/cli/releases/tag/v2.108.0</guid>
+    <description><![CDATA[## Security
+
+Two security vulnerabilities have been identified and fixed in this release. Users are advised to update `gh` to version `v2.108.0` as soon as possible.
+
+`gh codespace cp` could treat a local source filename beginning with `-` as an `scp` option instead of a path.
+
+See for more information.
+
+A committed manifest in a script extension could redirect `gh extension upgrade` into a different installed extension.
+
+See for more information.
+
+## New logins use expiring credentials by default
+
+`gh auth login` now uses expiring credentials by default and refreshes them automatically. Use `--no-expiring` to prefer a non-expiring token, or set `expiring_credentials` to `disabled`. For more information, workarounds, and to give feedback if you opt-out, see the pinned issue.
+
+We recommend upgrading, logging out with `gh auth logout`, then logging back in with `gh auth login` to secure your workflows with expiring credentials. `gh auth logout` will safely revoke your never expiring toke
+
+... (truncated)]]></description>
+    <pubDate>Wed, 16 Dec 2026 21:45:37 GMT</pubDate>
+  </item>
+  <item>
+    <title>[remix-run/remix] ui v0.16.0 (ui@0.16.0)</title>
+    <link>https://github.com/remix-run/remix/releases/tag/ui%400.16.0</link>
+    <guid isPermaLink="true">https://github.com/remix-run/remix/releases/tag/ui%400.16.0</guid>
+    <description><![CDATA[### Minor Changes
+
+- `anchor` from `@remix-run/ui/anchor` now accepts `preferStablePlacement: true` to keep a floating surface on its resolved placement across updates while it still fits, flipping again only if that side overflows. This prevents resizing surfaces such as filtered suggestion lists from jumping back and forth across their anchor while open. Calling cleanup and running `anchor` again starts from the requested `placement`. (#12551)
+
+ `@remix-run/ui/combobox` enables `preferStablePlacement` by default so filtering an open list near the bottom of the viewport no longer flips it back below the input.
+
+ ```tsx
+ import { anchor } from '@remix-run/ui/anchor'
+
+ let cleanup = anchor(surface, input, {
+ placement: 'bottom-start',
+ preferStablePlacement: true,
+ })
+ ```
+
+- Added `@remix-run/ui/autocomplete` with providers and mixins for free-text inputs with popup suggestions and consumer-owned filtering. (#12524)
+
+ Use `autocomplete.Context` with `onQueryChange(query, signal)` for s
+
+... (truncated)]]></description>
+    <pubDate>Wed, 16 Dec 2026 20:03:37 GMT</pubDate>
+  </item>
+  <item>
+    <title>[aws/aws-sdk-js-v3] v3.1192.0</title>
+    <link>https://github.com/aws/aws-sdk-js-v3/releases/tag/v3.1192.0</link>
+    <guid isPermaLink="true">https://github.com/aws/aws-sdk-js-v3/releases/tag/v3.1192.0</guid>
+    <description><![CDATA[#### 3.1192.0(2026-12-16)
+
+##### Chores
+
+* use caret ranges for internal deps (#8482) (da5dec94)
+* **codegen:** sync for doc markdown conversion and protocol test fixes (#8483) (f461c4ef)
+
+##### New Features
+
+* **clients:** update client endpoints as of 2026-12-16 (e686712a)
+* **client-lambda:** AWS Lambda durable functions now supports stopping durable executions in bulk. The new StopDurableExecutionsByFunction API starts a background job that you can track with GetDurableExecutionJob and ListDurableExecutionJobs and cancel with CancelDurableExecutionJob. (3bd66ba7)
+* **client-codebuild:** Adding Lambda MicroVM as a new compute Option in AWS CodeBuild (adc978f2)
+* **client-ecs:** Managed Instances now lets you configure the volume type, IOPS, and throughput of the Amazon EBS data volume on each instance. Match storage performance to your containerized workloads, speeding up I-O-intensive apps while avoiding paying for performance you don't need. (1bdf80ce)
+* **client-ec2:** Amazon EC2
+
+... (truncated)]]></description>
+    <pubDate>Wed, 16 Dec 2026 19:43:28 GMT</pubDate>
+  </item>
+  <item>
+    <title>[aws/aws-sdk-go-v2] Release (2026-12-16) (release-2026-12-16)</title>
+    <link>https://github.com/aws/aws-sdk-go-v2/releases/tag/release-2026-12-16</link>
+    <guid isPermaLink="true">https://github.com/aws/aws-sdk-go-v2/releases/tag/release-2026-12-16</guid>
+    <description><![CDATA[## Module Highlights
+* `github.com/aws/aws-sdk-go-v2/service/acm`: [v1.56.0](service/acm/CHANGELOG.md#v1560-2026-12-16)
+ * **Feature**: AWS Certificate Manager now supports the Automatic Certificate Management Environment (ACME) protocol in the AWS China (Beijing) and AWS China (Ningxia) Regions.
+* `github.com/aws/aws-sdk-go-v2/service/bedrockagentcorecontrol`: [v1.90.0](service/bedrockagentcorecontrol/CHANGELOG.md#v1900-2026-12-16)
+ * **Feature**: You can now configure when AgentCore Identity refreshes access tokens for custom OAuth2 credential providers based on the configured refreshBeforeExpirySeconds value.
+* `github.com/aws/aws-sdk-go-v2/service/billing`: [v1.27.0](service/billing/CHANGELOG.md#v1270-2026-12-16)
+ * **Feature**: Adds ServiceQuotaExceededException to TagResource, returned when a resource has too many tags. Updates the ListBillingViewSegments documentation to list the supported billing view types.
+* `github.com/aws/aws-sdk-go-v2/service/cleanrooms`: [v1.64.0](service
+
+... (truncated)]]></description>
+    <pubDate>Wed, 16 Dec 2026 19:42:01 GMT</pubDate>
+  </item>
+  <item>
+    <title>[cloudflare/workers-sdk] wrangler@4.175.0</title>
+    <link>https://github.com/cloudflare/workers-sdk/releases/tag/wrangler%404.175.0</link>
+    <guid isPermaLink="true">https://github.com/cloudflare/workers-sdk/releases/tag/wrangler%404.175.0</guid>
+    <description><![CDATA[### Minor Changes
+
+- #17651 `9b19885` Thanks @irvinebroque! - Enable logs, sampled traces and Issues when autoconfig supplies the observability settings for a new Worker
+ 
+ Assets-only sites and existing Worker configurations keep their settings. Autoconfig also preserves settings written by frameworks. For example, Qwik’s adapter enables only logs.
+ 
+ When autoconfig enables tracing, setup explains in the terminal and in CI logs, including Workers Builds, that tracing samples 5% of requests on average. Sampling is not a spending cap; usage charges may apply.
+
+### Patch Changes
+
+- #17668 `bcb9edf` Thanks @edmundhung! - Fix Astro and Qwik setup in pnpm projects that have an `astro` or `qwik` script
+ 
+ Setup ran `pnpm astro add cloudflare`, and pnpm runs a `package.json` script with that name instead of the installed program. A project with a script such as `"astro": "astro dev"` therefore ran that script instead of adding the adapter. Setup now runs the installed `astro` and `qwik` prog
+
+... (truncated)]]></description>
+    <pubDate>Wed, 16 Dec 2026 18:38:56 GMT</pubDate>
+  </item>
+  <item>
+    <title>[zed-industries/zed] v1.33.0</title>
+    <link>https://github.com/zed-industries/zed/releases/tag/v1.33.0</link>
+    <guid isPermaLink="true">https://github.com/zed-industries/zed/releases/tag/v1.33.0</guid>
+    <description><![CDATA[This week's release adds experimental controls for when Zed can automatically download npm packages and run npm commands. It also includes macOS Quick Look in the Project Panel, a way to open terminal output in an editor tab, support for more Mermaid diagrams in Markdown preview, and faster editing in multibuffers.
+
+## Features
+
+### AI
+
+- Added the `agent.terminal_output_limit_bytes` setting to control how much output the agent's terminal tool returns. (#62956; thanks lepalepa)
+- Added the `agents sidebar: import threads` command to open the agent thread import dialog. (#67781; thanks seongheum-choi)
+- Improved safeguards for prompts imported via `zed://agent`. Zed now collapses consecutive blank lines and requires you to scroll to the end of long prompts before sending them. (#68235)
+- Improved performance while inline assists stream changes that replace existing lines. (#67832; thanks ptweezy)
+
+### Git
+
+- Improved redraw performance in the Git Panel for large, fully expanded flat lis
+
+... (truncated)]]></description>
+    <pubDate>Wed, 16 Dec 2026 17:49:42 GMT</pubDate>
+  </item>
+  <item>
+    <title>[hpcaitech/ColossalAI] Version v0.6.0 Release Today! (v0.6.0)</title>
+    <link>https://github.com/hpcaitech/ColossalAI/releases/tag/v0.6.0</link>
+    <guid isPermaLink="true">https://github.com/hpcaitech/ColossalAI/releases/tag/v0.6.0</guid>
+    <description><![CDATA[Colossal-AI **v0.6.0** marks a major milestone release as the project resumes active, full-time engineering maintenance (see our [2026 Roadmap & Triage Policy](#6620)). This release modernizes our core training stack to **PyTorch 2.5 – 2.13 (CUDA 13.0)** and **Transformers 5.17.0**, introduces **native Ascend NPU & Cosmos3 World Model training**, adds next-generation **MoE, Diffusion LLM, Looped Transformer, and Muon/OrScale optimizer** support, modernizes our official GPU Docker image, and rebuilds our automated CI, numerical alignment, and benchmarking infrastructure.
+
+---
+
+## 🌟 Highlights
+
+### 1. Native Ascend NPU Support & Cosmos3 World Model Training (#6619)
+Colossal-AI now brings end-to-end **World Model training** and **Ascend 910B NPU acceleration** into the upstream repository (#6619):
+- **Cosmos3 Vision+Action SFT (`examples/worldmodel/cosmos3` & `cosmos3_harness`)**:
+ - Validated on a full DROID SFT run across **48 Ascend 910B2 NPUs (6 nodes × 8, global batch 8064)** with r
+
+... (truncated)]]></description>
+    <pubDate>Wed, 16 Dec 2026 11:04:42 GMT</pubDate>
+  </item>
+  <item>
+    <title>[floci-io/floci-gcp] 0.16.0</title>
+    <link>https://github.com/floci-io/floci-gcp/releases/tag/0.16.0</link>
+    <guid isPermaLink="true">https://github.com/floci-io/floci-gcp/releases/tag/0.16.0</guid>
+    <description><![CDATA[# 0.16.0 (2026-12-16)
+
+
+### Bug Fixes
+
+* **bigquery:** refuse a nested parameterized cast target and one in a temporary function body like BigQuery (#958) (d551a72)
+* **bigquery:** store an explicit _field_ name at a repeated STRUCT level by position like BigQuery (#932) (89f8cc9)
+* **gcs:** accept folder prefixes and the objectUser role in Credential Access Boundaries (#964) (7d10e1c)
+* **pubsub:** accept the push_config.attributes update mask and return the push attributes (#963) (90d14df)
+* **pubsub:** read proto field names in REST request bodies (#974) (334e759)
+* **storage:** build on floci-core 0.2.0 (#975) (7b979d0)
+
+
+### Features
+
+* **bigtable:** wire Cloud Bigtable gRPC services (#965) (a6b2e0b), closes #38]]></description>
+    <pubDate>Wed, 16 Dec 2026 02:31:47 GMT</pubDate>
+  </item>
+  <item>
+    <title>[microsoft/apm] v0.42.0</title>
+    <link>https://github.com/microsoft/apm/releases/tag/v0.42.0</link>
+    <guid isPermaLink="true">https://github.com/microsoft/apm/releases/tag/v0.42.0</guid>
+    <description><![CDATA[<!-- Release notes generated using configuration in .github/release.yml at v0.42.0 -->
+
+## What's Changed
+### 🔧 Other Changes
+* apm 0.42 train 043 by @danielmeppiel in 
+* fix(install): user-scope skill folder follow-ups for bundles and skills HOME paths by @danielmeppiel in 
+* test(policy): count the required-graph walk instead of timing it by @danielmeppiel in 
+* fix(prune): write each row's depth from its recorded parent by @danielmeppiel in 
+* fix(update): a declined interactive update leaves .gitattributes untouched by @danielmeppiel in 
+* refactor(install): move the run's environment-read log out of verdict_record.py by @danielmeppiel in 
+* feat(scripts): release scorecard for the 1.0 criteria (#6276) by @danielmeppiel in 
+* fix(update): evaluate the verified marketplace source under policy like install by @danielmeppiel in 
+* feat(audit): attribute CI policy violations to their source policies by @danielmeppiel in 
+* feat(policy): APM_POLICY_SOURCE selects a policy source instea
+
+... (truncated)]]></description>
+    <pubDate>Tue, 15 Dec 2026 23:15:29 GMT</pubDate>
+  </item>
+  <item>
+    <title>[openai/codex] 0.178.0 (rust-v0.178.0)</title>
+    <link>https://github.com/openai/codex/releases/tag/rust-v0.178.0</link>
+    <guid isPermaLink="true">https://github.com/openai/codex/releases/tag/rust-v0.178.0</guid>
+    <description><![CDATA[## New Features
+
+- New chats default to GPT-6.3 Astra for eligible consumer and business accounts with no model configured. Choose **Try in this thread** to switch without changing your saved default. (#67276, #67370, #67380)
+- In supported chats, run `/goal` on its own, then send your task. Use `/persistent` to toggle Persistent mode and `Tab` to steer the current turn, even while it sleeps. (#67312, #67313, #67314, #67315)
+- Windows users can now open Cloud chats through the experimental `/agents` integration. In Cloud chats, type `$` to choose uploaded skills, built-in ChatGPT skills, or skills from installed plugins. (#66826, #66867, #66941, #67294)
+- Choose a custom MCP footer from `/statusline` in local chats without enabling an experimental setting or restarting Codex. (#66774)
+- `/status` shows monthly spending for supported providers and gateways. Codex warns you at 70% and 85% of your spending limit. (#66752, #66772, #66783)
+- `codex exec --json` reports previously missing to
+
+... (truncated)]]></description>
+    <pubDate>Tue, 15 Dec 2026 22:13:51 GMT</pubDate>
+  </item>
   <item>
     <title>[Seldaek/monolog] 3.14.0</title>
     <link>https://github.com/Seldaek/monolog/releases/tag/3.14.0</link>
@@ -41,64 +263,6 @@
     <pubDate>Tue, 15 Dec 2026 21:34:07 GMT</pubDate>
   </item>
   <item>
-    <title>[aws/aws-sdk-go-v2] Release (2026-12-15) (release-2026-12-15)</title>
-    <link>https://github.com/aws/aws-sdk-go-v2/releases/tag/release-2026-12-15</link>
-    <guid isPermaLink="true">https://github.com/aws/aws-sdk-go-v2/releases/tag/release-2026-12-15</guid>
-    <description><![CDATA[## General Highlights
-* **Dependency Update**: Update to smithy-go v1.31.0.
-* **Dependency Update**: Updated to the latest SDK module versions
-
-## Module Highlights
-* `github.com/aws/aws-sdk-go-v2`: v1.51.0
- * **Feature**: Deprecate the `aws/protocol/ec2query`, `aws/protocol/xml`, `aws/protocol/restjson`, `aws/protocol/eventstream` and `aws/protocol/eventstream/eventstreamapi` packages and the S3 XML error helpers in `service/internal/s3shared`. Generated clients no longer use them.
- * **Bug Fix**: Remove the S3 Express session token, SSE-C customer key, and SSO bearer token headers, in addition to X-Amz-Security-Token, when a 307 or 308 redirect leaves the original host, and keep them removed on later redirects in the chain.
- * **Bug Fix**: Serialize the `ttl` in the `amz-sdk-request` header as UTC. Previously it was formatted in the context deadline's location (typically local time) while carrying a `Z` suffix.
-* `github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream`: [v1.8.0](aws/p
-
-... (truncated)]]></description>
-    <pubDate>Tue, 15 Dec 2026 20:22:14 GMT</pubDate>
-  </item>
-  <item>
-    <title>[aws/aws-sdk-js-v3] v3.1191.0</title>
-    <link>https://github.com/aws/aws-sdk-js-v3/releases/tag/v3.1191.0</link>
-    <guid isPermaLink="true">https://github.com/aws/aws-sdk-js-v3/releases/tag/v3.1191.0</guid>
-    <description><![CDATA[#### 3.1191.0(2026-12-15)
-
-##### New Features
-
-* **clients:** update client endpoints as of 2026-12-15 (f372091a)
-* **client-coda-access:** Introducing AWS IAM CODA Access, which gives service providers scoped, short-term access to the customer accounts delegated to them, with CloudTrail audit visibility. (44aeaeaa)
-* **client-marketplace-catalog:** This release enhances the ListEntities API to support EntityId, Name, ReleaseDate, AvailabilityEndDate, BuyerAccounts, State, LastModifiedDate, TargetAgreementId, TargetAgreementIntent, AcceptanceStrategy filters for the Principal Offer entity type. (a2ae18c7)
-* **client-devops-agent:** Adds notification policies. Set notificationPolicy on AssociateService or UpdateAssociation to turn off an integration's notifications or filter them by priority, triage outcome and source. (fcbcc4c4)
-* **client-appstream:** Adds WNO (Workspace Network Optimizer) Stack Level Setting to Workspaces Applications (75e324e1)
-* **client-sagemaker:** Adds EventBrid
-
-... (truncated)]]></description>
-    <pubDate>Tue, 15 Dec 2026 19:43:43 GMT</pubDate>
-  </item>
-  <item>
-    <title>[floci-io/floci-gcp] 0.15.0</title>
-    <link>https://github.com/floci-io/floci-gcp/releases/tag/0.15.0</link>
-    <guid isPermaLink="true">https://github.com/floci-io/floci-gcp/releases/tag/0.15.0</guid>
-    <description><![CDATA[# 0.15.0 (2026-12-15)
-
-
-### Bug Fixes
-
-* **bigquery:** expand a SELECT AS STRUCT subquery with .* like BigQuery (#834) (25de9ea), closes #569
-* **bigquery:** filter HAVING on a subscript of an aggregate like BigQuery (#833) (dd26ac6), closes #568
-* **bigquery:** give a later set operation branch over a derived table or nested sort the first branch's names like BigQuery (#864) (d637f2e)
-* **bigquery:** match a typed ARRAY<STRUCT> literal's elements by position like BigQuery (#841) (357f788), closes #733 #826
-* **bigquery:** name a declared _field_N after a repeated field like BigQuery (#863) (171fa1b)
-* **bigquery:** name a missing field under an outer typed STRUCT constructor in ORDER BY like BigQuery (#813) (59e5a00)
-* **bigquery:** name a nested declared STRUCT's repeated field _field_N like BigQuery (#838) (2f103a8), closes #831
-* **bigquery:** name a nested STRUCT's missing field in ORDER BY like BigQuery (#774) (1f02d91), closes #731
-* **bigquery:** name a repeated STRUCT construc
-
-... (truncated)]]></description>
-    <pubDate>Tue, 15 Dec 2026 13:24:25 GMT</pubDate>
-  </item>
-  <item>
     <title>[uxfront-com/styleframe] @styleframe/scanner@3.3.0</title>
     <link>https://github.com/uxfront-com/styleframe/releases/tag/%40styleframe/scanner%403.3.0</link>
     <guid isPermaLink="true">https://github.com/uxfront-com/styleframe/releases/tag/%40styleframe/scanner%403.3.0</guid>
@@ -126,29 +290,6 @@
 
 ... (truncated)]]></description>
     <pubDate>Tue, 15 Dec 2026 09:03:07 GMT</pubDate>
-  </item>
-  <item>
-    <title>[microsoft/apm] v0.41.0</title>
-    <link>https://github.com/microsoft/apm/releases/tag/v0.41.0</link>
-    <guid isPermaLink="true">https://github.com/microsoft/apm/releases/tag/v0.41.0</guid>
-    <description><![CDATA[<!-- Release notes generated using configuration in .github/release.yml at v0.41.0 -->
-
-## What's Changed
-### 🔧 Other Changes
-* apm 0.41 train 1 by @danielmeppiel in 
-* test(perf): restore the dropped journeys in place so their count rows stop flipping by @danielmeppiel in 
-* feat(json): shape snapshots and schema_version for every JSON output (#6310) by @danielmeppiel in 
-* fix(cache): verify long Windows checkout paths and report unreadable files by @danielmeppiel in 
-* fix(audit): distinguish policy warnings from clean passes in CI JSON by @danielmeppiel in 
-* audit: evaluate fail-closed policy checks before fail-fast exits by @danielmeppiel in 
-* ci(real-harness): authenticate Copilot with the run's GITHUB_TOKEN by @danielmeppiel in 
-* fix(archive): say when a kept staging folder may be deleted by @danielmeppiel in 
-* ci: scope code scanning to shipped code by @danielmeppiel in 
-* apm 0.41 train 2 by @danielmeppiel in 
-* test(perf): AA_JITTER wording names hashed_bytes and the cro
-
-... (truncated)]]></description>
-    <pubDate>Tue, 15 Dec 2026 08:20:40 GMT</pubDate>
   </item>
   <item>
     <title>[floci-io/floci] 2.7.0</title>
@@ -211,18 +352,6 @@
  - @atproto/ozone@0.16.17
  - @atproto/pds@0.7.1]]></description>
     <pubDate>Mon, 14 Dec 2026 23:37:04 GMT</pubDate>
-  </item>
-  <item>
-    <title>[googleapis/google-cloud-go] notebooks: v1.21.0 (notebooks/v1.21.0)</title>
-    <link>https://github.com/googleapis/google-cloud-go/releases/tag/notebooks/v1.21.0</link>
-    <guid isPermaLink="true">https://github.com/googleapis/google-cloud-go/releases/tag/notebooks/v1.21.0</guid>
-    <description><![CDATA[## 1.21.0 (2026-12-14)
-
-
-### Features
-
-* Update librarian version to v0.58.0 (#21162) (a8a77c4)]]></description>
-    <pubDate>Mon, 14 Dec 2026 18:43:36 GMT</pubDate>
   </item>
   <item>
     <title>[fastify/fastify-vite] @fastify/vite@10.1.0</title>
@@ -615,44 +744,6 @@ Calling AppendDriverInfoErr now preserves the mapping between framework name and
     <pubDate>Thu, 10 Dec 2026 23:02:02 GMT</pubDate>
   </item>
   <item>
-    <title>[cli/cli] GitHub CLI 2.107.0 (v2.107.0)</title>
-    <link>https://github.com/cli/cli/releases/tag/v2.107.0</link>
-    <guid isPermaLink="true">https://github.com/cli/cli/releases/tag/v2.107.0</guid>
-    <description><![CDATA[## Create SHA-256 repositories
-
-GitHub now supports SHA-256 Git repositories in public preview on github.com and GHE.com. Use the new `--hash-algorithm` flag when creating a repository or extension:
-
-```shell
-# Create a repository that uses SHA-256 object IDs
-gh repo create my-project --private --hash-algorithm sha256
-
-# Create an extension repository that uses SHA-256 object IDs
-gh extension create --hash-algorithm sha256 my-extension
-```
-
-`gh repo create --source` now preserves the local repository's object format, and `gh pr create --fill` supports 64-character SHA-256 commit IDs.
-
-## Attach files to pull request reviews
-
-`gh pr review` now accepts `--attach` for images and videos:
-
-```shell
-# Request changes with an attached screenshot
-gh pr review 123 --request-changes --attach './login.png#The login error state'
-```
-
-Repeat `--attach` to upload multiple files.
-
-## What's Changed
-
-### ✨ Features
-
-* Add SHA-256 repository support to `gh repo create`, `gh extension create`, and `gh 
-
-... (truncated)]]></description>
-    <pubDate>Thu, 10 Dec 2026 22:12:56 GMT</pubDate>
-  </item>
-  <item>
     <title>[microsoft/playwright] v1.66.0</title>
     <link>https://github.com/microsoft/playwright/releases/tag/v1.66.0</link>
     <guid isPermaLink="true">https://github.com/microsoft/playwright/releases/tag/v1.66.0</guid>
@@ -820,34 +911,6 @@ PowerShell 5.1 support is deprecated. The next minor release will require PowerS
     <pubDate>Wed, 09 Dec 2026 19:22:59 GMT</pubDate>
   </item>
   <item>
-    <title>[zed-industries/zed] v1.32.0</title>
-    <link>https://github.com/zed-industries/zed/releases/tag/v1.32.0</link>
-    <guid isPermaLink="true">https://github.com/zed-industries/zed/releases/tag/v1.32.0</guid>
-    <description><![CDATA[This week's release includes a quick way to compare new themes with your current one as you browse the theme picker, a way to switch between staged and unstaged changes in a single-file Git diff, and performance improvements across the app, from more responsive editing and rendering to lower memory use in large projects.
-
-## Features
-
-### Git
-
-- Improved single-file diffs opened from the Git Panel to show staged or unstaged changes based on the selected section. The diff toolbar now has a picker for switching between uncommitted, unstaged, and staged changes without opening a new tab. (#61507, #67661; thanks ApplY3D)
-- Improved scrolling performance with the Git blame gutter visible. (#67574; thanks ptweezy)
-
-### Collaboration
-
-- Improved performance when viewing a screen share on macOS. (#67568; thanks ptweezy)
-
-### Remote Development
-
-- Improved memory usage after closing files in remote projects. (#67440; thanks ptweezy)
-
-### macOS
-
-- Improved input latency on mac
-
-... (truncated)]]></description>
-    <pubDate>Wed, 09 Dec 2026 16:06:59 GMT</pubDate>
-  </item>
-  <item>
     <title>[hrydgard/ppsspp] v2.0</title>
     <link>https://github.com/hrydgard/ppsspp/releases/tag/v2.0</link>
     <guid isPermaLink="true">https://github.com/hrydgard/ppsspp/releases/tag/v2.0</guid>
@@ -955,72 +1018,6 @@ This will be fixed for future releases.]]></description>
     <guid isPermaLink="true">https://github.com/denoland/rusty_v8/releases/tag/v158.1.0</guid>
     <description><![CDATA[No release notes provided.]]></description>
     <pubDate>Tue, 08 Dec 2026 12:11:08 GMT</pubDate>
-  </item>
-  <item>
-    <title>[nanaism/yomiyasu] v3.5.0</title>
-    <link>https://github.com/nanaism/yomiyasu/releases/tag/v3.5.0</link>
-    <guid isPermaLink="true">https://github.com/nanaism/yomiyasu/releases/tag/v3.5.0</guid>
-    <description><![CDATA[yomiyasu v3.5.0 を公開しました。
-v3.4.1 のあとにいただいた issue と PR に対応したバージョンです。
-推敲の手順の本体（SKILL.md）は、バージョンの行のほかは v3.4.1 のままです。
-
-## 背景と課題
-
-yomiyasu には、推敲の前と後を比べて意味が変わった恐れのある所を知らせる diff、言い回しを指摘する lint、推敲の前後を登録して検査の記録を残す check と、それをエージェントの流れに組み込むフックがあります。v3.4.1 の公開のあと、3人の方からこれらの見落としと誤りの報告をいただきました。
-
-Nigreb さんからは午後の時刻を24時制に書いた推敲などで、v3.3.0 では知らせていたのに v3.4.1 では知らせない11の形をいただきました（issue #78）。v3.4.0 では午後3時を15時と書き直しただけの推敲を数値の変化に数えないようにしました。その打ち消しのために、始まりの時刻を締切の時刻に書き換えた推敲や、項目の名前の形によっては時刻を入れ替えた推敲まで知らせなくなっていました。
-
-yutaro1985 さんからは再現の手順と直し方の案をそえて、diff の時刻・保証・宛名の見落とし、lint のリストとコードの囲みの境目、check の登録と検査の記録の食い違い、フックの照合と案内、推敲の手順の文書の例など、12の issue と2つの PR をいただきました。norinity1103 さんからはかっこの記号そのものをかぎかっこで囲んだ文で、diff がかぎかっこの対応を取り違えるという報告と、直し方の案をいただきました（issue #83）。
-
-## v3.5.0 で変わったこと
-
-- 時刻: 時刻が1つずつの文では、始まりか終わりかを文の中の語（始まる、締切、閉店 など）で見て、役目が変わった書き換えは24時制で同じ値でも知らせます（から → まで のような語どうしは v3.4.1 と同じく知らせません）。項目の名前を取る形も広げました。名前のあとに のみなさん・たち などが付いた名前（保護者のみなさんは）、「：」で書いた時間割、英数字の名前（Team A は）、太字の名前で入れ替えた時刻を知らせます。2つの文をまとめたり1つの文を分けたりしながら入れ替えた時刻も知らせます。同
-
-... (truncated)]]></description>
-    <pubDate>Tue, 08 Dec 2026 08:55:26 GMT</pubDate>
-  </item>
-  <item>
-    <title>[aardappel/goose] Goose v2026.6 (v2026.6)</title>
-    <link>https://github.com/aardappel/goose/releases/tag/v2026.6</link>
-    <guid isPermaLink="true">https://github.com/aardappel/goose/releases/tag/v2026.6</guid>
-    <description><![CDATA[Prebuilt compilers with the blessed packages (gfx, audio, ui, physics) compiled in. Unpack anywhere and put the directory on PATH; see "Install a release" in README.md for what each platform needs besides, and for checking a download against SHA256SUMS.
-
-
-## What's Changed
-* Prevent silent truncation of self-relative offsets by @bgourlie in 
-* Diagnose bare carriage returns in Goose source by @Fasky05 in 
-* Reject overflowing rand_range bounds by @Fasky05 in 
-* Check a trailing block's value against the block's own scope by @SorinS in 
-* Suppress redundant reference warnings in generic calls by @Golden007-prog in 
-* Add mul_hi, mul_wide, add_carry and sub_borrow to std for 64-bit limbs by @SorinS in 
-* Name the NUL byte tests' files so that Windows can create them by @SorinS in 
-* Keep sleep_ms sleeping when a signal handler runs by @SorinS in 
-* Document how to install Goose using mise by @wfouche in 
-* goose run -g: Goose backtraces on a crash or an abort by @SorinS in 
-* Give a macO
-
-... (truncated)]]></description>
-    <pubDate>Tue, 08 Dec 2026 07:18:18 GMT</pubDate>
-  </item>
-  <item>
-    <title>[open-webui/open-webui] v0.14.0</title>
-    <link>https://github.com/open-webui/open-webui/releases/tag/v0.14.0</link>
-    <guid isPermaLink="true">https://github.com/open-webui/open-webui/releases/tag/v0.14.0</guid>
-    <description><![CDATA[### Added
-
-- **Sharing with teams.** Share a project folder, model or knowledge base with a team, then pin it on the team’s overview so members can find it. When an admin enables Teams and grants creation access, people can create public or invite-only teams. Owners can organize subteams. #17858
-- **Programmable automations.** Set up a scheduled check that only calls a model when something changes. Its Python action can read a value with an approved tool, compare it with the last run and save the new value for next time. A run triggered by an external service through a webhook uses the owner’s access too. #35382, #35384, #35378, #35379
-- **Faster chat tabs in Safari.** Folder chats appear sooner in Safari when you already have several tabs open. In testing, the first frame of the third through eighth chat appeared in 0.6–0.8 seconds, down from 1.1–2.0. With eight tabs open, putting the cursor in the message box took 1–4 milliseconds, down from 227–410. #35696, #35703, #35689, #35205, #
-
-... (truncated)]]></description>
-    <pubDate>Mon, 07 Dec 2026 23:23:39 GMT</pubDate>
-  </item>
-  <item>
-    <title>[uptrace/uptrace] v2.2.0</title>
-    <link>https://github.com/uptrace/uptrace/releases/tag/v2.2.0</link>
-    <guid isPermaLink="true">https://github.com/uptrace/uptrace/releases/tag/v2.2.0</guid>
-    <description><![CDATA[CHANGELOG]]></description>
-    <pubDate>Mon, 07 Dec 2026 13:23:24 GMT</pubDate>
   </item>
 </channel>
 </rss>
