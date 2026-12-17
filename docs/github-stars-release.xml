@@ -5,19 +5,207 @@
   <link>https://github.rkunihiro.dev/</link>
   <description>Recent releases from repositories starred by rkunihiro</description>
   <language>ja</language>
-  <lastBuildDate>Wed, 16 Dec 2026 22:01:23 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 22:01:04 GMT</lastBuildDate>
   <atom:link href="https://github.rkunihiro.dev/feed/github-stars-release.xml" rel="self" type="application/rss+xml" />
   <item>
-    <title>[googleapis/google-cloud-go] pubsub: v2.10.0 (pubsub/v2.10.0)</title>
-    <link>https://github.com/googleapis/google-cloud-go/releases/tag/pubsub/v2.10.0</link>
-    <guid isPermaLink="true">https://github.com/googleapis/google-cloud-go/releases/tag/pubsub/v2.10.0</guid>
-    <description><![CDATA[## 2.10.0 (2026-12-16)
+    <title>[cloudflare/workers-sdk] wrangler@4.176.0</title>
+    <link>https://github.com/cloudflare/workers-sdk/releases/tag/wrangler%404.176.0</link>
+    <guid isPermaLink="true">https://github.com/cloudflare/workers-sdk/releases/tag/wrangler%404.176.0</guid>
+    <description><![CDATA[### Minor Changes
+
+- #16843 `001bb80` Thanks @flakey5! - Push Container images to the registry for `constraints.jurisdiction`
+ 
+ For Containers using the default scheduling policy, images built from a Dockerfile are now pushed to the managed registry for the Container's `constraints.jurisdiction` in the public compliance region:
+ 
+ - `eu`: `eu.registry.cloudflare.com`
+ - `fedramp`: `frm.registry.cloudflare.com`
+ - `us`: `us.registry.cloudflare.com`
+ 
+ This applies to `wrangler deploy` and preview deployments. An existing Container with a jurisdiction gets a new image reference on its next deployment, which starts a rollout even when the image is otherwise unchanged.
+ 
+ Containers without a jurisdiction, prebuilt `image` references, and the FedRAMP High compliance region keep their current registry.
+
+- #16843 `001bb80` Thanks @flakey5! - Store experimental Durable Object-managed Container images in jurisdictions
+ 
+ Images for Containers using `scheduling_policy: "durable_object"` can no
+
+... (truncated)]]></description>
+    <pubDate>Thu, 17 Dec 2026 21:14:22 GMT</pubDate>
+  </item>
+  <item>
+    <title>[aws/aws-sdk-go-v2] Release (2026-12-17) (release-2026-12-17)</title>
+    <link>https://github.com/aws/aws-sdk-go-v2/releases/tag/release-2026-12-17</link>
+    <guid isPermaLink="true">https://github.com/aws/aws-sdk-go-v2/releases/tag/release-2026-12-17</guid>
+    <description><![CDATA[## General Highlights
+* **Dependency Update**: Bump minimum Go version to 1.25.
+* **Dependency Update**: Update to smithy-go v1.31.2.
+* **Dependency Update**: Updated to the latest SDK module versions
+
+## Module Highlights
+* `github.com/aws/aws-sdk-go-v2/feature/dynamodb/attributevalue`: [v1.21.32](feature/dynamodb/attributevalue/CHANGELOG.md#v12132-2026-12-17)
+ * **Bug Fix**: Fix a panic in `Marshal` when encoding a slice or array whose element type is a named byte type, such as `type myByte byte`.
+ * **Bug Fix**: Fix a panic when unmarshaling a binary attribute into a fixed-size byte array whose length differs from the value's. The bytes that fit are now copied and the rest of the array is zeroed.
+* `github.com/aws/aws-sdk-go-v2/feature/dynamodbstreams/attributevalue`: [v1.20.32](feature/dynamodbstreams/attributevalue/CHANGELOG.md#v12032-2026-12-17)
+ * **Bug Fix**: Fix a panic in `Marshal` when encoding a slice or array whose element type is a named byte type, such as `type myByte by
+
+... (truncated)]]></description>
+    <pubDate>Thu, 17 Dec 2026 19:47:06 GMT</pubDate>
+  </item>
+  <item>
+    <title>[aws/aws-sdk-js-v3] v3.1193.0</title>
+    <link>https://github.com/aws/aws-sdk-js-v3/releases/tag/v3.1193.0</link>
+    <guid isPermaLink="true">https://github.com/aws/aws-sdk-js-v3/releases/tag/v3.1193.0</guid>
+    <description><![CDATA[#### 3.1193.0(2026-12-17)
+
+##### Chores
+
+* **codegen:** sync for event stream header bounds checks (#8487) (84ae1760)
+
+##### Documentation Changes
+
+* **client-iam:** Documentation update - AcquireRole returns an existing role created from the same template, or creates one if none exists. (142dd724)
+* **client-gamelift:** Amazon GameLift Servers now adds support for server SDK 5 and managed container fleets in the Amazon Web Services China Regions. (cdbf7486)
+
+##### New Features
+
+* **clients:** update client endpoints as of 2026-12-17 (43b36e99)
+* **client-iam-toolbox:** AWS IAM adds the TestRequestAuthorizationPolicies operation to test the effect of IAM policy updates in Access Troubleshooter. (e305c604)
+* **client-codedeploy:** Adds support for queuing CodeDeploy deployments when a deployment group already has a deployment in progress. (8d7ec871)
+* **client-dsql:** Added support for Amazon Aurora DSQL multi-Region clusters across three Regions, with no witness Region. Adds the multiR
+
+... (truncated)]]></description>
+    <pubDate>Thu, 17 Dec 2026 19:45:49 GMT</pubDate>
+  </item>
+  <item>
+    <title>[semgrep/semgrep] Release v1.190.0 (v1.190.0)</title>
+    <link>https://github.com/semgrep/semgrep/releases/tag/v1.190.0</link>
+    <guid isPermaLink="true">https://github.com/semgrep/semgrep/releases/tag/v1.190.0</guid>
+    <description><![CDATA[## 1.190.0 - 2026-12-17
+
+### ### Added
+
+- `semgrep ci` now shows upgrade instructions when Semgrep AppSec Platform reports that the installed CLI version is approaching deprecation or is already deprecated. The notice leaves the scan exit code unchanged. (SMS-4308)
+
+### ### Changed
+
+- Added a 5-second cooperative deadline when the Pfff JavaScript fallback parser runs on minified files (covering both partial and failed Tree-sitter parses), preventing pathological multi-minute hangs while preserving full AST recovery when Pfff succeeds within the budget. (minified-js-bounded-fallback)
+- ocaml grammar update (v0.25.0):
+
+ - Support open labeled tuple patterns (`..`), parenthesized `for`-loop indices (`for (i) = …`), and `begin%ext end` unit extensions in target parsing.
+ - Preserve coercion source/target types, `let module … in` and local exception declarations, quoted `external` primitive names, and manifest type synonyms (`type t = M.t = …`).
+ - Reject unescaped reserved keywords in iden
+
+... (truncated)]]></description>
+    <pubDate>Thu, 17 Dec 2026 19:23:53 GMT</pubDate>
+  </item>
+  <item>
+    <title>[modelcontextprotocol/typescript-sdk] @modelcontextprotocol/client@2.6.0</title>
+    <link>https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/%40modelcontextprotocol/client%402.6.0</link>
+    <guid isPermaLink="true">https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/%40modelcontextprotocol/client%402.6.0</guid>
+    <description><![CDATA[### Minor Changes
+
+- #3209 `abf757e` Thanks @KKonstantinov! - Add the Events extension (SEP-3415), reachable through new `ext/events` subpaths; package root exports are unchanged. The whole Events API is experimental and may change in a minor release.
+ - `@modelcontextprotocol/server/ext/events`: `EventsExtension`, whose `registerEvent(name, definition)` takes a `check` function or `emitOnly: true` (with `replay: false` for a type that hands out no cursors) and returns a handle with `update`, `remove` and `terminate` (and `emit` for emit-only types), which serves `events/list`, `events/poll`, `events/stream`, `events/subscribe` and `events/unsubscribe` on every `McpServer` constructed with it in the `extensions` option, and whose `settled` waits for the webhook delivery started so far and `redeliver` makes the next attempt of a webhook POST handed to `webhookRetryQueue`; `InMemoryWebhookSubscriptionStore`; `EventsError`; the types `EventContext`, `CheckContext`, `EventInput`, `EventRes
+
+... (truncated)]]></description>
+    <pubDate>Thu, 17 Dec 2026 18:51:10 GMT</pubDate>
+  </item>
+  <item>
+    <title>[aaif-goose/goose] v1.64.0</title>
+    <link>https://github.com/aaif-goose/goose/releases/tag/v1.64.0</link>
+    <guid isPermaLink="true">https://github.com/aaif-goose/goose/releases/tag/v1.64.0</guid>
+    <description><![CDATA[## ✨ Features
+
+- Pass the tool result and the error to PostToolUse hooks #13624
+- One provider list backed by the models.dev catalog #14122
+
+## 🐛 Bug Fixes
+
+- Deepseek: send thinking disabled when thinking is off #14258
+- OpenAI: keep encrypted reasoning include after request params #14014
+- CLI: handle self-update on Windows ARM64 #13949
+- Google: sign only the first parallel function call #14013
+- Code-mode: clarify automatic run invocation #13951
+- Install: print PATH guidance for the actual Windows install directory #13708
+- Bedrock: build document names from characters Bedrock accepts #14137
+- Start a fresh OTel trace per ACP prompt when the client sends no traceparent #14200
+- Compaction: remove all tool responses for odd counts in filter_tool_responses #13920
+- chatgpt_codex: support GPT-6.3 Astra #14212
+- Desktop: keep the directory hint off the chat input #14029
+- Windows: prevent inherited pipes in shell cleanup tests #13953
+- Desktop: show a steered message once when queued
+
+... (truncated)]]></description>
+    <pubDate>Thu, 17 Dec 2026 17:58:54 GMT</pubDate>
+  </item>
+  <item>
+    <title>[bluesky-social/atproto] @atproto/repo@0.13.0</title>
+    <link>https://github.com/bluesky-social/atproto/releases/tag/%40atproto/repo%400.13.0</link>
+    <guid isPermaLink="true">https://github.com/bluesky-social/atproto/releases/tag/%40atproto/repo%400.13.0</guid>
+    <description><![CDATA[### Minor Changes
+
+- #6173 `adc9366` Thanks @matthieusieben! - **A PDS with an S3 blob store now needs `s3:ListBucket` on its bucket**, to list a deleted account's objects. Without it, account deletions still succeed, but the PDS removes none of their data, and a deleted DID can't be created on it again, until the permission is granted. Each attempt logs an error that names the permission.
+ 
+ Make account deletion durable. Deleting an account hides its actor store with an atomic rename, sequences its tombstone, then deletes its rows, each step idempotent so that a failed deletion is finished by retrying it. A sweep then removes the hidden store and the account's blobs, retrying until it succeeds, and a DID can't be re-created while its store is hidden. `com.atproto.admin.deleteAccount` no longer sequences a tombstone for a DID with nothing to delete, and deletes a store without an account only once it has gone unchanged for 10 minutes, since a more recent one may belong to an account b
+
+... (truncated)]]></description>
+    <pubDate>Thu, 17 Dec 2026 13:34:19 GMT</pubDate>
+  </item>
+  <item>
+    <title>[googleapis/google-cloud-go] storage: v1.72.0 (storage/v1.72.0)</title>
+    <link>https://github.com/googleapis/google-cloud-go/releases/tag/storage/v1.72.0</link>
+    <guid isPermaLink="true">https://github.com/googleapis/google-cloud-go/releases/tag/storage/v1.72.0</guid>
+    <description><![CDATA[## 1.72.0 (2026-12-17)
 
 
 ### Features
 
-* **all:** Bump gapic-generator-go to v0.67.1 (#21174) (1d5c1dd)]]></description>
-    <pubDate>Wed, 16 Dec 2026 21:58:02 GMT</pubDate>
+* **all:** Bump gapic-generator-go to v0.67.1 (#21174) (1d5c1dd)
+* **storage:** Add destination and retry attempt attributes to attempt and list spans (#20887) (18aa46f)
+* **storage:** Add gcp.storage.client.retries metric and SLOW_STREAM attribution (#21002) (caa4851)
+* **storage:** Add gRPC channel telemetry and align DirectPath diagnostics (#21029) (2f9fc09)
+* **storage:** Add network.path attribution and socket-level network.io metrics (#21001) (57f668b)
+* **storage:** Align metric attribute schema and status codes (#20929) (e32da18)
+* **storage:** Emit Storage.UploadChunk spans for gRPC appendable uploads (#20886) (8d53fc4)
+* **storage:** Export OTel metrics to storage.googleapis.com/client/ namespace (#21051) (ba99325)
+* **storage:** Record 0 B request and response body sizes once on close (#21046) (b546006)
+
+
+### Bug Fixes
+
+* **storage:** Disable auto redirection in created http.Client instances (#21170) (195f32e)
+* **storage:** Drain gRPC 
+
+... (truncated)]]></description>
+    <pubDate>Thu, 17 Dec 2026 11:52:58 GMT</pubDate>
+  </item>
+  <item>
+    <title>[anomalyco/opencode] v2.6.0</title>
+    <link>https://github.com/anomalyco/opencode/releases/tag/v2.6.0</link>
+    <guid isPermaLink="true">https://github.com/anomalyco/opencode/releases/tag/v2.6.0</guid>
+    <description><![CDATA[### Highlights
+
+- **Goodbye Electron: Native Desktop and Web on Rune**: Up to 100× faster, as low as 40 MB CPU / 90 MB GPU in Windows Task Manager, and up to 40% smaller installers. We ditched Electron for Rust on Rune with fluid motion, zero Chromium at launch, automatic v2.5.1 migration, and the same app in your browser. (#70567, #70593)
+- **Experimental Psychoscript GUI Plugins**: Extend OpenCode Desktop with zero-build plain JavaScript (`.js`) plugins and a `plugin.toml` manifest, using the same contract our built-in browser, terminal, and review plugins run on. Install with `opencode plugin add`, approve permissions, and live-reload with `--plugin-hot`. (#70596, #70624)
+- **Automations Workbench and Live Edits**: Manage automations in a full-width workbench showing full scripts and arguments inline, and inspect a session's automations inside the **Details** side panel. Edit automations in place without losing history or state, and set an optional `timeout` now that the 30-second c
+
+... (truncated)]]></description>
+    <pubDate>Thu, 17 Dec 2026 08:44:52 GMT</pubDate>
+  </item>
+  <item>
+    <title>[pnpm/pnpm] pnpm 12.30 (v12.30.0)</title>
+    <link>https://github.com/pnpm/pnpm/releases/tag/v12.30.0</link>
+    <guid isPermaLink="true">https://github.com/pnpm/pnpm/releases/tag/v12.30.0</guid>
+    <description><![CDATA[This release installs npm packages, runtimes, and `crate:`, `aqua:`, and `gh-release:` tools as tools that link only their commands into `node_modules/.bin`, and adds `pnpm add --save-tool`. A config dependency can now distribute security patches, and `pnpm permissions` accepts `--capability` and `--status`. `pnpm install` now fails on an optional dependency of a project that it cannot resolve. The release also hardens the Python interpreter lookup and the PowerShell command shims.
+
+### Minor Changes
+
+- An npm package in `devDependencies` can be installed as a tool by setting `dependenciesMeta.<name>.tool` to `true`, or with `pnpm add --save-tool <name>`. pnpm links only the tool's commands into `node_modules/.bin`, so the project's code cannot import it, and hoists nothing the tool depends on. Unless `frozenStore` or `symlink: false` is set, the tool and its dependencies are installed into the global virtual store, so projects that use the same tool share one copy #18923.
+
+ A ru
+
+... (truncated)]]></description>
+    <pubDate>Wed, 16 Dec 2026 23:43:32 GMT</pubDate>
   </item>
   <item>
     <title>[cli/cli] GitHub CLI 2.108.0 (v2.108.0)</title>
@@ -69,65 +257,6 @@ We recommend upgrading, logging out with `gh auth logout`, then logging back in 
 
 ... (truncated)]]></description>
     <pubDate>Wed, 16 Dec 2026 20:03:37 GMT</pubDate>
-  </item>
-  <item>
-    <title>[aws/aws-sdk-js-v3] v3.1192.0</title>
-    <link>https://github.com/aws/aws-sdk-js-v3/releases/tag/v3.1192.0</link>
-    <guid isPermaLink="true">https://github.com/aws/aws-sdk-js-v3/releases/tag/v3.1192.0</guid>
-    <description><![CDATA[#### 3.1192.0(2026-12-16)
-
-##### Chores
-
-* use caret ranges for internal deps (#8482) (da5dec94)
-* **codegen:** sync for doc markdown conversion and protocol test fixes (#8483) (f461c4ef)
-
-##### New Features
-
-* **clients:** update client endpoints as of 2026-12-16 (e686712a)
-* **client-lambda:** AWS Lambda durable functions now supports stopping durable executions in bulk. The new StopDurableExecutionsByFunction API starts a background job that you can track with GetDurableExecutionJob and ListDurableExecutionJobs and cancel with CancelDurableExecutionJob. (3bd66ba7)
-* **client-codebuild:** Adding Lambda MicroVM as a new compute Option in AWS CodeBuild (adc978f2)
-* **client-ecs:** Managed Instances now lets you configure the volume type, IOPS, and throughput of the Amazon EBS data volume on each instance. Match storage performance to your containerized workloads, speeding up I-O-intensive apps while avoiding paying for performance you don't need. (1bdf80ce)
-* **client-ec2:** Amazon EC2
-
-... (truncated)]]></description>
-    <pubDate>Wed, 16 Dec 2026 19:43:28 GMT</pubDate>
-  </item>
-  <item>
-    <title>[aws/aws-sdk-go-v2] Release (2026-12-16) (release-2026-12-16)</title>
-    <link>https://github.com/aws/aws-sdk-go-v2/releases/tag/release-2026-12-16</link>
-    <guid isPermaLink="true">https://github.com/aws/aws-sdk-go-v2/releases/tag/release-2026-12-16</guid>
-    <description><![CDATA[## Module Highlights
-* `github.com/aws/aws-sdk-go-v2/service/acm`: [v1.56.0](service/acm/CHANGELOG.md#v1560-2026-12-16)
- * **Feature**: AWS Certificate Manager now supports the Automatic Certificate Management Environment (ACME) protocol in the AWS China (Beijing) and AWS China (Ningxia) Regions.
-* `github.com/aws/aws-sdk-go-v2/service/bedrockagentcorecontrol`: [v1.90.0](service/bedrockagentcorecontrol/CHANGELOG.md#v1900-2026-12-16)
- * **Feature**: You can now configure when AgentCore Identity refreshes access tokens for custom OAuth2 credential providers based on the configured refreshBeforeExpirySeconds value.
-* `github.com/aws/aws-sdk-go-v2/service/billing`: [v1.27.0](service/billing/CHANGELOG.md#v1270-2026-12-16)
- * **Feature**: Adds ServiceQuotaExceededException to TagResource, returned when a resource has too many tags. Updates the ListBillingViewSegments documentation to list the supported billing view types.
-* `github.com/aws/aws-sdk-go-v2/service/cleanrooms`: [v1.64.0](service
-
-... (truncated)]]></description>
-    <pubDate>Wed, 16 Dec 2026 19:42:01 GMT</pubDate>
-  </item>
-  <item>
-    <title>[cloudflare/workers-sdk] wrangler@4.175.0</title>
-    <link>https://github.com/cloudflare/workers-sdk/releases/tag/wrangler%404.175.0</link>
-    <guid isPermaLink="true">https://github.com/cloudflare/workers-sdk/releases/tag/wrangler%404.175.0</guid>
-    <description><![CDATA[### Minor Changes
-
-- #17651 `9b19885` Thanks @irvinebroque! - Enable logs, sampled traces and Issues when autoconfig supplies the observability settings for a new Worker
- 
- Assets-only sites and existing Worker configurations keep their settings. Autoconfig also preserves settings written by frameworks. For example, Qwik’s adapter enables only logs.
- 
- When autoconfig enables tracing, setup explains in the terminal and in CI logs, including Workers Builds, that tracing samples 5% of requests on average. Sampling is not a spending cap; usage charges may apply.
-
-### Patch Changes
-
-- #17668 `bcb9edf` Thanks @edmundhung! - Fix Astro and Qwik setup in pnpm projects that have an `astro` or `qwik` script
- 
- Setup ran `pnpm astro add cloudflare`, and pnpm runs a `package.json` script with that name instead of the installed program. A project with a script such as `"astro": "astro dev"` therefore ran that script instead of adding the adapter. Setup now runs the installed `astro` and `qwik` prog
-
-... (truncated)]]></description>
-    <pubDate>Wed, 16 Dec 2026 18:38:56 GMT</pubDate>
   </item>
   <item>
     <title>[zed-industries/zed] v1.33.0</title>
@@ -335,23 +464,6 @@ Colossal-AI now brings end-to-end **World Model training** and **Ascend 910B NPU
 
 ... (truncated)]]></description>
     <pubDate>Tue, 15 Dec 2026 01:20:26 GMT</pubDate>
-  </item>
-  <item>
-    <title>[bluesky-social/atproto] @atproto/dev-env@0.9.0</title>
-    <link>https://github.com/bluesky-social/atproto/releases/tag/%40atproto/dev-env%400.9.0</link>
-    <guid isPermaLink="true">https://github.com/bluesky-social/atproto/releases/tag/%40atproto/dev-env%400.9.0</guid>
-    <description><![CDATA[### Minor Changes
-
-- #6161 `545fb4d` Thanks @matthieusieben! - Services listen on a port the OS picks, or take over a socket bound before they are configured (`ReservedPort`), rather than on port numbers picked ahead of time, which another process could bind first. `TestBsky` indexes a PDS's repos once `subscribeRepos` is called, rather than subscribing to `repoProvider` from its config, and `BskyConfig` drops `repoProvider` and `pdsPort`.
-
-### Patch Changes
-
-- #6170 `c2aca27` Thanks @matthieusieben! - `TestNetwork` creates the DIDs of the ozone and lexicon-authority accounts on the PLC, rather than on a third-party PDS that it started to host them until they migrated to its PDS. The PDSes of `TestNetworkNoAppView` are configured with the lexicon authority's DID from the start.
-- Updated dependencies [`280ff3a`, `7cbe6ac`, `0679eda`, `545fb4d`, `6cac99b`, `0d3ed47`, `14ffd74`, `ce1adfc`, `0679eda`]:
- - @atproto/bsky@0.5.38
- - @atproto/ozone@0.16.17
- - @atproto/pds@0.7.1]]></description>
-    <pubDate>Mon, 14 Dec 2026 23:37:04 GMT</pubDate>
   </item>
   <item>
     <title>[fastify/fastify-vite] @fastify/vite@10.1.0</title>
@@ -803,45 +915,6 @@ Report bugs on GitHub after checking that they haven't been reported:
     <pubDate>Thu, 10 Dec 2026 19:16:23 GMT</pubDate>
   </item>
   <item>
-    <title>[aaif-goose/goose] v1.63.0</title>
-    <link>https://github.com/aaif-goose/goose/releases/tag/v1.63.0</link>
-    <guid isPermaLink="true">https://github.com/aaif-goose/goose/releases/tag/v1.63.0</guid>
-    <description><![CDATA[## 🐛 **Bug Fixes**
-
-- Deliver subdirectory hints in tool results to preserve the prompt cache #14144
-- Avoid reloading ancestor hints #13223
-- Default to Claude Sonnet 5.5 for Anthropic provider #14126
-- Preserve reasoning item id in ThinkingContentBlock and replay #13683
-- Omit description field when MCP tool has no description #14079
-- Enable Chrono now feature explicitly in oi-kit #14124
-
-## 🔧 **Improvements**
-
-- Reduce the lean ACP binary size #14117
-- Update rustls and prefer post-quantum key exchange across the workspace #14115
-- Update serde_json to 1.0.157 #14099
-
-## 📚 **Documentation**
-
-- Clarify Desktop-only scope for allowlist #13576]]></description>
-    <pubDate>Thu, 10 Dec 2026 16:52:13 GMT</pubDate>
-  </item>
-  <item>
-    <title>[pnpm/pnpm] pnpm 12.29 (v12.29.0)</title>
-    <link>https://github.com/pnpm/pnpm/releases/tag/v12.29.0</link>
-    <guid isPermaLink="true">https://github.com/pnpm/pnpm/releases/tag/v12.29.0</guid>
-    <description><![CDATA[This release lets `pnpm install --filter` install only selected dependencies, builds the executables of `crate:` development dependencies, and adds `rustup` as a tool dependency. Crates that pnpm builds now honor `minimumReleaseAge`.
-
-### Minor Changes
-
-- `pnpm install --filter` accepts a selector that names direct dependencies, such as `--filter ".>eslint"` or `--filter "app>:prod"`. pnpm then installs only those dependencies of the selected projects, from the lockfile. A CI job can install the tools it needs without installing every dependency.
-
-- A `crate:<name>@<requirement>` entry of `devDependencies` now builds the executables of a crate and links them into `node_modules/.bin`. pnpm builds the crate with the `Cargo.lock` it is published with, and `pnpm-lock.yaml` records the checksum of the crate's archive, so an install from the lockfile builds the same crates, also with `--offline`. The build runs only when `allowBuilds` approves `crate:<name>` or `<name>@crate:<version>`
-
-... (truncated)]]></description>
-    <pubDate>Thu, 10 Dec 2026 00:48:31 GMT</pubDate>
-  </item>
-  <item>
     <title>[github/spec-kit] Spec Kit - 1.5.0 (v1.5.0)</title>
     <link>https://github.com/github/spec-kit/releases/tag/v1.5.0</link>
     <guid isPermaLink="true">https://github.com/github/spec-kit/releases/tag/v1.5.0</guid>
@@ -874,19 +947,6 @@ PowerShell 5.1 support is deprecated. The next minor release will require PowerS
 
 ... (truncated)]]></description>
     <pubDate>Wed, 09 Dec 2026 23:04:14 GMT</pubDate>
-  </item>
-  <item>
-    <title>[semgrep/semgrep] Release v1.189.0 (v1.189.0)</title>
-    <link>https://github.com/semgrep/semgrep/releases/tag/v1.189.0</link>
-    <guid isPermaLink="true">https://github.com/semgrep/semgrep/releases/tag/v1.189.0</guid>
-    <description><![CDATA[## 1.189.0 - 2026-12-09
-
-### ### Added
-
-- Supply Chain: a `Pipfile` that has no `Pipfile.lock` next to it is now scanned as a project instead of being left out. With `--allow-local-builds` and dependency paths on (as in lockfileless scans), pipenv locks the `[packages]` of a temporary copy of the `Pipfile` and installs from it (dev packages are not reported, so they are not locked): exact versions and transitive dependencies are reported, no `Pipfile.lock` or virtualenv is written into the scanned folder, and a pipenv failure is reported for that project. Such a `Pipfile` is not resolved, with an error that says why and asks for its `Pipfile.lock`, when the temporary copy might not resolve the same as the `Pipfile` in place: when it takes a package from a local path or file, when a `.env` file sits next to it, when a package source is not an ` or ` URL, when it does not fully parse, or when a package entry uses a key or value that pipenv would not read as a plain index requirement or a
-
-... (truncated)]]></description>
-    <pubDate>Wed, 09 Dec 2026 21:10:09 GMT</pubDate>
   </item>
   <item>
     <title>[sindresorhus/got] v16.3.0</title>
@@ -951,23 +1011,6 @@ This will be fixed for future releases.]]></description>
     <pubDate>Wed, 09 Dec 2026 08:56:45 GMT</pubDate>
   </item>
   <item>
-    <title>[anomalyco/opencode] v2.5.0</title>
-    <link>https://github.com/anomalyco/opencode/releases/tag/v2.5.0</link>
-    <guid isPermaLink="true">https://github.com/anomalyco/opencode/releases/tag/v2.5.0</guid>
-    <description><![CDATA[### Highlights
-
-- **One connection per remote MCP server**: Remote MCP servers now share one connection across all your open directories instead of opening one per directory, which with many directories open added up to hundreds of connections. Set `pool: false` on a server to opt out. (#68977)
-- **Copilot Auto tiers**: Copilot Auto adds Efficiency, Balance and Intelligence variants, and models load for `COPILOT_GITHUB_TOKEN` connections. (#63093, #69152)
-- **Home search across the server**: Desktop Home search finds sessions by title across the whole server, not only the recent ones. (#68892, #69099)
-
-### Upgrade notes
-
-- **`plugin.use` policy is stricter.** It now checks what npm actually installs, so a Git or URL plugin needs an allow rule for its exact source (`github:acme/plugin`, `git+): wildcards such as `allow acme-*` no longer match Git or URL sources, and under `deny *` they're blocked. Aliases are checked as the real package (`x@npm:pkg` as `pkg`), and a spec npm can't parse
-
-... (truncated)]]></description>
-    <pubDate>Wed, 09 Dec 2026 05:18:41 GMT</pubDate>
-  </item>
-  <item>
     <title>[MasterKale/SimpleWebAuthn] v14.2.0</title>
     <link>https://github.com/MasterKale/SimpleWebAuthn/releases/tag/v14.2.0</link>
     <guid isPermaLink="true">https://github.com/MasterKale/SimpleWebAuthn/releases/tag/v14.2.0</guid>
@@ -979,16 +1022,6 @@ This will be fixed for future releases.]]></description>
 
 ... (truncated)]]></description>
     <pubDate>Tue, 08 Dec 2026 20:54:38 GMT</pubDate>
-  </item>
-  <item>
-    <title>[modelcontextprotocol/typescript-sdk] @modelcontextprotocol/server-legacy@2.5.0</title>
-    <link>https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/%40modelcontextprotocol/server-legacy%402.5.0</link>
-    <guid isPermaLink="true">https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/%40modelcontextprotocol/server-legacy%402.5.0</guid>
-    <description><![CDATA[### Patch Changes
-
-- Updated dependencies [`bb3111f`]:
- - @modelcontextprotocol/core@2.5.0]]></description>
-    <pubDate>Tue, 08 Dec 2026 15:38:59 GMT</pubDate>
   </item>
   <item>
     <title>[sveltejs/kit] @sveltejs/adapter-cloudflare@10.0.0</title>
