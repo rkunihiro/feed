@@ -5,8 +5,213 @@
   <link>https://github.rkunihiro.dev/</link>
   <description>Recent releases from repositories starred by rkunihiro</description>
   <language>ja</language>
-  <lastBuildDate>Thu, 17 Dec 2026 22:01:04 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 22:01:18 GMT</lastBuildDate>
   <atom:link href="https://github.rkunihiro.dev/feed/github-stars-release.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>[OpenHands/OpenHands] v1.57.0</title>
+    <link>https://github.com/OpenHands/OpenHands/releases/tag/v1.57.0</link>
+    <guid isPermaLink="true">https://github.com/OpenHands/OpenHands/releases/tag/v1.57.0</guid>
+    <description><![CDATA[## 1.57.0 (2026-12-18)
+
+<!-- Release notes generated using configuration in .github/release.yml at main -->
+
+## What's Changed
+### Features
+* feat(factories): add an Overview page with run totals by @VascoSch92 in 
+* feat(factories): add merged PRs metric card by @malhotra5 in 
+* feat(factories): save the Overview layout in the automation service by @VascoSch92 in 
+### Maintenance
+* chore: bump agent-server to 1.73.1, automation to 2.1.0, extensions to 0.46.0 by @openhands-release-bot[bot] in 
+
+
+**Full Changelog**: 
+
+---
+This PR was generated with Release Please. See documentation.
+<!-- AGENT_CANVAS_DOCKER_START -->
+
+<!-- macos-install-note -->
+### macOS install note
+
+The app isn't signed with an Apple Developer ID yet, so macOS may call a
+downloaded build *"damaged"* — it's Gatekeeper quarantine, not a bad file.
+After moving the app to Applications, clear the flag once, then open normally:
+
+```sh
+xattr -dr com.apple.quarantine "/Applications/OpenHands Agent Canvas.app"
+```
+
+Signing + 
+
+... (truncated)]]></description>
+    <pubDate>Fri, 18 Dec 2026 20:34:48 GMT</pubDate>
+  </item>
+  <item>
+    <title>[aws/aws-sdk-js-v3] v3.1194.0</title>
+    <link>https://github.com/aws/aws-sdk-js-v3/releases/tag/v3.1194.0</link>
+    <guid isPermaLink="true">https://github.com/aws/aws-sdk-js-v3/releases/tag/v3.1194.0</guid>
+    <description><![CDATA[#### 3.1194.0(2026-12-18)
+
+##### Chores
+
+* **client-proton:** remove proton due to service shutdown (#8502) (1cb814cb)
+* **client-lookoutequipment:** remove lookoutequipment due to service shutdown (#8501) (e4c90877)
+
+##### New Features
+
+* **clients:** update client endpoints as of 2026-12-18 (2af4b928)
+* **client-polly:** Added support for the new voices - Gergely (hu-HU), Kieran (en-GB), Lubomir (sk-SK), Maitane (eu-ES), Nick (en-GB), Sadie (en-GB), Spencer (en-GB) and Tereixa (gl-ES). They are available as a Generative voices only. (3e25b889)
+* **client-sagemaker:** Adds ClusterConfig to ComputeSpec in CreateAIRecommendationJob, so recommendations can be benchmarked on an existing SageMaker HyperPod cluster. (22893430)
+* **client-coda:** This release removes the optional Message and StatusReason members from AWS IAM CODA delegation operations and responses. It also removes ExpiresAt from capability grant responses. Use the delegation's ExpiresAt instead. (c4a79cf3)
+* **client-cloudf
+
+... (truncated)]]></description>
+    <pubDate>Fri, 18 Dec 2026 19:51:23 GMT</pubDate>
+  </item>
+  <item>
+    <title>[aws/aws-sdk-go-v2] Release (2026-12-18) (release-2026-12-18)</title>
+    <link>https://github.com/aws/aws-sdk-go-v2/releases/tag/release-2026-12-18</link>
+    <guid isPermaLink="true">https://github.com/aws/aws-sdk-go-v2/releases/tag/release-2026-12-18</guid>
+    <description><![CDATA[## Module Highlights
+* `github.com/aws/aws-sdk-go-v2/service/cloudformation`: [v1.90.0](service/cloudformation/CHANGELOG.md#v1900-2026-12-18)
+ * **Feature**: AWS CloudFormation ListStacks now returns AliasName in each StackSummary, so you can identify the alias associated with each stack directly from the list results.
+* `github.com/aws/aws-sdk-go-v2/service/coda`: [v1.1.0](service/coda/CHANGELOG.md#v110-2026-12-18)
+ * **Feature**: This release removes the optional Message and StatusReason members from AWS IAM CODA delegation operations and responses. It also removes ExpiresAt from capability grant responses. Use the delegation's ExpiresAt instead.
+* `github.com/aws/aws-sdk-go-v2/service/polly`: [v1.72.0](service/polly/CHANGELOG.md#v1720-2026-12-18)
+ * **Feature**: Added support for the new voices - Gergely (hu-HU), Kieran (en-GB), Lubomir (sk-SK), Maitane (eu-ES), Nick (en-GB), Sadie (en-GB), Spencer (en-GB) and Tereixa (gl-ES). They are available as a Generative voices only.
+* `githu
+
+... (truncated)]]></description>
+    <pubDate>Fri, 18 Dec 2026 19:48:05 GMT</pubDate>
+  </item>
+  <item>
+    <title>[microsoft/apm] v1.0.0</title>
+    <link>https://github.com/microsoft/apm/releases/tag/v1.0.0</link>
+    <guid isPermaLink="true">https://github.com/microsoft/apm/releases/tag/v1.0.0</guid>
+    <description><![CDATA[### Highlights
+
+- **1.0.0:** OpenAPM 1.0.0 is published with a compatibility guarantee (#7061); `--target agents` and `<VAR>` MCP placeholders are removed (see Breaking changes).
+- **Team and personal harnesses:** `targets:` declares the team; `apm targets add|remove` and `--target` give each developer personal harnesses that never enter the lock (#6608, #6616).
+- **Safer installs:** interrupted installs finish with one named command, and repeat installs replay verified records (#6649, #6578).
+- **Policy everywhere:** machine admin policy, `apm policy status` layers, and `apm audit --ci` judging the same team as install (#6724, #6734, #7021).
+
+### Breaking changes
+
+- **BREAKING:** `--target agents` and `apm config set target agents` are removed; use `copilot` (`.github/`) or `agent-skills` (`.agents/skills/`). (#6633)
+- **BREAKING:** `<VAR>` placeholders in `apm.yml` MCP config are removed: `apm install` refuses them before any write and names the `${VAR}` fix. A dependency's `<VAR>` s
+
+... (truncated)]]></description>
+    <pubDate>Fri, 18 Dec 2026 19:35:12 GMT</pubDate>
+  </item>
+  <item>
+    <title>[mflux-community/mflux] Release 0.25.0 (v.0.25.0)</title>
+    <link>https://github.com/mflux-community/mflux/releases/tag/v.0.25.0</link>
+    <guid isPermaLink="true">https://github.com/mflux-community/mflux/releases/tag/v.0.25.0</guid>
+    <description><![CDATA[## 0.25.0
+
+### Read first
+- Without --quantize, the command line now loads the mflux-community pre-quantized repo that fits your Mac's memory (q3 below 16 GB up to bf16 from 64 GB), unless the upstream weights are already cached. --quantize also takes bf16 and none (upstream weights, unquantized). (#1039)
+- With -q N, built-in models now load the pre-quantized mflux-community/<model>-mflux-q<N> repo instead of downloading the full bf16 weights and quantizing them on every run. Upstream weights that are already fully cached keep being used, and runs with baked LoRAs stay on the upstream weights. Python API calls that pass quantize without a model path are redirected the same way. (#978)
+- Added Ideogram 4.6 dev: text-to-image (`mflux-generate-ideogram4.6`) and editing with reference images (`mflux-generate-ideogram4.6-edit`), 12 steps, with quantization and `mflux-save`. Based on the MLX port by @felix-ab. (#1037)
+
+### Improved
+- Anima: ComfyUI prompt weights such as `(tag:1.3)` now wor
+
+... (truncated)]]></description>
+    <pubDate>Fri, 18 Dec 2026 16:48:43 GMT</pubDate>
+  </item>
+  <item>
+    <title>[mui/base-ui] v1.10.0</title>
+    <link>https://github.com/mui/base-ui/releases/tag/v1.10.0</link>
+    <guid isPermaLink="true">https://github.com/mui/base-ui/releases/tag/v1.10.0</guid>
+    <description><![CDATA[### General changes
+
+- Batch animation lookups for elements closing together (#5987) by @flaviendelangle
+- Keep a lazy render element's key when unwrapping it (#6439) by @XeTrinity
+- Share the event wrapper for single and chained handlers (#6543) by @l1219377438-sys
+- Skip hidden return-focus targets inside closed keepMounted popups (#5971) by @atomiks
+- Focus the trigger before a screen reader press opens it (#6016) by @henryqdineen
+- Keep focus inside modal popups when Tab is pressed faster than a frame (#6036) by @atomiks
+- Center an arrow that mounts after the popup is positioned (#6035) by @atomiks
+- Flip capped popups to the larger side after they grow (#6046) by @atomiks
+- Apply the same open-change rules to every popup (#6111) by @michaldudak
+- Ignore outside presses stopped before reaching their target (#6165) by @willhoney7
+- Fall back to portal focus guards when the next or previous focusable ref is empty (#6258) by @jasleenkaur-qed42
+- Complete closing once whe
+
+... (truncated)]]></description>
+    <pubDate>Fri, 18 Dec 2026 13:01:20 GMT</pubDate>
+  </item>
+  <item>
+    <title>[webpack/webpack] v5.114.0</title>
+    <link>https://github.com/webpack/webpack/releases/tag/v5.114.0</link>
+    <guid isPermaLink="true">https://github.com/webpack/webpack/releases/tag/v5.114.0</guid>
+    <description><![CDATA[### Minor Changes
+
+- Minify JavaScript with webpack's own minifier, `webpack.javascript.jsMinify`. (by @alexander-akait in #23532)
+
+- Add crash-safe shared plugin threads via `experiments.threads`, `compiler.worker` and `compiler.getWorkerPool`, with keyed calls that do not block other threads, the owning webpack as `this.webpack`, per-thread resource limits, idle-memory recycling, loader jobs that replace worn threads without stalling, loader-context file system overrides that stay on the main thread, custom loader option checks that run on every job and options that are revalidated after a change, safe error fields, `then` exports, shutdown that waits for fallback calls, explicit ArrayBuffer ownership transfer and transfers for source-only loader results. (by @alexander-akait in #23374)
+
+- Add an `additionalEntries` hook to inject entries into Web Worker entrypoints. (by @alexander-akait in #23682)
+
+- Skip a side-effect-free `export *` passthrough that also exports `default`. (by @ha
+
+... (truncated)]]></description>
+    <pubDate>Fri, 18 Dec 2026 00:06:49 GMT</pubDate>
+  </item>
+  <item>
+    <title>[astral-sh/uv] 0.14.0</title>
+    <link>https://github.com/astral-sh/uv/releases/tag/0.14.0</link>
+    <guid isPermaLink="true">https://github.com/astral-sh/uv/releases/tag/0.14.0</guid>
+    <description><![CDATA[## Release Notes
+
+Released on 2026-12-17.
+
+As uv matures, we're increasingly focused on making its behavior consistent and predictable. Since we released uv 0.13.0 in October, we've accumulated a number of changes that improve correctness, security, and reproducibility. With this release, we've also realized our long-standing goal of making uv's cache content-addressed, which provides significant space savings at scale.
+
+As in previous releases, we've marked many of these changes as breaking out of an abundance of caution. **We expect most users to be able to upgrade without making changes.**
+
+### Breaking changes
+
+- **Use content-addressed caching by default** (astral-sh/uv#23819, astral-sh/uv#23948)
+
+ Previously, uv cached separate copies of the same wheel when installed from different indexes. Now, uv stores a single copy based on the wheel's contents. On filesystems that support hardlinks, uv can also share identical files across wheels, which can significantly reduce disk usage.
+
+
+
+... (truncated)]]></description>
+    <pubDate>Thu, 17 Dec 2026 22:59:47 GMT</pubDate>
+  </item>
+  <item>
+    <title>[openai/codex] 0.179.0 (rust-v0.179.0)</title>
+    <link>https://github.com/openai/codex/releases/tag/rust-v0.179.0</link>
+    <guid isPermaLink="true">https://github.com/openai/codex/releases/tag/rust-v0.179.0</guid>
+    <description><![CDATA[## New Features
+
+- Press `Ctrl+X` then `o` to hide both sidebars and focus on the conversation without losing your draft. (#68006)
+- Use Vim-style motions to copy transcript text and press `Enter` to open links in select mode. (#67780, #67667)
+- Pin Cloud tasks in the agents overview, with device-local pins available when shared sections are unavailable. (#68016, #68029)
+- Open files and reveal them in your desktop file manager from the TUI sidebar on macOS and Linux. (#68082, #68294)
+- Expand individual commands within grouped transcript entries. (#68270)
+- Autocomplete MCP server names when using `/mcp login`. (#67641)
+
+## Bug Fixes
+
+- Require separate approval when retrying a sandboxed command without sandbox restrictions. (#67933)
+- Preserve read-only sandbox restrictions when accessing directories through symlinks. (#68036)
+- Restore MCP tools on subsequent turns after temporary HTTP startup failures. (#67948)
+- Keep mouse-wheel scrolling working when TUI mouse capture is disabled
+
+... (truncated)]]></description>
+    <pubDate>Thu, 17 Dec 2026 22:51:58 GMT</pubDate>
+  </item>
+  <item>
+    <title>[microsoft/TypeScript] vscode-typescript/v1.1.0</title>
+    <link>https://github.com/microsoft/TypeScript/releases/tag/vscode-typescript/v1.1.0</link>
+    <guid isPermaLink="true">https://github.com/microsoft/TypeScript/releases/tag/vscode-typescript/v1.1.0</guid>
+    <description><![CDATA[Bundles TypeScript 7.1.2 from commit 936387e23bdb49cda89ab1bd81b8e04b2a7eb077.]]></description>
+    <pubDate>Thu, 17 Dec 2026 22:49:26 GMT</pubDate>
+  </item>
   <item>
     <title>[cloudflare/workers-sdk] wrangler@4.176.0</title>
     <link>https://github.com/cloudflare/workers-sdk/releases/tag/wrangler%404.176.0</link>
@@ -31,50 +236,6 @@
 
 ... (truncated)]]></description>
     <pubDate>Thu, 17 Dec 2026 21:14:22 GMT</pubDate>
-  </item>
-  <item>
-    <title>[aws/aws-sdk-go-v2] Release (2026-12-17) (release-2026-12-17)</title>
-    <link>https://github.com/aws/aws-sdk-go-v2/releases/tag/release-2026-12-17</link>
-    <guid isPermaLink="true">https://github.com/aws/aws-sdk-go-v2/releases/tag/release-2026-12-17</guid>
-    <description><![CDATA[## General Highlights
-* **Dependency Update**: Bump minimum Go version to 1.25.
-* **Dependency Update**: Update to smithy-go v1.31.2.
-* **Dependency Update**: Updated to the latest SDK module versions
-
-## Module Highlights
-* `github.com/aws/aws-sdk-go-v2/feature/dynamodb/attributevalue`: [v1.21.32](feature/dynamodb/attributevalue/CHANGELOG.md#v12132-2026-12-17)
- * **Bug Fix**: Fix a panic in `Marshal` when encoding a slice or array whose element type is a named byte type, such as `type myByte byte`.
- * **Bug Fix**: Fix a panic when unmarshaling a binary attribute into a fixed-size byte array whose length differs from the value's. The bytes that fit are now copied and the rest of the array is zeroed.
-* `github.com/aws/aws-sdk-go-v2/feature/dynamodbstreams/attributevalue`: [v1.20.32](feature/dynamodbstreams/attributevalue/CHANGELOG.md#v12032-2026-12-17)
- * **Bug Fix**: Fix a panic in `Marshal` when encoding a slice or array whose element type is a named byte type, such as `type myByte by
-
-... (truncated)]]></description>
-    <pubDate>Thu, 17 Dec 2026 19:47:06 GMT</pubDate>
-  </item>
-  <item>
-    <title>[aws/aws-sdk-js-v3] v3.1193.0</title>
-    <link>https://github.com/aws/aws-sdk-js-v3/releases/tag/v3.1193.0</link>
-    <guid isPermaLink="true">https://github.com/aws/aws-sdk-js-v3/releases/tag/v3.1193.0</guid>
-    <description><![CDATA[#### 3.1193.0(2026-12-17)
-
-##### Chores
-
-* **codegen:** sync for event stream header bounds checks (#8487) (84ae1760)
-
-##### Documentation Changes
-
-* **client-iam:** Documentation update - AcquireRole returns an existing role created from the same template, or creates one if none exists. (142dd724)
-* **client-gamelift:** Amazon GameLift Servers now adds support for server SDK 5 and managed container fleets in the Amazon Web Services China Regions. (cdbf7486)
-
-##### New Features
-
-* **clients:** update client endpoints as of 2026-12-17 (43b36e99)
-* **client-iam-toolbox:** AWS IAM adds the TestRequestAuthorizationPolicies operation to test the effect of IAM policy updates in Access Troubleshooter. (e305c604)
-* **client-codedeploy:** Adds support for queuing CodeDeploy deployments when a deployment group already has a deployment in progress. (8d7ec871)
-* **client-dsql:** Added support for Amazon Aurora DSQL multi-Region clusters across three Regions, with no witness Region. Adds the multiR
-
-... (truncated)]]></description>
-    <pubDate>Thu, 17 Dec 2026 19:45:49 GMT</pubDate>
   </item>
   <item>
     <title>[semgrep/semgrep] Release v1.190.0 (v1.190.0)</title>
@@ -137,19 +298,6 @@
 
 ... (truncated)]]></description>
     <pubDate>Thu, 17 Dec 2026 17:58:54 GMT</pubDate>
-  </item>
-  <item>
-    <title>[bluesky-social/atproto] @atproto/repo@0.13.0</title>
-    <link>https://github.com/bluesky-social/atproto/releases/tag/%40atproto/repo%400.13.0</link>
-    <guid isPermaLink="true">https://github.com/bluesky-social/atproto/releases/tag/%40atproto/repo%400.13.0</guid>
-    <description><![CDATA[### Minor Changes
-
-- #6173 `adc9366` Thanks @matthieusieben! - **A PDS with an S3 blob store now needs `s3:ListBucket` on its bucket**, to list a deleted account's objects. Without it, account deletions still succeed, but the PDS removes none of their data, and a deleted DID can't be created on it again, until the permission is granted. Each attempt logs an error that names the permission.
- 
- Make account deletion durable. Deleting an account hides its actor store with an atomic rename, sequences its tombstone, then deletes its rows, each step idempotent so that a failed deletion is finished by retrying it. A sweep then removes the hidden store and the account's blobs, retrying until it succeeds, and a DID can't be re-created while its store is hidden. `com.atproto.admin.deleteAccount` no longer sequences a tombstone for a DID with nothing to delete, and deletes a store without an account only once it has gone unchanged for 10 minutes, since a more recent one may belong to an account b
-
-... (truncated)]]></description>
-    <pubDate>Thu, 17 Dec 2026 13:34:19 GMT</pubDate>
   </item>
   <item>
     <title>[googleapis/google-cloud-go] storage: v1.72.0 (storage/v1.72.0)</title>
@@ -319,44 +467,6 @@ Colossal-AI now brings end-to-end **World Model training** and **Ascend 910B NPU
 
 * **bigtable:** wire Cloud Bigtable gRPC services (#965) (a6b2e0b), closes #38]]></description>
     <pubDate>Wed, 16 Dec 2026 02:31:47 GMT</pubDate>
-  </item>
-  <item>
-    <title>[microsoft/apm] v0.42.0</title>
-    <link>https://github.com/microsoft/apm/releases/tag/v0.42.0</link>
-    <guid isPermaLink="true">https://github.com/microsoft/apm/releases/tag/v0.42.0</guid>
-    <description><![CDATA[<!-- Release notes generated using configuration in .github/release.yml at v0.42.0 -->
-
-## What's Changed
-### 🔧 Other Changes
-* apm 0.42 train 043 by @danielmeppiel in 
-* fix(install): user-scope skill folder follow-ups for bundles and skills HOME paths by @danielmeppiel in 
-* test(policy): count the required-graph walk instead of timing it by @danielmeppiel in 
-* fix(prune): write each row's depth from its recorded parent by @danielmeppiel in 
-* fix(update): a declined interactive update leaves .gitattributes untouched by @danielmeppiel in 
-* refactor(install): move the run's environment-read log out of verdict_record.py by @danielmeppiel in 
-* feat(scripts): release scorecard for the 1.0 criteria (#6276) by @danielmeppiel in 
-* fix(update): evaluate the verified marketplace source under policy like install by @danielmeppiel in 
-* feat(audit): attribute CI policy violations to their source policies by @danielmeppiel in 
-* feat(policy): APM_POLICY_SOURCE selects a policy source instea
-
-... (truncated)]]></description>
-    <pubDate>Tue, 15 Dec 2026 23:15:29 GMT</pubDate>
-  </item>
-  <item>
-    <title>[openai/codex] 0.178.0 (rust-v0.178.0)</title>
-    <link>https://github.com/openai/codex/releases/tag/rust-v0.178.0</link>
-    <guid isPermaLink="true">https://github.com/openai/codex/releases/tag/rust-v0.178.0</guid>
-    <description><![CDATA[## New Features
-
-- New chats default to GPT-6.3 Astra for eligible consumer and business accounts with no model configured. Choose **Try in this thread** to switch without changing your saved default. (#67276, #67370, #67380)
-- In supported chats, run `/goal` on its own, then send your task. Use `/persistent` to toggle Persistent mode and `Tab` to steer the current turn, even while it sleeps. (#67312, #67313, #67314, #67315)
-- Windows users can now open Cloud chats through the experimental `/agents` integration. In Cloud chats, type `$` to choose uploaded skills, built-in ChatGPT skills, or skills from installed plugins. (#66826, #66867, #66941, #67294)
-- Choose a custom MCP footer from `/statusline` in local chats without enabling an experimental setting or restarting Codex. (#66774)
-- `/status` shows monthly spending for supported providers and gateways. Codex warns you at 70% and 85% of your spending limit. (#66752, #66772, #66783)
-- `codex exec --json` reports previously missing to
-
-... (truncated)]]></description>
-    <pubDate>Tue, 15 Dec 2026 22:13:51 GMT</pubDate>
   </item>
   <item>
     <title>[Seldaek/monolog] 3.14.0</title>
@@ -682,30 +792,6 @@ These artifacts have build pro
     <pubDate>Sat, 12 Dec 2026 20:32:51 GMT</pubDate>
   </item>
   <item>
-    <title>[OpenHands/OpenHands] v1.54.0</title>
-    <link>https://github.com/OpenHands/OpenHands/releases/tag/v1.54.0</link>
-    <guid isPermaLink="true">https://github.com/OpenHands/OpenHands/releases/tag/v1.54.0</guid>
-    <description><![CDATA[## 1.54.0 (2026-12-12)
-
-<!-- Release notes generated using configuration in .github/release.yml at main -->
-
-## What's Changed
-### Features
-* feat(projects): keep Projects' own profiles out of normal conversations' pickers by @enyst in 
-* feat(git-panel): use the self-hosted GitLab host for merge requests, issues, and links by @neubig in 
-* feat(acp): surface all SDK ACP providers and generalize model discovery by @neubig in 
-* feat(settings): set a default conversation budget on a new Conversation limits page by @neubig in 
-### Bug Fixes
-* fix(automations): label the webhook URL plainly in Edit event source by @enyst in 
-* fix(chat): keep Show Agent Tools & Metadata off Home after leaving a conversation by @enyst in 
-* fix(automations): wrap long event source names in their card and the Delete dialog by @enyst in 
-* fix(automations): leave optional integrations out of the connect count and pluralize it by @liamcuster in 
-* fix(chat): link the composer git chips to the self-hosted GitL
-
-... (truncated)]]></description>
-    <pubDate>Sat, 12 Dec 2026 19:42:56 GMT</pubDate>
-  </item>
-  <item>
     <title>[fastapi/fastapi] 0.168.0</title>
     <link>https://github.com/fastapi/fastapi/releases/tag/0.168.0</link>
     <guid isPermaLink="true">https://github.com/fastapi/fastapi/releases/tag/0.168.0</guid>
@@ -986,71 +1072,6 @@ xattr -dr com.apple.quarantine PPSSPPSDL.app.
 
 This will be fixed for future releases.]]></description>
     <pubDate>Wed, 09 Dec 2026 13:58:58 GMT</pubDate>
-  </item>
-  <item>
-    <title>[nodejs/node] 2026-12-09, Version 26.15.0 &apos;Lithium&apos; (LTS), @aduh95 (v26.15.0)</title>
-    <link>https://github.com/nodejs/node/releases/tag/v26.15.0</link>
-    <guid isPermaLink="true">https://github.com/nodejs/node/releases/tag/v26.15.0</guid>
-    <description><![CDATA[This is a security release.
-
-### Notable Changes
-
-* (CVE-2026-143941) http2: keep FileHandle alive during in-flight reads (Paolo Insogna) – High
-* (CVE-2026-143942) tls: reset authorized when renegotiating (Tim Perry) – High
-* (CVE-2026-143943) tls: handle bracketed IPv6 server identities (Paolo Insogna) – High
-* (CVE-2026-143948) crypto: avoid prompts when parsing public PEM (Filip Skokan) – High
-* (CVE-2026-143884) http2: detect termination after GOAWAY is sent (Antoine du Hamel) – Medium
-* (CVE-2026-143936) http2: retain inbound DATA memory until consumed (Paolo Insogna) – Medium
-* (CVE-2026-143937) tls: disable resumption for PSK servers with no session id context (Paolo Insogna) – Medium
-* (CVE-2026-143938) tls: treat an explicit empty ca list as own trust store (Paolo Insogna) – Medium
-* (CVE-2026-143940) tls: apply crl of a certificate-less context (Paolo Insogna) – Medium
-* (CVE-2026-143946) fs: harden the one-round-trip read and write jobs (Mohamed Sayed) – Medium
-* (CVE-2026-
-
-... (truncated)]]></description>
-    <pubDate>Wed, 09 Dec 2026 08:56:45 GMT</pubDate>
-  </item>
-  <item>
-    <title>[MasterKale/SimpleWebAuthn] v14.2.0</title>
-    <link>https://github.com/MasterKale/SimpleWebAuthn/releases/tag/v14.2.0</link>
-    <guid isPermaLink="true">https://github.com/MasterKale/SimpleWebAuthn/releases/tag/v14.2.0</guid>
-    <description><![CDATA[**Changes:**
-
-- **[server]** `generateRegistrationOptions` now includes ES384 (ECDSA with P-384) in its default list of supported public key algorithms, preferred over EdDSA, ES256, and RS256. ML-DSA-44 remains the most preferred algorithm in runtimes that support PQC (#842)
-- **[browser]** `startRegistration` and `startAuthentication` have gained new `overrideCreateOptions` and `overrideGetOptions` arguments, respectively, to modify the raw options that these methods are preparing to pass to WebAuthn. These "escape hatches" make it possible to use newer OS and browser passkey features, like Chrome's Immediate UI mode, that are not yet part of the WebAuthn spec. See for more info (#840)
-- **[server]** `verifyRegistrationResponse` now checks `crossOrigin` and `topOrigin` like `verifyAuthenticationResponse` does, and accepts a similar, new `expectedTopOrigin` argument. Cross-origin responses that report a `topOrigin` will be rejected unless it matches `expectedTopOrigin`. See for mor
-
-... (truncated)]]></description>
-    <pubDate>Tue, 08 Dec 2026 20:54:38 GMT</pubDate>
-  </item>
-  <item>
-    <title>[sveltejs/kit] @sveltejs/adapter-cloudflare@10.0.0</title>
-    <link>https://github.com/sveltejs/kit/releases/tag/%40sveltejs/adapter-cloudflare%4010.0.0</link>
-    <guid isPermaLink="true">https://github.com/sveltejs/kit/releases/tag/%40sveltejs/adapter-cloudflare%4010.0.0</guid>
-    <description><![CDATA[### Major Changes
-
-- breaking: configure Cloudflare Workers deployments with `cloudflare.config.ts` instead of a Wrangler configuration file (#17707)
-
-- breaking: require `@sveltejs/kit` 3.4.0 or later (#17899)
-
-- breaking: replace the `platformProxy` option with `persistState` and `remoteBindings` (#17707)
-
-- breaking: remove the `config` option. The adapter reads `cloudflare.config.ts` from the root of your Vite project (#17707)
-
-- breaking: store the data of local bindings in `<path>/v3` during `vite dev`, same as `vite preview` (#17900)
-
-### Patch Changes
-
-- Updated dependencies:
- - @sveltejs/kit@3.5.2]]></description>
-    <pubDate>Tue, 08 Dec 2026 15:11:29 GMT</pubDate>
-  </item>
-  <item>
-    <title>[denoland/rusty_v8] v158.1.0</title>
-    <link>https://github.com/denoland/rusty_v8/releases/tag/v158.1.0</link>
-    <guid isPermaLink="true">https://github.com/denoland/rusty_v8/releases/tag/v158.1.0</guid>
-    <description><![CDATA[No release notes provided.]]></description>
-    <pubDate>Tue, 08 Dec 2026 12:11:08 GMT</pubDate>
   </item>
 </channel>
 </rss>
