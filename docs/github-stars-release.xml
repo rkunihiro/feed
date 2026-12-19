@@ -5,8 +5,146 @@
   <link>https://github.rkunihiro.dev/</link>
   <description>Recent releases from repositories starred by rkunihiro</description>
   <language>ja</language>
-  <lastBuildDate>Fri, 18 Dec 2026 22:01:18 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 19 Dec 2026 22:01:11 GMT</lastBuildDate>
   <atom:link href="https://github.rkunihiro.dev/feed/github-stars-release.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>[nanaism/yomiyasu] v3.6.0</title>
+    <link>https://github.com/nanaism/yomiyasu/releases/tag/v3.6.0</link>
+    <guid isPermaLink="true">https://github.com/nanaism/yomiyasu/releases/tag/v3.6.0</guid>
+    <description><![CDATA[yomiyasu v3.6.0 を公開しました。
+v3.5.1 のあとにいただいた issue と PR をまとめたバージョンです。
+kfsky さんの PR #105 と yutaro1985 さんの PR #103 を取り込み、Nigreb さんの issue #104 を直しました。
+lint の指摘が増えるので、マイナーバージョンにしています。推敲の手順（SKILL.md と references）は、references/calques.md に「枝」の項目を足したほかは v3.5.1 のままです。
+
+## 背景と課題
+
+### 「枝」と書いた branch
+
+lint は英語をそのまま訳した言い方（直訳語）に info の指摘を出します。木の枝と見分けるため、「枝」（branch）には同じ文に git の語（git、main、マージなど）があるときだけ指摘を出していました。
+
+kfsky さんから、手元のコーディングエージェントの返答には「作業用の枝は feature/x で、まだコミットしていません。」のように git の語を書かずに「枝」を使う文が多いという報告（issue #81）と、直す PR をいただきました。
+
+### 24時制に直した時刻
+
+diff は、推敲で数値が消えたり入れ替わったりすると、意味が変わる恐れとして知らせます。「午後3時」を「15時」に直しただけの推敲には知らせないように、午前・午後の時刻と24時制の時刻を突き合わせています。
+
+yutaro1985 さんから、この突き合わせで見落とす2つの形の報告と、直す PR をいただきました。1つは「小学生は午後3時、中学生は午後6時」を「小学生は18 時、中学生は15 時」にした入れ替えで、数と「時」のあいだに空白がある行末の時刻を時刻と読んでいませんでした。もう1つは受付と説明会の「午後2時」を「14時」にまとめた推敲で、別の文の懇親会の「午後5時」を消した形です。
+
+### タブで字下げしたコードの囲み
+
+lint、diff、check は Markdown のコードの囲みの中をコードとして読み、文の検査や意味の比較から外します。
+
+Nigreb さんから、リスト項目の中の空行のあとにタブで字下げして開いた囲みでは、空白2つか3つで字下げしたコードの行を本文と読むという報告を
+
+... (truncated)]]></description>
+    <pubDate>Sat, 19 Dec 2026 16:12:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>[sveltejs/svelte] svelte@5.62.0</title>
+    <link>https://github.com/sveltejs/svelte/releases/tag/svelte%405.62.0</link>
+    <guid isPermaLink="true">https://github.com/sveltejs/svelte/releases/tag/svelte%405.62.0</guid>
+    <description><![CDATA[### Minor Changes
+
+- feat: mark `EventDispatcher`, `hydrate`'s `events` option and `on:` properties in `svelte/elements` as deprecated (#19717)
+
+- feat: allow `$state` and `$derived` in computed class fields (#19817)
+
+- feat: deprecate actions (`use:`) in favour of attachments (`{@attach ...}`) (#19743)
+
+- feat: deprecate `compatibility.componentApi` and `SvelteComponent`, and warn about legacy component construction in expressions (#19716)
+
+- feat: warn about deprecated Svelte syntax in both legacy and runes mode (#19713)
+
+- feat: deprecate the unused `filename` option of `parse` and explicit requests for the legacy AST in `parse` and `compile` (#19718)
+
+- feat: deprecate `class:` directives in favour of the `class` attribute (#19714)
+
+- feat: deprecate `{#await ...}` blocks when `experimental.async` is enabled (#19710)
+
+- feat: deprecate legacy mode (#19712)
+
+- feat: add `onAnimationFrame` lifecycle function (#14594)
+
+### Patch Changes
+
+- fix: prevent deferred block updates from repl
+
+... (truncated)]]></description>
+    <pubDate>Sat, 19 Dec 2026 14:02:39 GMT</pubDate>
+  </item>
+  <item>
+    <title>[oven-sh/bun] Bun v1.5 (bun-v1.5.0)</title>
+    <link>https://github.com/oven-sh/bun/releases/tag/bun-v1.5.0</link>
+    <guid isPermaLink="true">https://github.com/oven-sh/bun/releases/tag/bun-v1.5.0</guid>
+    <description><![CDATA[To install Bun v1.5
+```bash
+curl -fsSL | bash
+# or you can use npm
+# npm install -g bun
+```
+
+Windows:
+```bash
+powershell -c "irm bun.com/install.ps1|iex"
+```
+
+To upgrade to Bun v1.5.0:
+```bash
+bun upgrade
+```
+
+Read the blog post:
+<a href="">
+<img width="1200" height="630" alt="Bun 1.5" src="" />
+</a>
+
+### Thank you
+
+Bun is free, open source, and MIT-licensed. We receive a lot of contributions from the community, and we'd like to thank everyone who fixed a bug or contributed since Bun v1.4.
+
+- @0xh3x
+- @1cedsoda
+- @alex-mextner
+- @alii
+- @ankur-arch
+- @aphrody-dev
+- @Artoria2e5
+- @bompus
+- @C0casio45
+- @cirospaciari
+- @CliffLin
+- @davidhevn
+- @deepshekhardas
+- @Dex4Sure
+- @dylan-conway
+- @eastlondoner
+- @EffortlessSteven
+- @eriklangille
+- @filipesarturi
+- @fredluz
+- @gerardp
+- @gohryt
+- @himself65
+- @hughescr
+- @ig-ant
+- @Jarred-Sumner
+- @jdjkelly
+- @jecquas
+- @jobansd
+- @jvitormelo
+- @kernoeb
+- @KilianB
+- @MarshallOfSound
+- @Neekoras
+- @nikeee
+- @nikelborm
+- @ousamabenyounes
+- @pjb3
+- 
+
+... (truncated)]]></description>
+    <pubDate>Fri, 18 Dec 2026 22:02:22 GMT</pubDate>
+  </item>
   <item>
     <title>[OpenHands/OpenHands] v1.57.0</title>
     <link>https://github.com/OpenHands/OpenHands/releases/tag/v1.57.0</link>
@@ -502,6 +640,22 @@ Colossal-AI now brings end-to-end **World Model training** and **Ascend 910B NPU
     <pubDate>Tue, 15 Dec 2026 21:34:07 GMT</pubDate>
   </item>
   <item>
+    <title>[lineofflight/frankfurter] v2.7.0</title>
+    <link>https://github.com/lineofflight/frankfurter/releases/tag/v2.7.0</link>
+    <guid isPermaLink="true">https://github.com/lineofflight/frankfurter/releases/tag/v2.7.0</guid>
+    <description><![CDATA[### Added
+
+- Central banks of Albania (BSH), Bangladesh (BB), Barbados (CBB), Belize (CBBZ), Bhutan (RMA), Bulgaria (BNB), Cabo Verde (BCVCV), the Dominican Republic (BCRD), Ghana (BOG), Guinea (BCRG), Honduras (BCH), Iran (CBIIR), Laos (BOL), Libya (CBL), Nicaragua (BCN), Peru (BCRP), São Tomé and Príncipe (BCSTP), Saudi Arabia (SAMA), Serbia (NBS), the UAE (CBUAE) and Uganda (BOU) as data providers.
+- Customs and tax authorities of India (CBIC), Mauritius (MRA), New Zealand (NZCS), Switzerland (ESTV) and Uganda (URA) as data providers.
+- Coin Metrics (CM) and the Japan Virtual and Crypto assets Exchange Association (JVCEA) as data providers, adding crypto assets with CME futures or a CME CF Reference Rate, plus USDT and USDC. (#785)
+- Barbadian dollar, Belize dollar and São Tomé and Príncipe dobra pegs.
+- Cash and banknote rates as datasets `TCMB.BANKNOTE`, `DAB.CASH` and `BCT.BUREAU`. (#803)
+- Provider datasets, such as NBP's Table A and B, in `providers=` and provider rate routes. 
+
+... (truncated)]]></description>
+    <pubDate>Tue, 15 Dec 2026 16:39:59 GMT</pubDate>
+  </item>
+  <item>
     <title>[uxfront-com/styleframe] @styleframe/scanner@3.3.0</title>
     <link>https://github.com/uxfront-com/styleframe/releases/tag/%40styleframe/scanner%403.3.0</link>
     <guid isPermaLink="true">https://github.com/uxfront-com/styleframe/releases/tag/%40styleframe/scanner%403.3.0</guid>
@@ -695,39 +849,6 @@ Colossal-AI now brings end-to-end **World Model training** and **Ascend 910B NPU
 
 ... (truncated)]]></description>
     <pubDate>Sun, 13 Dec 2026 09:29:02 GMT</pubDate>
-  </item>
-  <item>
-    <title>[sveltejs/svelte] svelte@5.61.0</title>
-    <link>https://github.com/sveltejs/svelte/releases/tag/svelte%405.61.0</link>
-    <guid isPermaLink="true">https://github.com/sveltejs/svelte/releases/tag/svelte%405.61.0</guid>
-    <description><![CDATA[### Minor Changes
-
-- feat: read latest values in teardown functions with `$state.eager(...)` (#19500)
-
-### Patch Changes
-
-- fix: defer scheduling effects in pending batches until they are processed (#19572)
-
-- fix: detach nested `$effect.root` instead of destroying it when a block effect re-runs (#19657)
-
-- fix: preserve direct effect self-invalidation when sibling deriveds are connected (#19645)
-
-- fix: relax `Bindings` generic in `Component` to prevent giant unions (#19638)
-
-- fix: prevent an effect teardown from running twice when it destroys its own root (#19577)
-
-- chore: warn that `flushSync` will become a no-op in invalid positions in Svelte 6 (#19647)
-
-- fix: reject `fork.commit` with `fork_timing` when called inside an effect or blocked flush context (#19659)
-
-- fix: preserve unused selector comment endings when removing functional global selectors (#19655)
-
-- fix: guard against null batch in `schedule_effect` (#18863)
-
-- fix: remove unnecessary spaces from element/component t
-
-... (truncated)]]></description>
-    <pubDate>Sun, 13 Dec 2026 01:17:40 GMT</pubDate>
   </item>
   <item>
     <title>[sindresorhus/eslint-plugin-unicorn] v81.0.0</title>
@@ -999,79 +1120,6 @@ Report bugs on GitHub after checking that they haven't been reported:
 
 - **Download (GitHub):** Expand **Assets** below]]></description>
     <pubDate>Thu, 10 Dec 2026 19:16:23 GMT</pubDate>
-  </item>
-  <item>
-    <title>[github/spec-kit] Spec Kit - 1.5.0 (v1.5.0)</title>
-    <link>https://github.com/github/spec-kit/releases/tag/v1.5.0</link>
-    <guid isPermaLink="true">https://github.com/github/spec-kit/releases/tag/v1.5.0</guid>
-    <description><![CDATA[## Install
-
-```bash
-uv tool install specify-cli --from git+
-specify init my-project
-```
-
-## Deprecation
-
-PowerShell 5.1 support is deprecated. The next minor release will require PowerShell 7 or later.
-
-## What's Changed
-
-- chore: bump version to 1.5.0
-- Clarify PowerShell support in installation guides (#5789)
-- feat: deprecate Windows PowerShell 5.1 support (#5788)
-- docs: clarify workflow resume coordination (#5787)
-- Add CodeNeter to the community integrations catalog (#5786)
-- Treat trailing-whitespace YAML opening delimiters as front matter in rep (#5779)
-- fix: require the feature spec before generating a checklist (#5785)
-- Update DocGuard — CDD Enforcement to v0.52.0 (#5784)
-- Update Checkwright extension to v0.77.0 (#5783)
-- Add EPIC Framework Spec Quality extension to community catalog (#5777)
-- Update Quality Gates (Enforcement Layer) extension to v0.7.1 (#5775)
-- Update Checkwright extension to v0.76.0 (#5774)
-- Update Checkwright extension to v0.7
-
-... (truncated)]]></description>
-    <pubDate>Wed, 09 Dec 2026 23:04:14 GMT</pubDate>
-  </item>
-  <item>
-    <title>[sindresorhus/got] v16.3.0</title>
-    <link>https://github.com/sindresorhus/got/releases/tag/v16.3.0</link>
-    <guid isPermaLink="true">https://github.com/sindresorhus/got/releases/tag/v16.3.0</guid>
-    <description><![CDATA[### Improvements
-
-- Support HTTP/2 over Unix sockets and accept already-connected TLS sockets from `createConnection` with certificate verification enabled by default.
-- Apply `timeout.read` to responses returned directly by hooks or custom request functions.
-- Improve TypeScript inference for `got.extend` and make response body fields optional on errors when Got could not read the body.
-- GET requests with a body and uploads written directly to `got.stream` now bypass the cache. Cached responses, including entries revalidated with a `304`, no longer update the cookie jar.
-
-### Fixes
-
-- Fix HTTP/2 session reuse, TLS hostname handling, and cleanup after cancellation or `GOAWAY`.
-- Preserve redirect history across retries and refresh body headers when a hook replaces the upload.
-- Fix cache key collisions between distinct request URLs and preserve conditional headers during revalidation.
-- Fix pagination with `prefixUrl` alone and skip the delay when `backoff` is `0`.
-- Fix 
-
-... (truncated)]]></description>
-    <pubDate>Wed, 09 Dec 2026 19:22:59 GMT</pubDate>
-  </item>
-  <item>
-    <title>[hrydgard/ppsspp] v2.0</title>
-    <link>https://github.com/hrydgard/ppsspp/releases/tag/v2.0</link>
-    <guid isPermaLink="true">https://github.com/hrydgard/ppsspp/releases/tag/v2.0</guid>
-    <description><![CDATA[PPSSPP is a cross-platform PSP emulator. See the release announcement for what's new, and the downloads page for all platforms.
-
-NOTE: It's recommended to use the official downloads on instead of these.
-
-NOTE: If you still want to run the Mac DMG from here:
-
-```
-xattr -dr com.apple.quarantine PPSSPPSDL.app.
-```
-
-This will be fixed for future releases.]]></description>
-    <pubDate>Wed, 09 Dec 2026 13:58:58 GMT</pubDate>
   </item>
 </channel>
 </rss>
