@@ -5,8 +5,73 @@
   <link>https://github.rkunihiro.dev/</link>
   <description>Recent releases from repositories starred by rkunihiro</description>
   <language>ja</language>
-  <lastBuildDate>Sat, 19 Dec 2026 22:01:11 GMT</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 22:02:33 GMT</lastBuildDate>
   <atom:link href="https://github.rkunihiro.dev/feed/github-stars-release.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>[tokio-rs/tokio] Tokio v1.55.0 (tokio-1.55.0)</title>
+    <link>https://github.com/tokio-rs/tokio/releases/tag/tokio-1.55.0</link>
+    <guid isPermaLink="true">https://github.com/tokio-rs/tokio/releases/tag/tokio-1.55.0</guid>
+    <description><![CDATA[# 1.55.0 (December 20th, 2026)
+
+The 1.55.0 release includes all changes up to 1.54.2.
+
+The `full` feature no longer enables `parking_lot`. To keep using `parking_lot`,
+enable it explicitly. The update to `parking_lot` 0.13 raises the MSRV to 1.95
+when this feature is enabled. ([#8745])
+
+### Added
+
+- macros: support `#[cfg(...)]` on `select!` branches ([#8374])
+- net: add `TcpListener::take_error` ([#8730])
+- net: add `unix::Permissions` and `unix::mode_t`, and support `UnixSocket::set_permissions` on Linux and Android ([#8381])
+- sync: add `RwLock::blocking_read_owned` and `RwLock::blocking_write_owned` ([#8684])
+- sync: add `SetOnce::get_mut` ([#8686])
+- time: add `Interval::deadline` ([#8732])
+- wasm: support the `net` feature on Emscripten ([#8438])
+- wasm: support the `wasm32-wasip3` target ([#8818], [#8820])
+
+### Changed
+
+- fs: use `std::fs::exists` in `try_exists` ([#8651])
+- io: deprecate `tokio::io::simplex` in favor of `tokio_util::io::simplex::new` ([#8652])
+- io: only valida
+
+... (truncated)]]></description>
+    <pubDate>Sun, 20 Dec 2026 19:47:45 GMT</pubDate>
+  </item>
+  <item>
+    <title>[sveltejs/svelte] svelte@5.63.0</title>
+    <link>https://github.com/sveltejs/svelte/releases/tag/svelte%405.63.0</link>
+    <guid isPermaLink="true">https://github.com/sveltejs/svelte/releases/tag/svelte%405.63.0</guid>
+    <description><![CDATA[### Minor Changes
+
+- feat: warn about autoplaying `<audio>` and `<video>` elements that are not muted (#19871)
+
+- feat: add `$state.deep` and `$derived.deep` for explicitly deep reactive state and derived values (#19750)
+
+### Patch Changes
+
+- fix: analyze block binding defaults and wait for their async dependencies (#19858)
+
+- fix: reject await expressions in synchronous block and derived destructuring patterns (#19852)
+
+- fix: reject uncalled runes passed as function arguments (#19856)
+
+- fix: warn about every string that contains bidirectional control characters (#19887)
+
+- perf: visit each derived once when marking reactions after a write (#19862)
+
+- fix: preserve nullish and async derived overrides during server rendering (#19854)
+
+- fix: check every `<track>` of a `<video>` for captions in `a11y_media_has_caption` (#19876)
+
+- fix: keep form bindings in sync when a control is named `elements` (#19844)
+
+- fix: keep assignments to inherited keys like `toString` on state proxies (#197
+
+... (truncated)]]></description>
+    <pubDate>Sun, 20 Dec 2026 17:08:28 GMT</pubDate>
+  </item>
   <item>
     <title>[nanaism/yomiyasu] v3.6.0</title>
     <link>https://github.com/nanaism/yomiyasu/releases/tag/v3.6.0</link>
@@ -38,39 +103,6 @@ Nigreb さんから、リスト項目の中の空行のあとにタブで字下�
 
 ... (truncated)]]></description>
     <pubDate>Sat, 19 Dec 2026 16:12:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>[sveltejs/svelte] svelte@5.62.0</title>
-    <link>https://github.com/sveltejs/svelte/releases/tag/svelte%405.62.0</link>
-    <guid isPermaLink="true">https://github.com/sveltejs/svelte/releases/tag/svelte%405.62.0</guid>
-    <description><![CDATA[### Minor Changes
-
-- feat: mark `EventDispatcher`, `hydrate`'s `events` option and `on:` properties in `svelte/elements` as deprecated (#19717)
-
-- feat: allow `$state` and `$derived` in computed class fields (#19817)
-
-- feat: deprecate actions (`use:`) in favour of attachments (`{@attach ...}`) (#19743)
-
-- feat: deprecate `compatibility.componentApi` and `SvelteComponent`, and warn about legacy component construction in expressions (#19716)
-
-- feat: warn about deprecated Svelte syntax in both legacy and runes mode (#19713)
-
-- feat: deprecate the unused `filename` option of `parse` and explicit requests for the legacy AST in `parse` and `compile` (#19718)
-
-- feat: deprecate `class:` directives in favour of the `class` attribute (#19714)
-
-- feat: deprecate `{#await ...}` blocks when `experimental.async` is enabled (#19710)
-
-- feat: deprecate legacy mode (#19712)
-
-- feat: add `onAnimationFrame` lifecycle function (#14594)
-
-### Patch Changes
-
-- fix: prevent deferred block updates from repl
-
-... (truncated)]]></description>
-    <pubDate>Sat, 19 Dec 2026 14:02:39 GMT</pubDate>
   </item>
   <item>
     <title>[oven-sh/bun] Bun v1.5 (bun-v1.5.0)</title>
@@ -1100,26 +1132,6 @@ Learn more about conditional retries and retry strategies.
 
 ... (truncated)]]></description>
     <pubDate>Thu, 10 Dec 2026 20:33:27 GMT</pubDate>
-  </item>
-  <item>
-    <title>[godotengine/godot] 4.8-stable</title>
-    <link>https://github.com/godotengine/godot/releases/tag/4.8-stable</link>
-    <guid isPermaLink="true">https://github.com/godotengine/godot/releases/tag/4.8-stable</guid>
-    <description><![CDATA[**Godot 4.8** is a feature release improving upon the previous version in many aspects, such as usability and performance. Feature releases also contain new features, but preserve compatibility with previous releases.
-
-Report bugs on GitHub after checking that they haven't been reported:
-- 
-
-----
-
-- Release notes
-- Complete changelog
-- Curated changelog
-
-----
-
-- **Download (GitHub):** Expand **Assets** below]]></description>
-    <pubDate>Thu, 10 Dec 2026 19:16:23 GMT</pubDate>
   </item>
 </channel>
 </rss>
