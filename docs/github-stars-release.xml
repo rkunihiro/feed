@@ -5,8 +5,172 @@
   <link>https://github.rkunihiro.dev/</link>
   <description>Recent releases from repositories starred by rkunihiro</description>
   <language>ja</language>
-  <lastBuildDate>Sun, 20 Dec 2026 22:02:33 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 22:01:26 GMT</lastBuildDate>
   <atom:link href="https://github.rkunihiro.dev/feed/github-stars-release.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>[withastro/astro] @astrojs/netlify@8.3.0</title>
+    <link>https://github.com/withastro/astro/releases/tag/%40astrojs/netlify%408.3.0</link>
+    <guid isPermaLink="true">https://github.com/withastro/astro/releases/tag/%40astrojs/netlify%408.3.0</guid>
+    <description><![CDATA[### Minor Changes
+
+- #19065 `c977bda` Thanks @hrishikesh-k! - Adds an `onDemandRendering` option. Set it to `'server'` to serve on-demand rendered pages with Netlify Server instead of a Netlify Function.
+ 
+ ```js
+ // astro.config.mjs
+ import netlify from '@astrojs/netlify';
+ import { defineConfig } from 'astro/config';
+ 
+ export default defineConfig({
+ output: 'server',
+ adapter: netlify({ onDemandRendering: 'server' }),
+ });
+ ```
+ 
+ Netlify Server runs your site as a long-lived Node.js process, so module-level state such as connection pools and caches is kept between requests. The adapter emits the server through the Netlify Frameworks API in `.netlify/v2/server/`, so your project must not have its own server entry file in `netlify/server/`.
+ 
+ To configure the server, pass an object instead. Each setting takes precedence over the same setting in the `[server]` section of `netlify.toml`:
+ 
+ ```js
+ adapter: netlify({
+ onDemandRendering: {
+ type: 'server',
+ region: 'fra',
+ size: 'medium
+
+... (truncated)]]></description>
+    <pubDate>Mon, 21 Dec 2026 21:25:55 GMT</pubDate>
+  </item>
+  <item>
+    <title>[aws/aws-sdk-go-v2] Release (2026-12-21) (release-2026-12-21)</title>
+    <link>https://github.com/aws/aws-sdk-go-v2/releases/tag/release-2026-12-21</link>
+    <guid isPermaLink="true">https://github.com/aws/aws-sdk-go-v2/releases/tag/release-2026-12-21</guid>
+    <description><![CDATA[## Module Highlights
+* `github.com/aws/aws-sdk-go-v2/feature/rds/auth`: [v1.7.20](feature/rds/auth/CHANGELOG.md#v1720-2026-12-21)
+ * **Documentation**: Update the developer guide link in the `feature/rds/auth` package documentation.
+* `github.com/aws/aws-sdk-go-v2/service/connecthealth`: [v1.19.0](service/connecthealth/CHANGELOG.md#v1190-2026-12-21)
+ * **Feature**: Amazon Connect Health adds baseSectionsToInclude to CustomTemplate. A custom note template can now keep some or all standard sections of its base template and only give instructions for sections it rewrites or adds.
+* `github.com/aws/aws-sdk-go-v2/service/continuum`: [v1.5.0](service/continuum/CHANGELOG.md#v150-2026-12-21)
+ * **Feature**: Adds optional accessToken to GitHubConfiguration in CreateIntegration for GitHub fine-grained access tokens. Adds optional sourceRepository to GetCodeFinding, ListCodeFindings, GetCodeIssue and ListCodeIssues. Enables tagging for Continuum environments and collectors.
+* `github.com/aws/aws-
+
+... (truncated)]]></description>
+    <pubDate>Mon, 21 Dec 2026 19:38:06 GMT</pubDate>
+  </item>
+  <item>
+    <title>[aws/aws-sdk-js-v3] v3.1195.0</title>
+    <link>https://github.com/aws/aws-sdk-js-v3/releases/tag/v3.1195.0</link>
+    <guid isPermaLink="true">https://github.com/aws/aws-sdk-js-v3/releases/tag/v3.1195.0</guid>
+    <description><![CDATA[#### 3.1195.0(2026-12-21)
+
+##### Documentation Changes
+
+* **client-route53resolver:** Documentation updates for Route 53 Resolver on Outposts and DNS Firewall AutoAllowlist. (e058deff)
+
+##### New Features
+
+* **clients:** update client endpoints as of 2026-12-21 (8490e4dc)
+* **client-securityhub:** Introducing AWS Security Hub Extended Auto Deployment, which lets you set up an Extended plan partner product and deploy its security capabilities to the accounts in your organization from Security Hub, with deployment status in one place. (8c6ff269)
+* **client-connecthealth:** Amazon Connect Health adds baseSectionsToInclude to CustomTemplate. A custom note template can now keep some or all standard sections of its base template and only give instructions for sections it rewrites or adds. (6a9a04d9)
+* **client-workspaces:** Adds SelectedSnapshotTimestamp to RestoreWorkspace and RebuildWorkspaces, so customers can restore or rebuild a WorkSpace from a specific snapshot. DescribeWorkspaceSnaps
+
+... (truncated)]]></description>
+    <pubDate>Mon, 21 Dec 2026 19:36:39 GMT</pubDate>
+  </item>
+  <item>
+    <title>[oxc-project/oxc] oxlint v1.99.0 (oxlint_v1.99.0)</title>
+    <link>https://github.com/oxc-project/oxc/releases/tag/oxlint_v1.99.0</link>
+    <guid isPermaLink="true">https://github.com/oxc-project/oxc/releases/tag/oxlint_v1.99.0</guid>
+    <description><![CDATA[### 💥 BREAKING CHANGES
+
+- 4c3aa93 parser: [**BREAKING**] Skip module records by default (#31819) (Dunqing)
+- 2a29148 syntax: [**BREAKING**] Replace PHF sets with `matches!` for reserved keywords and global objects (#31514) (Cameron)
+- 2390e12 syntax,ast: [**BREAKING**] Add arena-backed `NodeIdCounter` to Program (#31021) (Cameron)
+
+### 🚀 Features
+
+- 5a74bcf minifier: Merge consecutive exported declarations (#31708) (Dunqing)
+- e4bc240 allocator: Fixed-size allocators never allocate at very start of block (#31445) (overlookmotel)
+- cd10206 ast: Add `DummyAstBuilder` and migrate detached call sites (#31023) (Cameron)
+- 560afe3 parser: Align `Source`'s contents on 64 (#31369) (overlookmotel)
+
+### 🐛 Bug Fixes
+
+- 8d992cb codegen: Preserve comments using node IDs (#31578) (Cameron)
+- 9c2aca2 linter/typescript/explicit-module-boundary-types: Skip template tags and interpolations (#31651) (Cameron)
+- c0bee9b linter/oxc/no-accumulating-spread: Return the accumulator in examples and correct t
+
+... (truncated)]]></description>
+    <pubDate>Mon, 21 Dec 2026 19:10:31 GMT</pubDate>
+  </item>
+  <item>
+    <title>[typescript-eslint/typescript-eslint] v8.77.0</title>
+    <link>https://github.com/typescript-eslint/typescript-eslint/releases/tag/v8.77.0</link>
+    <guid isPermaLink="true">https://github.com/typescript-eslint/typescript-eslint/releases/tag/v8.77.0</guid>
+    <description><![CDATA[## 8.77.0 (2026-12-21)
+
+### 🚀 Features
+
+- **eslint-plugin:** [no-redundant-type-constituents] report tuples made redundant by array types (#13130)
+- **eslint-plugin:** [no-unused-destructure-type-properties] add rule (#12973)
+- **eslint-plugin:** [no-unsafe-operand] add rule (#13172)
+- **parser:** support file-level JSX pragma comments (#13361)
+- **typescript-estree:** error on instantiation expressions as assignment targets (#13235)
+- **website:** code path visualizer (#13364)
+
+### 🩹 Fixes
+
+- **eslint-plugin:** [no-unnecessary-type-assertion] compare signatures when checking whether a function type changed (#13084)
+- **eslint-plugin:** [consistent-type-definitions] preserve comments when fixing type aliases (#13372)
+- **eslint-plugin:** [no-useless-default-assignment] handle computed keys in object destructuring (#13365)
+- **eslint-plugin:** [strict-boolean-expressions] don't treat unions of enums and non-enum primitives as enums (#13319)
+- **eslint-plugin:** [consistent-type-import
+
+... (truncated)]]></description>
+    <pubDate>Mon, 21 Dec 2026 17:03:51 GMT</pubDate>
+  </item>
+  <item>
+    <title>[axios/axios] v1.23.0</title>
+    <link>https://github.com/axios/axios/releases/tag/v1.23.0</link>
+    <guid isPermaLink="true">https://github.com/axios/axios/releases/tag/v1.23.0</guid>
+    <description><![CDATA[## v1.23.0 - December 21, 2026
+
+This release adds an opt-in response snapshot to `AxiosError#toJSON`, fixes several fetch, XHR and Node HTTP adapter issues (Blob and FormData content types, browser `User-Agent`, body-download timeouts, keep-alive socket leaks), bounds the size of error serialization, and includes documentation updates, CI changes and dependency bumps.
+
+## 🚀 New Features
+
+- **Error Response Snapshot:** Setting `serializeErrorResponse: true` on a request or instance makes `AxiosError#toJSON` include a cycle-safe `response` snapshot with `status`, `statusText`, `headers` and `data`. By default nothing changes. `redact` applies at any depth of `headers` and `data`. Because the same `redact` list covers config and response, listing `data` or `headers` now hides those fields in the response too. String bodies are copied without being scanned, and stream, binary and nested axios error bodies are left out. Response headers such as `set-cookie` are included unless you ad
+
+... (truncated)]]></description>
+    <pubDate>Mon, 21 Dec 2026 16:19:49 GMT</pubDate>
+  </item>
+  <item>
+    <title>[mrdoob/three.js] r188</title>
+    <link>https://github.com/mrdoob/three.js/releases/tag/r188</link>
+    <guid isPermaLink="true">https://github.com/mrdoob/three.js/releases/tag/r188</guid>
+    <description><![CDATA[- AnimationMixer
+ - Improve `setTime`. #35937 (@Mugen87)
+ - Use Map for internal caches. #36032 (@mrdoob)
+- AnimationUtils
+ - Fix additive cubic quaternion tangents. #35288 (@shoutoutuoadi325, @Mugen87)
+- Background
+ - Fix clearDepthValue and clearStencilValue property names. #35493 (@mrdoob)
+- BatchedMesh
+ - Use a min-heap for available ids. #35038 (@cherenkov, @Mugen87, @claude)
+ - Fix copy. #35538 (@ShakilUrRehman21, @Mugen87)
+ - Test the bounding sphere first in raycast. #35962 (@gkjohnson, @claude)
+- Box3
+ - Fix intersectsSphere for empty spheres. #35774 (@adityajai119)
+ - Test AABB face normals first in intersectsTriangle. #35976 (@ianakiara)
+- BufferGeometry
+ - Fix NaN normals from zero-length tangents in `computeTangents`. #35320 (@gkjohnson, @claude)
+ - Fix bounding volumes with `morphTargetsRelative`. 739478bc5ac18509be78095ed8f2fa4403b8207e (@Mugen87)
+- BufferGeometryLoader
+ - Restore instancing data. #35545 (@Chen1098, @Mugen87)
+ - Fix groups with a count
+
+... (truncated)]]></description>
+    <pubDate>Mon, 21 Dec 2026 04:44:54 GMT</pubDate>
+  </item>
   <item>
     <title>[tokio-rs/tokio] Tokio v1.55.0 (tokio-1.55.0)</title>
     <link>https://github.com/tokio-rs/tokio/releases/tag/tokio-1.55.0</link>
@@ -217,44 +381,6 @@ Signing +
     <pubDate>Fri, 18 Dec 2026 20:34:48 GMT</pubDate>
   </item>
   <item>
-    <title>[aws/aws-sdk-js-v3] v3.1194.0</title>
-    <link>https://github.com/aws/aws-sdk-js-v3/releases/tag/v3.1194.0</link>
-    <guid isPermaLink="true">https://github.com/aws/aws-sdk-js-v3/releases/tag/v3.1194.0</guid>
-    <description><![CDATA[#### 3.1194.0(2026-12-18)
-
-##### Chores
-
-* **client-proton:** remove proton due to service shutdown (#8502) (1cb814cb)
-* **client-lookoutequipment:** remove lookoutequipment due to service shutdown (#8501) (e4c90877)
-
-##### New Features
-
-* **clients:** update client endpoints as of 2026-12-18 (2af4b928)
-* **client-polly:** Added support for the new voices - Gergely (hu-HU), Kieran (en-GB), Lubomir (sk-SK), Maitane (eu-ES), Nick (en-GB), Sadie (en-GB), Spencer (en-GB) and Tereixa (gl-ES). They are available as a Generative voices only. (3e25b889)
-* **client-sagemaker:** Adds ClusterConfig to ComputeSpec in CreateAIRecommendationJob, so recommendations can be benchmarked on an existing SageMaker HyperPod cluster. (22893430)
-* **client-coda:** This release removes the optional Message and StatusReason members from AWS IAM CODA delegation operations and responses. It also removes ExpiresAt from capability grant responses. Use the delegation's ExpiresAt instead. (c4a79cf3)
-* **client-cloudf
-
-... (truncated)]]></description>
-    <pubDate>Fri, 18 Dec 2026 19:51:23 GMT</pubDate>
-  </item>
-  <item>
-    <title>[aws/aws-sdk-go-v2] Release (2026-12-18) (release-2026-12-18)</title>
-    <link>https://github.com/aws/aws-sdk-go-v2/releases/tag/release-2026-12-18</link>
-    <guid isPermaLink="true">https://github.com/aws/aws-sdk-go-v2/releases/tag/release-2026-12-18</guid>
-    <description><![CDATA[## Module Highlights
-* `github.com/aws/aws-sdk-go-v2/service/cloudformation`: [v1.90.0](service/cloudformation/CHANGELOG.md#v1900-2026-12-18)
- * **Feature**: AWS CloudFormation ListStacks now returns AliasName in each StackSummary, so you can identify the alias associated with each stack directly from the list results.
-* `github.com/aws/aws-sdk-go-v2/service/coda`: [v1.1.0](service/coda/CHANGELOG.md#v110-2026-12-18)
- * **Feature**: This release removes the optional Message and StatusReason members from AWS IAM CODA delegation operations and responses. It also removes ExpiresAt from capability grant responses. Use the delegation's ExpiresAt instead.
-* `github.com/aws/aws-sdk-go-v2/service/polly`: [v1.72.0](service/polly/CHANGELOG.md#v1720-2026-12-18)
- * **Feature**: Added support for the new voices - Gergely (hu-HU), Kieran (en-GB), Lubomir (sk-SK), Maitane (eu-ES), Nick (en-GB), Sadie (en-GB), Spencer (en-GB) and Tereixa (gl-ES). They are available as a Generative voices only.
-* `githu
-
-... (truncated)]]></description>
-    <pubDate>Fri, 18 Dec 2026 19:48:05 GMT</pubDate>
-  </item>
-  <item>
     <title>[microsoft/apm] v1.0.0</title>
     <link>https://github.com/microsoft/apm/releases/tag/v1.0.0</link>
     <guid isPermaLink="true">https://github.com/microsoft/apm/releases/tag/v1.0.0</guid>
@@ -353,59 +479,11 @@ As in previous releases, we've marked many of these changes as breaking out of a
     <pubDate>Thu, 17 Dec 2026 22:59:47 GMT</pubDate>
   </item>
   <item>
-    <title>[openai/codex] 0.179.0 (rust-v0.179.0)</title>
-    <link>https://github.com/openai/codex/releases/tag/rust-v0.179.0</link>
-    <guid isPermaLink="true">https://github.com/openai/codex/releases/tag/rust-v0.179.0</guid>
-    <description><![CDATA[## New Features
-
-- Press `Ctrl+X` then `o` to hide both sidebars and focus on the conversation without losing your draft. (#68006)
-- Use Vim-style motions to copy transcript text and press `Enter` to open links in select mode. (#67780, #67667)
-- Pin Cloud tasks in the agents overview, with device-local pins available when shared sections are unavailable. (#68016, #68029)
-- Open files and reveal them in your desktop file manager from the TUI sidebar on macOS and Linux. (#68082, #68294)
-- Expand individual commands within grouped transcript entries. (#68270)
-- Autocomplete MCP server names when using `/mcp login`. (#67641)
-
-## Bug Fixes
-
-- Require separate approval when retrying a sandboxed command without sandbox restrictions. (#67933)
-- Preserve read-only sandbox restrictions when accessing directories through symlinks. (#68036)
-- Restore MCP tools on subsequent turns after temporary HTTP startup failures. (#67948)
-- Keep mouse-wheel scrolling working when TUI mouse capture is disabled
-
-... (truncated)]]></description>
-    <pubDate>Thu, 17 Dec 2026 22:51:58 GMT</pubDate>
-  </item>
-  <item>
     <title>[microsoft/TypeScript] vscode-typescript/v1.1.0</title>
     <link>https://github.com/microsoft/TypeScript/releases/tag/vscode-typescript/v1.1.0</link>
     <guid isPermaLink="true">https://github.com/microsoft/TypeScript/releases/tag/vscode-typescript/v1.1.0</guid>
     <description><![CDATA[Bundles TypeScript 7.1.2 from commit 936387e23bdb49cda89ab1bd81b8e04b2a7eb077.]]></description>
     <pubDate>Thu, 17 Dec 2026 22:49:26 GMT</pubDate>
-  </item>
-  <item>
-    <title>[cloudflare/workers-sdk] wrangler@4.176.0</title>
-    <link>https://github.com/cloudflare/workers-sdk/releases/tag/wrangler%404.176.0</link>
-    <guid isPermaLink="true">https://github.com/cloudflare/workers-sdk/releases/tag/wrangler%404.176.0</guid>
-    <description><![CDATA[### Minor Changes
-
-- #16843 `001bb80` Thanks @flakey5! - Push Container images to the registry for `constraints.jurisdiction`
- 
- For Containers using the default scheduling policy, images built from a Dockerfile are now pushed to the managed registry for the Container's `constraints.jurisdiction` in the public compliance region:
- 
- - `eu`: `eu.registry.cloudflare.com`
- - `fedramp`: `frm.registry.cloudflare.com`
- - `us`: `us.registry.cloudflare.com`
- 
- This applies to `wrangler deploy` and preview deployments. An existing Container with a jurisdiction gets a new image reference on its next deployment, which starts a rollout even when the image is otherwise unchanged.
- 
- Containers without a jurisdiction, prebuilt `image` references, and the FedRAMP High compliance region keep their current registry.
-
-- #16843 `001bb80` Thanks @flakey5! - Store experimental Durable Object-managed Container images in jurisdictions
- 
- Images for Containers using `scheduling_policy: "durable_object"` can no
-
-... (truncated)]]></description>
-    <pubDate>Thu, 17 Dec 2026 21:14:22 GMT</pubDate>
   </item>
   <item>
     <title>[semgrep/semgrep] Release v1.190.0 (v1.190.0)</title>
@@ -771,32 +849,6 @@ Colossal-AI now brings end-to-end **World Model training** and **Ascend 910B NPU
     <pubDate>Mon, 14 Dec 2026 18:34:41 GMT</pubDate>
   </item>
   <item>
-    <title>[typescript-eslint/typescript-eslint] v8.76.0</title>
-    <link>https://github.com/typescript-eslint/typescript-eslint/releases/tag/v8.76.0</link>
-    <guid isPermaLink="true">https://github.com/typescript-eslint/typescript-eslint/releases/tag/v8.76.0</guid>
-    <description><![CDATA[## 8.76.0 (2026-12-14)
-
-### 🚀 Features
-
-- **eslint-plugin:** [strict-boolean-expressions] add allowEnum option (#13132)
-- **eslint-plugin:** type rule listeners automatically (#13340)
-- **type-utils:** support RegExp in `TypeOrValueSpecifier` (#13328)
-- **typescript-estree:** add `runExternalCode` option to `projectService.EXPERIMENTAL_backend` for tsgo (#13174)
-- **typescript-estree:** add tsrs as an experimental native backend (#13359)
-
-### 🩹 Fixes
-
-- **eslint-plugin:** [no-unsafe-class-instance-assignment] guard recursive type comparisons (#13229)
-- **eslint-plugin:** [no-unnecessary-type-parameters] resolve the return type before the type predicate (#13282)
-- **eslint-plugin:** [no-base-to-string] recognize [Symbol.toPrimitive] declared in classes and object literals (#13295)
-- **eslint-plugin:** [no-unnecessary-type-assertion] allow non-null assertions on unconstrained generics (#13298)
-- **eslint-plugin:** [no-unnecessary-type-assertion] improve performance (#13310)
-- **eslint-
-
-... (truncated)]]></description>
-    <pubDate>Mon, 14 Dec 2026 17:04:36 GMT</pubDate>
-  </item>
-  <item>
     <title>[BabylonJS/Babylon.js] 9.40.0</title>
     <link>https://github.com/BabylonJS/Babylon.js/releases/tag/9.40.0</link>
     <guid isPermaLink="true">https://github.com/BabylonJS/Babylon.js/releases/tag/9.40.0</guid>
@@ -818,32 +870,6 @@ Colossal-AI now brings end-to-end **World Model training** and **Ascend 910B NPU
 
 ... (truncated)]]></description>
     <pubDate>Mon, 14 Dec 2026 17:03:54 GMT</pubDate>
-  </item>
-  <item>
-    <title>[oxc-project/oxc] oxlint v1.98.0 (oxlint_v1.98.0)</title>
-    <link>https://github.com/oxc-project/oxc/releases/tag/oxlint_v1.98.0</link>
-    <guid isPermaLink="true">https://github.com/oxc-project/oxc/releases/tag/oxlint_v1.98.0</guid>
-    <description><![CDATA[### 💥 BREAKING CHANGES
-
-- cba4c31 oxlint: [**BREAKING**] Change bare `--no-ignore` to disable all ignore sources (#25357) (Yuji Sugiura)
-- 147b401 allocator: [**BREAKING**] Release fixed-size blocks in `Arena`'s drop (#31074) (overlookmotel)
-
-### 🚀 Features
-
-- bffc6f0 minifier: Inline single-use function declarations at direct calls in nested functions (#31214) (Cameron)
-- 6f11f75 napi/parser, linter/plugins: Make raw transfer supported on all NodeJS versions and Bun (#31166) (overlookmotel)
-- c2d4d16 oxlint: Support `--no-ignore=<KIND>` (#25356) (Yuji Sugiura)
-- b963584 allocator, napi/parser, oxlint/plugins: Fixed-size allocators use `mmap` on Linux (#31150) (overlookmotel)
-- a2a6b1c linter: Support typescript variant of no-unused-private-class-members (#29845) (Alexander S.)
-
-### 🐛 Bug Fixes
-
-- 396e972 linter: Preserve TypeScript warnings in `--type-check` (#31232) (Cameron)
-- d2bc467 linter/plugins: Check runtime supports JS plugins before loading them (#31172) (overlookmotel)
--
-
-... (truncated)]]></description>
-    <pubDate>Mon, 14 Dec 2026 12:25:36 GMT</pubDate>
   </item>
   <item>
     <title>[lynx-family/lynx] 4.3.0</title>
@@ -1014,31 +1040,6 @@ This release also adds full-duplex request bodies in `fetch` and `Ant.serve`, We
 
 ... (truncated)]]></description>
     <pubDate>Fri, 11 Dec 2026 17:41:18 GMT</pubDate>
-  </item>
-  <item>
-    <title>[withastro/astro] @astrojs/cloudflare@15.0.0</title>
-    <link>https://github.com/withastro/astro/releases/tag/%40astrojs/cloudflare%4015.0.0</link>
-    <guid isPermaLink="true">https://github.com/withastro/astro/releases/tag/%40astrojs/cloudflare%4015.0.0</guid>
-    <description><![CDATA[### Major Changes
-
-- #18119 `b02f436` Thanks @jamesopstad! - Updates the adapter to use v2 of `@cloudflare/vite-plugin` and support deployment with `cf`.
- 
- Projects should replace Wrangler configuration with `cloudflare.config.ts`, importing configuration utilities from `cf/config`. `cf` should also be used in place of Wrangler for deployment.
- 
- The adapter’s `configPath` option has been removed. Configuration is always loaded from a `cloudflare.config.ts` file in the project root.
- 
- `wrangler` is no longer a peer dependency of `@astrojs/cloudflare`.
-
-### Patch Changes
-
-- #19031 `69749d8` Thanks @ematipico! - Updates the integration to use the stable version of the `@cloudflare/vite-plugin`
-
-- #18754 `d342812` Thanks @edmundhung! - Updates `@cloudflare/vite-plugin` to `2.0.0-rc.0`. Build output is now written to `.cloudflare/output/v1/`. Rebuild existing projects before running `astro preview` or deploying with `cf`.
-
-- #18450 `2938cdb` Thanks @ematipico! - Updates the peer dependen
-
-... (truncated)]]></description>
-    <pubDate>Fri, 11 Dec 2026 17:07:57 GMT</pubDate>
   </item>
   <item>
     <title>[servo/servo] v0.9.0</title>
