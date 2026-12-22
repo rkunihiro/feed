@@ -5,8 +5,159 @@
   <link>https://github.rkunihiro.dev/</link>
   <description>Recent releases from repositories starred by rkunihiro</description>
   <language>ja</language>
-  <lastBuildDate>Mon, 21 Dec 2026 22:01:26 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 22:01:13 GMT</lastBuildDate>
   <atom:link href="https://github.rkunihiro.dev/feed/github-stars-release.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>[aws/aws-sdk-js-v3] v3.1196.0</title>
+    <link>https://github.com/aws/aws-sdk-js-v3/releases/tag/v3.1196.0</link>
+    <guid isPermaLink="true">https://github.com/aws/aws-sdk-js-v3/releases/tag/v3.1196.0</guid>
+    <description><![CDATA[#### 3.1196.0(2026-12-22)
+
+##### New Features
+
+* **clients:** update client endpoints as of 2026-12-22 (9573ae7e)
+* **client-account:** This release adds three new API operations (GetMpaConfiguration, PutMpaConfiguration, and DeleteMpaConfiguration) to manage multi-party approval for an AWS Organizations management account. It also makes AccountId optional in the primary email operations when multi-party approval is enabled. (e0572201)
+* **client-ec2:** Add nlb to IpamPolicyResourceType. (95e1c434)
+* **client-kms:** This release adds support for ML-DSA (Module-Lattice-Based Digital Signature Algorithm) data key pairs with the GenerateDataKeyPair and GenerateDataKeyPairWithoutPlaintext APIs in AWS KMS. ML-DSA, as specified in NIST FIPS 204, is a post-quantum digital signature algorithm. (be153a81)
+* **client-bedrock-agentcore-control:** Deprecates the legacy Amazon Bedrock AgentCore Registry operations for registries and registry records, which reached end of support on 2026-10-30. Use 
+
+... (truncated)]]></description>
+    <pubDate>Tue, 22 Dec 2026 19:45:16 GMT</pubDate>
+  </item>
+  <item>
+    <title>[aws/aws-sdk-go-v2] Release (2026-12-22) (release-2026-12-22)</title>
+    <link>https://github.com/aws/aws-sdk-go-v2/releases/tag/release-2026-12-22</link>
+    <guid isPermaLink="true">https://github.com/aws/aws-sdk-go-v2/releases/tag/release-2026-12-22</guid>
+    <description><![CDATA[## General Highlights
+* **Dependency Update**: Update to smithy-go v1.32.0.
+* **Dependency Update**: Updated to the latest SDK module versions
+
+## Module Highlights
+* `github.com/aws/aws-sdk-go-v2/service/account`: [v1.45.0](service/account/CHANGELOG.md#v1450-2026-12-22)
+ * **Feature**: This release adds three new API operations (GetMpaConfiguration, PutMpaConfiguration, and DeleteMpaConfiguration) to manage multi-party approval for an AWS Organizations management account. It also makes AccountId optional in the primary email operations when multi-party approval is enabled.
+* `github.com/aws/aws-sdk-go-v2/service/bedrockagentcore`: [v1.66.0](service/bedrockagentcore/CHANGELOG.md#v1660-2026-12-22)
+ * **Feature**: Deprecates the legacy Amazon Bedrock AgentCore Registry SearchRegistryRecords operation, which reached end of support on 2026-10-30. Use AWS Agent Registry instead.
+* `github.com/aws/aws-sdk-go-v2/service/bedrockagentcorecontrol`: [v1.91.0](service/bedrockagentcorecontrol/CHANG
+
+... (truncated)]]></description>
+    <pubDate>Tue, 22 Dec 2026 19:44:40 GMT</pubDate>
+  </item>
+  <item>
+    <title>[fastify/fastify-vite] @fastify/vite@10.2.0</title>
+    <link>https://github.com/fastify/fastify-vite/releases/tag/%40fastify/vite%4010.2.0</link>
+    <guid isPermaLink="true">https://github.com/fastify/fastify-vite/releases/tag/%40fastify/vite%4010.2.0</guid>
+    <description><![CDATA[### Minor Changes
+
+- ea474b3: Allow `reply.html` to fill template placeholders in SPA mode while keeping the app mount point empty.]]></description>
+    <pubDate>Tue, 22 Dec 2026 19:42:14 GMT</pubDate>
+  </item>
+  <item>
+    <title>[bluesky-social/atproto] @atproto/oauth-resolver@0.1.0</title>
+    <link>https://github.com/bluesky-social/atproto/releases/tag/%40atproto/oauth-resolver%400.1.0</link>
+    <guid isPermaLink="true">https://github.com/bluesky-social/atproto/releases/tag/%40atproto/oauth-resolver%400.1.0</guid>
+    <description><![CDATA[### Minor Changes
+
+- #6213 `5987fc8` Thanks @matthieusieben! - **Breaking:** outside of browsers and React Native apps, `safeFetch` is required for requests to hosts chosen by users, and its absence throws: by `@atproto-labs/did-resolver` (`did:web`), `@atproto-labs/handle-resolver` (well-known resolution), `@atproto-labs/identity-resolver` (`createIdentityResolver`), `@atproto/oauth-resolver`, `@atproto/oauth-client`, `@atproto/lex-resolver` (`LexResolver`), `@atproto/lex-server` (`serviceAuth`, unless given a `didResolver`) and `@atproto/lex-space` (`SpaceReader`, `SpaceClient`, `buildSpaceCredentialProvider`).
+ 
+ `safeFetch` is used for the hosts named by DID documents, handles and OAuth metadata (including the PDS that `LexResolver` fetches a lexicon from, and the PDSes a `SpaceReader` reads from), and `fetch` for the trusted ones (e.g. the PLC directory). `@atproto/lex-space` takes both options. The metadata resolvers of `@atproto/oauth-resolver` and `OAuthSession` take their fetc
+
+... (truncated)]]></description>
+    <pubDate>Tue, 22 Dec 2026 19:36:35 GMT</pubDate>
+  </item>
+  <item>
+    <title>[cloudflare/workers-sdk] wrangler@4.177.0</title>
+    <link>https://github.com/cloudflare/workers-sdk/releases/tag/wrangler%404.177.0</link>
+    <guid isPermaLink="true">https://github.com/cloudflare/workers-sdk/releases/tag/wrangler%404.177.0</guid>
+    <description><![CDATA[### Minor Changes
+
+- #17504 `a2ca8ec` Thanks @petebacondarwin! - Update `wrangler init` guidance following Create Cloudflare's retirement
+ 
+ For new projects, `wrangler init` now shows setup instructions instead of scaffolding a project. Run `cf init my-worker` to create a standalone Worker, or follow the Workers framework guides for framework-based apps.
+ 
+ To import an existing Worker from the dashboard, continue to use `wrangler init --from-dash <worker>`. Wrangler runs `create-cloudflare@^2` for this command so dashboard imports keep working after Create Cloudflare v3 is released.
+
+### Patch Changes
+
+- #17466 `cf28e2a` Thanks @camc314! - Show the user's configuration filename in Workers Builds validation errors
+ 
+ When a Workers Builds deployment fails because the Worker name, `account_id`, or target Worker does not match the build configuration, error messages now reference your actual configuration file (such as `cloudflare.config.ts`, `wrangler.jsonc`, or a custom config path) i
+
+... (truncated)]]></description>
+    <pubDate>Tue, 22 Dec 2026 14:44:20 GMT</pubDate>
+  </item>
+  <item>
+    <title>[sveltejs/kit] @sveltejs/package@4.0.0</title>
+    <link>https://github.com/sveltejs/kit/releases/tag/%40sveltejs/package%404.0.0</link>
+    <guid isPermaLink="true">https://github.com/sveltejs/kit/releases/tag/%40sveltejs/package%404.0.0</guid>
+    <description><![CDATA[### Major Changes
+
+- breaking: require Node.js `^24.22.0 || >=26.9.0`, Svelte 5+ and TypeScript 7.1+ even with `--no-types` (#18093)
+ 
+ The new Node.js minimum ensures watch mode picks up edits after atomic saves on Linux. It only applies to running `svelte-package`, not to consuming a packaged library.
+ 
+ Update `package.json` entry points to use `dist/src` for runtime files and `dist/types` for declarations. For direct component exports, change `./dist/Foo.svelte.d.ts` to `./dist/types/Foo.d.svelte.ts`.
+ 
+ Use the `svelte` export condition for component libraries. `svelte-package` no longer checks the legacy top-level `svelte` field. It now always rewrites relative TypeScript extensions in runtime imports and static `import.meta.glob` patterns, regardless of `tsconfig.json` settings.
+ 
+ `svelte-package` no longer reads SvelteKit's `files.lib` or `alias` options. Use `--input` for custom library directories and `package.json` subpath imports instead of `$lib` and custom aliases.
+ 
+ `s
+
+... (truncated)]]></description>
+    <pubDate>Tue, 22 Dec 2026 00:26:36 GMT</pubDate>
+  </item>
+  <item>
+    <title>[mongodb/node-mongodb-native] v8.0.0</title>
+    <link>https://github.com/mongodb/node-mongodb-native/releases/tag/v8.0.0</link>
+    <guid isPermaLink="true">https://github.com/mongodb/node-mongodb-native/releases/tag/v8.0.0</guid>
+    <description><![CDATA[## 8.0.0 (2026-12-21)
+
+The MongoDB Node.js team is pleased to announce version 8.0.0 of the `mongodb` package!
+
+## Release Notes
+
+The following is a detailed collection of the changes in the major v8 release of the `mongodb` package for Node.js.
+The main focus of this release was keeping up with the Node.js runtime, a stricter and more predictable BSON library, and removing deprecated functionality. Read on for details!
+
+> [!IMPORTANT]
+> This is a list of changes relative to the latest 7.x release of the driver. ALL changes listed below are BREAKING unless indicated otherwise.
+> Users migrating from an older version of the driver are advised to upgrade to the latest 7.x release before adopting v8, and to move off any APIs marked as deprecated in it.
+
+
+## 🛠️ Runtime and dependency updates
+
+### Minimum Node.js version is now v22.24.0
+
+The minimum supported Node.js version is now v22.24.0. Node.js 20 reached end of life on 2026-04-30. We strive to keep our minimum supported Node.js versi
+
+... (truncated)]]></description>
+    <pubDate>Mon, 21 Dec 2026 23:40:21 GMT</pubDate>
+  </item>
+  <item>
+    <title>[OpenHands/OpenHands] v1.58.0</title>
+    <link>https://github.com/OpenHands/OpenHands/releases/tag/v1.58.0</link>
+    <guid isPermaLink="true">https://github.com/OpenHands/OpenHands/releases/tag/v1.58.0</guid>
+    <description><![CDATA[## 1.58.0 (2026-12-21)
+
+<!-- Release notes generated using configuration in .github/release.yml at main -->
+
+## What's Changed
+### Features
+* feat(conversation): follow up on service account conversations with All Hands Mode (OHE-3843) by @hieptl in 
+* feat: render factory table metric cards by @malhotra5 in 
+* feat(factories): draw time series metric card reads by @reedhopkins-openhands in 
+### Bug Fixes
+* fix(chat): keep a home model pick from changing the org's default LLM profile (OHE-3455) by @hieptl in 
+* fix(chat): keep message hover actions inside the chat column below md by @enyst in 
+* fix(settings): manage provider connections from the Agent page by @SaltGardenia in 
+* fix(factories): size, options and row fit for table cards by @jpshackelford in 
+* fix(factories): show every installed metric card by @jpshackelford in 
+* fix(factories): style the runs-per-day card like the other cards by @jpshackelford in 
+* fix(factories): keep a card's title and footer when the Overview la
+
+... (truncated)]]></description>
+    <pubDate>Mon, 21 Dec 2026 23:19:18 GMT</pubDate>
+  </item>
   <item>
     <title>[withastro/astro] @astrojs/netlify@8.3.0</title>
     <link>https://github.com/withastro/astro/releases/tag/%40astrojs/netlify%408.3.0</link>
@@ -39,42 +190,6 @@
 
 ... (truncated)]]></description>
     <pubDate>Mon, 21 Dec 2026 21:25:55 GMT</pubDate>
-  </item>
-  <item>
-    <title>[aws/aws-sdk-go-v2] Release (2026-12-21) (release-2026-12-21)</title>
-    <link>https://github.com/aws/aws-sdk-go-v2/releases/tag/release-2026-12-21</link>
-    <guid isPermaLink="true">https://github.com/aws/aws-sdk-go-v2/releases/tag/release-2026-12-21</guid>
-    <description><![CDATA[## Module Highlights
-* `github.com/aws/aws-sdk-go-v2/feature/rds/auth`: [v1.7.20](feature/rds/auth/CHANGELOG.md#v1720-2026-12-21)
- * **Documentation**: Update the developer guide link in the `feature/rds/auth` package documentation.
-* `github.com/aws/aws-sdk-go-v2/service/connecthealth`: [v1.19.0](service/connecthealth/CHANGELOG.md#v1190-2026-12-21)
- * **Feature**: Amazon Connect Health adds baseSectionsToInclude to CustomTemplate. A custom note template can now keep some or all standard sections of its base template and only give instructions for sections it rewrites or adds.
-* `github.com/aws/aws-sdk-go-v2/service/continuum`: [v1.5.0](service/continuum/CHANGELOG.md#v150-2026-12-21)
- * **Feature**: Adds optional accessToken to GitHubConfiguration in CreateIntegration for GitHub fine-grained access tokens. Adds optional sourceRepository to GetCodeFinding, ListCodeFindings, GetCodeIssue and ListCodeIssues. Enables tagging for Continuum environments and collectors.
-* `github.com/aws/aws-
-
-... (truncated)]]></description>
-    <pubDate>Mon, 21 Dec 2026 19:38:06 GMT</pubDate>
-  </item>
-  <item>
-    <title>[aws/aws-sdk-js-v3] v3.1195.0</title>
-    <link>https://github.com/aws/aws-sdk-js-v3/releases/tag/v3.1195.0</link>
-    <guid isPermaLink="true">https://github.com/aws/aws-sdk-js-v3/releases/tag/v3.1195.0</guid>
-    <description><![CDATA[#### 3.1195.0(2026-12-21)
-
-##### Documentation Changes
-
-* **client-route53resolver:** Documentation updates for Route 53 Resolver on Outposts and DNS Firewall AutoAllowlist. (e058deff)
-
-##### New Features
-
-* **clients:** update client endpoints as of 2026-12-21 (8490e4dc)
-* **client-securityhub:** Introducing AWS Security Hub Extended Auto Deployment, which lets you set up an Extended plan partner product and deploy its security capabilities to the accounts in your organization from Security Hub, with deployment status in one place. (8c6ff269)
-* **client-connecthealth:** Amazon Connect Health adds baseSectionsToInclude to CustomTemplate. A custom note template can now keep some or all standard sections of its base template and only give instructions for sections it rewrites or adds. (6a9a04d9)
-* **client-workspaces:** Adds SelectedSnapshotTimestamp to RestoreWorkspace and RebuildWorkspaces, so customers can restore or rebuild a WorkSpace from a specific snapshot. DescribeWorkspaceSnaps
-
-... (truncated)]]></description>
-    <pubDate>Mon, 21 Dec 2026 19:36:39 GMT</pubDate>
   </item>
   <item>
     <title>[oxc-project/oxc] oxlint v1.99.0 (oxlint_v1.99.0)</title>
@@ -340,45 +455,6 @@ Bun is free, open source, and MIT-licensed. We receive a lot of contributions fr
 
 ... (truncated)]]></description>
     <pubDate>Fri, 18 Dec 2026 22:02:22 GMT</pubDate>
-  </item>
-  <item>
-    <title>[OpenHands/OpenHands] v1.57.0</title>
-    <link>https://github.com/OpenHands/OpenHands/releases/tag/v1.57.0</link>
-    <guid isPermaLink="true">https://github.com/OpenHands/OpenHands/releases/tag/v1.57.0</guid>
-    <description><![CDATA[## 1.57.0 (2026-12-18)
-
-<!-- Release notes generated using configuration in .github/release.yml at main -->
-
-## What's Changed
-### Features
-* feat(factories): add an Overview page with run totals by @VascoSch92 in 
-* feat(factories): add merged PRs metric card by @malhotra5 in 
-* feat(factories): save the Overview layout in the automation service by @VascoSch92 in 
-### Maintenance
-* chore: bump agent-server to 1.73.1, automation to 2.1.0, extensions to 0.46.0 by @openhands-release-bot[bot] in 
-
-
-**Full Changelog**: 
-
----
-This PR was generated with Release Please. See documentation.
-<!-- AGENT_CANVAS_DOCKER_START -->
-
-<!-- macos-install-note -->
-### macOS install note
-
-The app isn't signed with an Apple Developer ID yet, so macOS may call a
-downloaded build *"damaged"* — it's Gatekeeper quarantine, not a bad file.
-After moving the app to Applications, clear the flag once, then open normally:
-
-```sh
-xattr -dr com.apple.quarantine "/Applications/OpenHands Agent Canvas.app"
-```
-
-Signing + 
-
-... (truncated)]]></description>
-    <pubDate>Fri, 18 Dec 2026 20:34:48 GMT</pubDate>
   </item>
   <item>
     <title>[microsoft/apm] v1.0.0</title>
@@ -840,15 +916,6 @@ Colossal-AI now brings end-to-end **World Model training** and **Ascend 910B NPU
     <pubDate>Tue, 15 Dec 2026 01:20:26 GMT</pubDate>
   </item>
   <item>
-    <title>[fastify/fastify-vite] @fastify/vite@10.1.0</title>
-    <link>https://github.com/fastify/fastify-vite/releases/tag/%40fastify/vite%4010.1.0</link>
-    <guid isPermaLink="true">https://github.com/fastify/fastify-vite/releases/tag/%40fastify/vite%4010.1.0</guid>
-    <description><![CDATA[### Minor Changes
-
-- f9c6cf0: Isolate Vite HMR WebSocket upgrades from other server upgrade listeners (such as `@fastify/websocket`) in development mode, including after Vite server restarts.]]></description>
-    <pubDate>Mon, 14 Dec 2026 18:34:41 GMT</pubDate>
-  </item>
-  <item>
     <title>[BabylonJS/Babylon.js] 9.40.0</title>
     <link>https://github.com/BabylonJS/Babylon.js/releases/tag/9.40.0</link>
     <guid isPermaLink="true">https://github.com/BabylonJS/Babylon.js/releases/tag/9.40.0</guid>
@@ -1021,118 +1088,6 @@ This release also adds full-duplex request bodies in `fetch` and `Ant.serve`, We
 
 ... (truncated)]]></description>
     <pubDate>Fri, 11 Dec 2026 19:36:35 GMT</pubDate>
-  </item>
-  <item>
-    <title>[iii-hq/iii] iii 0.28.0 (iii/v0.28.0)</title>
-    <link>https://github.com/iii-hq/iii/releases/tag/iii/v0.28.0</link>
-    <guid isPermaLink="true">https://github.com/iii-hq/iii/releases/tag/iii/v0.28.0</guid>
-    <description><![CDATA[## What's Changed
-* docs: date the 0.27.0 changelog and pin the tutorial to the 0.27 SDKs by @guibeira in 
-* feat(website): how to diagnose context rot in long-running AI agents blog post by @arihantcodes in 
-* fix(observability): redact credentials in URL values of recorded payloads by @sergiofilhowz in 
-* fix(website): retire the Thanksgiving iii mark from the header and footer by @arihantcodes in 
-* docs: replace README header with iii logo and remove Chinese README by @anthonyiscoding in 
-* feat(registry): iii-registry crate for private installs and `iii registry login` by @sergiofilhowz in 
-* feat(compose): compose::* draws its progress into iii call's streams by @guibeira in 
-* feat(website): track install command copies and email signups in GA4 and PostHog by @anthonyiscoding in 
-* fix(website): deduplicate email_submit in GA4/PostHog and attach PostHog email via $set_once by @anthonyiscoding in 
-* feat(website): add IPv4-only CloudFront PostHog proxy at e.iii.dev by @anthonyisc
-
-... (truncated)]]></description>
-    <pubDate>Fri, 11 Dec 2026 17:41:18 GMT</pubDate>
-  </item>
-  <item>
-    <title>[servo/servo] v0.9.0</title>
-    <link>https://github.com/servo/servo/releases/tag/v0.9.0</link>
-    <guid isPermaLink="true">https://github.com/servo/servo/releases/tag/v0.9.0</guid>
-    <description><![CDATA[Servo v0.9.0 is ready, containing all the changes from November. 
-
-## Trying out the Servo Tech Demo
-
-[troubleshooting guide]: 
-
-### Linux
-
-If you see an error `loading shared libraries` when starting servo on Linux, please refer to the [troubleshooting guide].
-
-### HarmonyOS
-
-Please note that the `servo-aarch64-linux-ohos.hap` attached here is signed for OpenHarmony, not HarmonyOS.
-For HarmonyOS self-signing is currently required - You can download the `servo-aarch64-linux-ohos.so` shared library and use DevEco Studio to follow the instructions in the ArkTS Servo Demo repository
-
-## What's Changed
-
-Please see our November blog post for more details <>.
-
-### Highlights
-
-- the popover attribute (including the popoverTargetElement and commandForElement properties), light dismiss for popovers and dialogs, closing with Esc, and modal dialogs now block the rest of the page (@skyz1, @TimvdLippe, @lukewarlow, #49432, #49611, #49640, #49975, #50044, #50148)
-- :user-valid,
-
-... (truncated)]]></description>
-    <pubDate>Fri, 11 Dec 2026 09:38:23 GMT</pubDate>
-  </item>
-  <item>
-    <title>[mongodb/mongo-go-driver] MongoDB Go Driver 2.11.0 (v2.11.0)</title>
-    <link>https://github.com/mongodb/mongo-go-driver/releases/tag/v2.11.0</link>
-    <guid isPermaLink="true">https://github.com/mongodb/mongo-go-driver/releases/tag/v2.11.0</guid>
-    <description><![CDATA[The MongoDB Go Driver Team is pleased to release version 2.11.0 of the official MongoDB Go Driver.
-
-## Release Highlights
-
-This release adds support for configurable DNS SRV hostname validation, validates against using protected delimiter character in hello commands by adding AppendDriverInfoErr, and makes errors returned by mongo.Connect more usable without leaking any sensitive information from the connection string.
-
-### Support configurable DNS SRV hostname validation
-Adds two new configurations that override the default DNS SRV hostname validation built into the driver:
-* `srvAllowedHostsSuffix` / SetSRVAllowedHostsSuffix - allows specifying a different domain name suffix that DNS SRV hostnames must match.
-* SetSRVHostValidator - a custom callback that defines which DNS SRV hostnames are valid
-
-### Handle missing fields in `Client` metadata
-Calling AppendDriverInfoErr now preserves the mapping between framework name and version when the version is empty.
-
-### Improve
-
-... (truncated)]]></description>
-    <pubDate>Thu, 10 Dec 2026 23:02:02 GMT</pubDate>
-  </item>
-  <item>
-    <title>[microsoft/playwright] v1.66.0</title>
-    <link>https://github.com/microsoft/playwright/releases/tag/v1.66.0</link>
-    <guid isPermaLink="true">https://github.com/microsoft/playwright/releases/tag/v1.66.0</guid>
-    <description><![CDATA[## 🔁 More control over retries
-
-testConfig.retries, testProject.retries and the `retries` option of test.describe.configure now accept a list of rules that set the number of retries based on the error message. The largest matching `count` applies, and the latest failed attempt decides which rules match:
-
-```js
-// playwright.config.ts
-import { defineConfig } from '@playwright/test';
-
-export default defineConfig({
- retries: [
- { count: 1 },
- { count: 3, condition: /Target crashed|worker process exited unexpectedly/ },
- ],
-});
-```
-
-New `'deferred'` value for testConfig.retryStrategy queues retries after tests that have not yet run. Unlike `'isolated'`, deferred retries can run in parallel, up to the configured worker limit:
-
-```js
-// playwright.config.ts
-import { defineConfig } from '@playwright/test';
-
-export default defineConfig({
- retries: 2,
- retryStrategy: 'deferred',
-});
-```
-
-Learn more about conditional retries and retry strategies.
-
-## 🌐 Project-spe
-
-... (truncated)]]></description>
-    <pubDate>Thu, 10 Dec 2026 20:33:27 GMT</pubDate>
   </item>
 </channel>
 </rss>
