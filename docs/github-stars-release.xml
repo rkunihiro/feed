@@ -5,42 +5,189 @@
   <link>https://github.rkunihiro.dev/</link>
   <description>Recent releases from repositories starred by rkunihiro</description>
   <language>ja</language>
-  <lastBuildDate>Tue, 22 Dec 2026 22:01:13 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 22:01:19 GMT</lastBuildDate>
   <atom:link href="https://github.rkunihiro.dev/feed/github-stars-release.xml" rel="self" type="application/rss+xml" />
   <item>
-    <title>[aws/aws-sdk-js-v3] v3.1196.0</title>
-    <link>https://github.com/aws/aws-sdk-js-v3/releases/tag/v3.1196.0</link>
-    <guid isPermaLink="true">https://github.com/aws/aws-sdk-js-v3/releases/tag/v3.1196.0</guid>
-    <description><![CDATA[#### 3.1196.0(2026-12-22)
+    <title>[wailsapp/wails] Wails v3.2.0 (v3.2.0)</title>
+    <link>https://github.com/wailsapp/wails/releases/tag/v3.2.0</link>
+    <guid isPermaLink="true">https://github.com/wailsapp/wails/releases/tag/v3.2.0</guid>
+    <description><![CDATA[## Wails v3 Fortnightly Release - v3.2.0
+
+## Added
+- generate Linux hicolor icons in PR by @leaanthony
+- add AllowSingleSignOnUsingOSPrimaryAccount option for WebView2 in PR by @Grantmartin2002
+- macOS windows with `MacBackdropTranslucent` can choose the material of their frosted backdrop with `Mac.TranslucentMaterial`, for example `NSVisualEffectMaterialSidebar`. in PR by @taliesin-ai
+- list breaking changes in generated release notes in PR by @taliesin-ai
+- wails3 update replaces the running CLI and keeps its channel in PR by @taliesin-ai
+- FluidUI, a GPU-drawn native UI toolkit, and Constructor, its visual app builder and live inspector, are available as opt-in experiments; iOS and Android support and `wails3 mcp` are no longer experimental. in PR by @leaanthony
+
+## Changed
+- DisableOverscroll instead of DisableBounce in PR by @lethusang
+- [v3] refresh systray menus on Menu.Update in PR by @johnmaguire
+- [v3/Windows] Implement SetIcon for windows in PR by @hypherionmc
+- [WEP] WebVie
+
+... (truncated)]]></description>
+    <pubDate>Wed, 23 Dec 2026 20:25:10 GMT</pubDate>
+  </item>
+  <item>
+    <title>[OpenHands/OpenHands] v1.59.0</title>
+    <link>https://github.com/OpenHands/OpenHands/releases/tag/v1.59.0</link>
+    <guid isPermaLink="true">https://github.com/OpenHands/OpenHands/releases/tag/v1.59.0</guid>
+    <description><![CDATA[## 1.59.0 (2026-12-23)
+
+<!-- Release notes generated using configuration in .github/release.yml at main -->
+
+## What's Changed
+### Features
+* feat(chat): queue a message in the browser until the agent finishes by @enyst in 
+* feat(factories): place the same card more than once on a page by @jpshackelford in 
+* feat(factories): save card options per placement by @jpshackelford in 
+* feat(factories): let installed metric cards' declared options be overridden by @jpshackelford in 
+### Bug Fixes
+* fix(chat): enable Send for a programmatically restored composer draft by @SaltGardenia in 
+* fix(ingress): don't reuse upstream sockets for plain-HTTP backends (502 after a 500) by @enyst in 
+* fix(factories): keep table card edit controls inside the card and describe what Save stores by @enyst in 
+### Documentation
+* docs(verify-openhands): map maintenance 2026-12-23 by @enyst in 
+### Maintenance
+* chore(deps): bump vite from 8.4.2 to 8.4.3 by @dependabot[bot] in 
+* chore(deps-dev): bump @types/
+
+... (truncated)]]></description>
+    <pubDate>Wed, 23 Dec 2026 20:16:39 GMT</pubDate>
+  </item>
+  <item>
+    <title>[aws/aws-sdk-js-v3] v3.1197.0</title>
+    <link>https://github.com/aws/aws-sdk-js-v3/releases/tag/v3.1197.0</link>
+    <guid isPermaLink="true">https://github.com/aws/aws-sdk-js-v3/releases/tag/v3.1197.0</guid>
+    <description><![CDATA[#### 3.1197.0(2026-12-23)
 
 ##### New Features
 
-* **clients:** update client endpoints as of 2026-12-22 (9573ae7e)
-* **client-account:** This release adds three new API operations (GetMpaConfiguration, PutMpaConfiguration, and DeleteMpaConfiguration) to manage multi-party approval for an AWS Organizations management account. It also makes AccountId optional in the primary email operations when multi-party approval is enabled. (e0572201)
-* **client-ec2:** Add nlb to IpamPolicyResourceType. (95e1c434)
-* **client-kms:** This release adds support for ML-DSA (Module-Lattice-Based Digital Signature Algorithm) data key pairs with the GenerateDataKeyPair and GenerateDataKeyPairWithoutPlaintext APIs in AWS KMS. ML-DSA, as specified in NIST FIPS 204, is a post-quantum digital signature algorithm. (be153a81)
-* **client-bedrock-agentcore-control:** Deprecates the legacy Amazon Bedrock AgentCore Registry operations for registries and registry records, which reached end of support on 2026-10-30. Use 
+* **clients:** update client endpoints as of 2026-12-23 (25364cfc)
+* **client-resiliencehubv2:** AWS Resilience Hub adds attributed resources to ListDependencies, the busiest resources whose DNS queries are attributed to each dependency, with the number of attributed resources per dependency and per data point. (24c58997)
+* **client-connectcampaignsv2:** Amazon Connect Campaigns SDK update for task campaigns (66c96c0f)
+* **client-ec2:** Adds new instance types to the InstanceType enum. T9g are burstable general-purpose instances. I9g and I9ge are storage-optimized and X9g and X9gd are memory-optimized. G7, Trn3, and P7 are accelerated computing instances. All are built on the AWS Nitro System. (d03ebd91)
+* **client-cognito-identity-provider:** This release adds APIs that associate managed login branding and terms with multiple user pool clients and a MessageAction parameter on AdminResetUserPassword that lets administrators suppress the pa
 
 ... (truncated)]]></description>
-    <pubDate>Tue, 22 Dec 2026 19:45:16 GMT</pubDate>
+    <pubDate>Wed, 23 Dec 2026 19:42:59 GMT</pubDate>
   </item>
   <item>
-    <title>[aws/aws-sdk-go-v2] Release (2026-12-22) (release-2026-12-22)</title>
-    <link>https://github.com/aws/aws-sdk-go-v2/releases/tag/release-2026-12-22</link>
-    <guid isPermaLink="true">https://github.com/aws/aws-sdk-go-v2/releases/tag/release-2026-12-22</guid>
+    <title>[aws/aws-sdk-go-v2] Release (2026-12-23) (release-2026-12-23)</title>
+    <link>https://github.com/aws/aws-sdk-go-v2/releases/tag/release-2026-12-23</link>
+    <guid isPermaLink="true">https://github.com/aws/aws-sdk-go-v2/releases/tag/release-2026-12-23</guid>
     <description><![CDATA[## General Highlights
-* **Dependency Update**: Update to smithy-go v1.32.0.
-* **Dependency Update**: Updated to the latest SDK module versions
+* **Feature**: Add reflectionless DynamoDB code generation
 
 ## Module Highlights
-* `github.com/aws/aws-sdk-go-v2/service/account`: [v1.45.0](service/account/CHANGELOG.md#v1450-2026-12-22)
- * **Feature**: This release adds three new API operations (GetMpaConfiguration, PutMpaConfiguration, and DeleteMpaConfiguration) to manage multi-party approval for an AWS Organizations management account. It also makes AccountId optional in the primary email operations when multi-party approval is enabled.
-* `github.com/aws/aws-sdk-go-v2/service/bedrockagentcore`: [v1.66.0](service/bedrockagentcore/CHANGELOG.md#v1660-2026-12-22)
- * **Feature**: Deprecates the legacy Amazon Bedrock AgentCore Registry SearchRegistryRecords operation, which reached end of support on 2026-10-30. Use AWS Agent Registry instead.
-* `github.com/aws/aws-sdk-go-v2/service/bedrockagentcorecontrol`: [v1.91.0](service/bedrockagentcorecontrol/CHANG
+* `github.com/aws/aws-sdk-go-v2/service/cognitoidentityprovider`: [v1.83.0](service/cognitoidentityprovider/CHANGELOG.md#v1830-2026-12-23)
+ * **Feature**: This release adds APIs that associate managed login branding and terms with multiple user pool clients and a MessageAction parameter on AdminResetUserPassword that lets administrators suppress the password-reset message so users receive a reset code only when they start password recovery themselves.
+* `github.com/aws/aws-sdk-go-v2/service/connectcampaignsv2`: [v1.29.0](service/connectcampaignsv2/CHANGELOG.md#v1290-2026-12-23)
+ * **Feature**: Amazon Connect Campaigns SDK update for task campaigns
+* `github.com/aws/aws-sdk-go-v2/service/ec2`: [v1.358.0](service/ec2/CHANGELOG.md#v13580-2026-12-23)
+ * **Feature**: Adds new instance types to the InstanceType enum. T9g are burstable general-purpose instances. I9g and I9ge are storage-opti
 
 ... (truncated)]]></description>
-    <pubDate>Tue, 22 Dec 2026 19:44:40 GMT</pubDate>
+    <pubDate>Wed, 23 Dec 2026 19:37:22 GMT</pubDate>
+  </item>
+  <item>
+    <title>[sqlc-dev/sqlc] v1.32.0</title>
+    <link>https://github.com/sqlc-dev/sqlc/releases/tag/v1.32.0</link>
+    <guid isPermaLink="true">https://github.com/sqlc-dev/sqlc/releases/tag/v1.32.0</guid>
+    <description><![CDATA[Apologies for the generated release notes for this one. I'll be writing up actual release notes for 1.33.0.
+
+## What's Changed
+* build(deps): bump idna from 3.11 to 3.12 in /docs in the production-dependencies group by @dependabot[bot] in 
+* feat(sqlite): Support NOT NULL constraints by @ncruces in 
+* Upgrade ncruces/go-sqlite3 to v0.34.0 by @kyleconroy in 
+* Migrate MySQL parser from tidb to sqlc-dev/marino by @kyleconroy in 
+* build(deps): bump the production-dependencies group across 1 directory with 3 updates by @dependabot[bot] in 
+* Remove remote code generation functionality by @kyleconroy in 
+* Port SQLCDEBUG to a registry-style package modeled after Go's GODEBUG by @kyleconroy in 
+* build(deps): bump pytz from 2026.1.post1 to 2026.2 in /docs in the production-dependencies group by @dependabot[bot] in 
+* build(deps): bump the production-dependencies group across 1 directory with 2 updates by @dependabot[bot] in 
+* docs(tutorial): fix SQLite tutorial CreateAuthor ret
+
+... (truncated)]]></description>
+    <pubDate>Wed, 23 Dec 2026 18:52:03 GMT</pubDate>
+  </item>
+  <item>
+    <title>[TanStack/router] Release 2026-12-23 18:19 (release-2026-12-23-1819)</title>
+    <link>https://github.com/TanStack/router/releases/tag/release-2026-12-23-1819</link>
+    <guid isPermaLink="true">https://github.com/TanStack/router/releases/tag/release-2026-12-23-1819</guid>
+    <description><![CDATA[Release 2026-12-23 18:19
+
+## Changes
+
+### Chore
+
+- build all packages with tsdown (#9367) (11a074d83a) by @schiller-manuel
+
+
+## Packages
+
+- @tanstack/arktype-adapter@1.167.1
+- @tanstack/eslint-plugin-router@1.163.1
+- @tanstack/eslint-plugin-start@0.1.1
+- @tanstack/history@1.162.6
+- @tanstack/react-router@1.172.1
+- @tanstack/react-router-devtools@1.167.7
+- @tanstack/react-router-ssr-query@1.167.4
+- @tanstack/react-start@1.170.3
+- @tanstack/react-start-client@1.168.48
+- @tanstack/react-start-rsc@0.1.72
+- @tanstack/react-start-server@1.167.55
+- @tanstack/router-cli@1.168.4
+- @tanstack/router-core@1.173.1
+- @tanstack/router-devtools@1.167.7
+- @tanstack/router-devtools-core@1.168.7
+- @tanstack/router-generator@1.169.3
+- @tanstack/router-plugin@1.170.3
+- @tanstack/router-ssr-query-core@1.169.4
+- @tanstack/router-utils@1.163.1
+- @tanstack/router-vite-plugin@1.167.53
+- @tanstack/solid-router@1.171.1
+- @tanstack/solid-router-devtools@1.167.7
+- @tanstack/solid-router-ssr-query@1.167.4
+- @tanstac
+
+... (truncated)]]></description>
+    <pubDate>Wed, 23 Dec 2026 18:19:49 GMT</pubDate>
+  </item>
+  <item>
+    <title>[openai/codex] 0.180.0 (rust-v0.180.0)</title>
+    <link>https://github.com/openai/codex/releases/tag/rust-v0.180.0</link>
+    <guid isPermaLink="true">https://github.com/openai/codex/releases/tag/rust-v0.180.0</guid>
+    <description><![CDATA[## New Features
+
+- Set reasoning effort with `--effort` in `codex exec` and `codex review`. Local runs also support `--verbosity` and `--reasoning-summary`. (#68370, #68374, #68378)
+- Control service tier, approval reviewer, web search, and memory reads directly from local `codex exec` commands. (#68914, #68935, #68944, #68947)
+- Eligible `workspace-write` sessions now default to automatic approval review, while respecting explicit reviewer choices and managed policies. (#68884)
+- Codex can follow long-running MCP tasks to completion and display live progress in the TUI and `codex exec`. (#68372, #68972)
+- Start a new session, resume a thread by name or ID, or open settings while a turn is running. (#68939)
+- Open file links from either chat in split view, with local documents and media opening in their desktop apps and source locations staying in the sidebar. (#68566, #68986, #68987)
+
+## Bug Fixes
+
+- Fixed `/export` silently omitting messages when conversation history was only partial
+
+... (truncated)]]></description>
+    <pubDate>Wed, 23 Dec 2026 01:47:07 GMT</pubDate>
+  </item>
+  <item>
+    <title>[sveltejs/kit] @sveltejs/kit@3.7.0</title>
+    <link>https://github.com/sveltejs/kit/releases/tag/%40sveltejs/kit%403.7.0</link>
+    <guid isPermaLink="true">https://github.com/sveltejs/kit/releases/tag/%40sveltejs/kit%403.7.0</guid>
+    <description><![CDATA[### Minor Changes
+
+- feat: allow `enhance` from `$app/forms` to be used as an attachment (#18090)
+
+### Patch Changes
+
+- fix: clear stale issues for `form.for(key)` instances when a preflight schema is set on the remote form function itself (#18095)]]></description>
+    <pubDate>Tue, 22 Dec 2026 22:21:45 GMT</pubDate>
   </item>
   <item>
     <title>[fastify/fastify-vite] @fastify/vite@10.2.0</title>
@@ -86,27 +233,6 @@
     <pubDate>Tue, 22 Dec 2026 14:44:20 GMT</pubDate>
   </item>
   <item>
-    <title>[sveltejs/kit] @sveltejs/package@4.0.0</title>
-    <link>https://github.com/sveltejs/kit/releases/tag/%40sveltejs/package%404.0.0</link>
-    <guid isPermaLink="true">https://github.com/sveltejs/kit/releases/tag/%40sveltejs/package%404.0.0</guid>
-    <description><![CDATA[### Major Changes
-
-- breaking: require Node.js `^24.22.0 || >=26.9.0`, Svelte 5+ and TypeScript 7.1+ even with `--no-types` (#18093)
- 
- The new Node.js minimum ensures watch mode picks up edits after atomic saves on Linux. It only applies to running `svelte-package`, not to consuming a packaged library.
- 
- Update `package.json` entry points to use `dist/src` for runtime files and `dist/types` for declarations. For direct component exports, change `./dist/Foo.svelte.d.ts` to `./dist/types/Foo.d.svelte.ts`.
- 
- Use the `svelte` export condition for component libraries. `svelte-package` no longer checks the legacy top-level `svelte` field. It now always rewrites relative TypeScript extensions in runtime imports and static `import.meta.glob` patterns, regardless of `tsconfig.json` settings.
- 
- `svelte-package` no longer reads SvelteKit's `files.lib` or `alias` options. Use `--input` for custom library directories and `package.json` subpath imports instead of `$lib` and custom aliases.
- 
- `s
-
-... (truncated)]]></description>
-    <pubDate>Tue, 22 Dec 2026 00:26:36 GMT</pubDate>
-  </item>
-  <item>
     <title>[mongodb/node-mongodb-native] v8.0.0</title>
     <link>https://github.com/mongodb/node-mongodb-native/releases/tag/v8.0.0</link>
     <guid isPermaLink="true">https://github.com/mongodb/node-mongodb-native/releases/tag/v8.0.0</guid>
@@ -132,31 +258,6 @@ The minimum supported Node.js version is now v22.24.0. Node.js 20 reached end of
 
 ... (truncated)]]></description>
     <pubDate>Mon, 21 Dec 2026 23:40:21 GMT</pubDate>
-  </item>
-  <item>
-    <title>[OpenHands/OpenHands] v1.58.0</title>
-    <link>https://github.com/OpenHands/OpenHands/releases/tag/v1.58.0</link>
-    <guid isPermaLink="true">https://github.com/OpenHands/OpenHands/releases/tag/v1.58.0</guid>
-    <description><![CDATA[## 1.58.0 (2026-12-21)
-
-<!-- Release notes generated using configuration in .github/release.yml at main -->
-
-## What's Changed
-### Features
-* feat(conversation): follow up on service account conversations with All Hands Mode (OHE-3843) by @hieptl in 
-* feat: render factory table metric cards by @malhotra5 in 
-* feat(factories): draw time series metric card reads by @reedhopkins-openhands in 
-### Bug Fixes
-* fix(chat): keep a home model pick from changing the org's default LLM profile (OHE-3455) by @hieptl in 
-* fix(chat): keep message hover actions inside the chat column below md by @enyst in 
-* fix(settings): manage provider connections from the Agent page by @SaltGardenia in 
-* fix(factories): size, options and row fit for table cards by @jpshackelford in 
-* fix(factories): show every installed metric card by @jpshackelford in 
-* fix(factories): style the runs-per-day card like the other cards by @jpshackelford in 
-* fix(factories): keep a card's title and footer when the Overview la
-
-... (truncated)]]></description>
-    <pubDate>Mon, 21 Dec 2026 23:19:18 GMT</pubDate>
   </item>
   <item>
     <title>[withastro/astro] @astrojs/netlify@8.3.0</title>
@@ -1005,89 +1106,6 @@ Colossal-AI now brings end-to-end **World Model training** and **Ascend 910B NPU
 
 ... (truncated)]]></description>
     <pubDate>Sat, 12 Dec 2026 22:34:54 GMT</pubDate>
-  </item>
-  <item>
-    <title>[dprint/dprint] 0.67.0</title>
-    <link>https://github.com/dprint/dprint/releases/tag/0.67.0</link>
-    <guid isPermaLink="true">https://github.com/dprint/dprint/releases/tag/0.67.0</guid>
-    <description><![CDATA[## Changes
-
-* perf: match `*{.ext1,.ext2}` file name associations without the glob matcher (#1591)
-* fix: use musl builds of process plugins without glibc's dynamic loader (#1599)
-* fix: suggest DPRINT_CACHE_DIR when the cache directory can't be created (#1600)
-* fix(npm): support HTTP registries without curl (#1605)
-* perf(npm): replace the node process with dprint when launching via bin.cjs (#1607)
-* perf: compute the plugin cache signature once per run (#1608)
-* fix: use the musl build of a process plugin that has no glibc build (#1609)
-* feat: allow referencing a process plugin's executable by its path (#1601)
-* fix: don't update local plugins (#1610)
-* feat: allow a local process plugin manifest to reference executables (#1611)
-* feat: don't require checksums for local process plugins (#1612)
-* feat: process plugin manifest entry for any platform with a command (#1620)
-
-
-## Install
-
-Run `dprint upgrade` or see 
-
-## Verification
-
-These artifacts have build pro
-
-... (truncated)]]></description>
-    <pubDate>Sat, 12 Dec 2026 20:32:51 GMT</pubDate>
-  </item>
-  <item>
-    <title>[fastapi/fastapi] 0.168.0</title>
-    <link>https://github.com/fastapi/fastapi/releases/tag/0.168.0</link>
-    <guid isPermaLink="true">https://github.com/fastapi/fastapi/releases/tag/0.168.0</guid>
-    <description><![CDATA[> FastAPI includes an official skill that helps coding agents use new features and recommended patterns for your installed version. Install it with `uvx library-skills` in your project. See Develop with AI.
-
-### Features
-
-* ✨ Support `@contextmanager` and `@asynccontextmanager` dependencies. PR #16904 by @tiangolo.]]></description>
-    <pubDate>Fri, 11 Dec 2026 22:44:55 GMT</pubDate>
-  </item>
-  <item>
-    <title>[theMackabu/ant] v17.2.e0ad9358.0</title>
-    <link>https://github.com/theMackabu/ant/releases/tag/v17.2.e0ad9358.0</link>
-    <guid isPermaLink="true">https://github.com/theMackabu/ant/releases/tag/v17.2.e0ad9358.0</guid>
-    <description><![CDATA[> [!IMPORTANT]
-> This release fixes a sandbox escape in `ant:isolate`: code in a bare isolate, the default, could import `node:fs` and other built-ins and read host files. It also fixes a use-after-free in `Ant.serve` when a handler settles after `stop`. Upgrading is recommended for all users.
-
-Ant 17.2 adds a C embedding ABI, with packages for Rust, Zig, C++, Go, Swift, Python, .NET, Java, Ruby, and Lua. Bare isolates are now sealed, so hosts decide which modules untrusted code can load.
-
-This release also adds full-duplex request bodies in `fetch` and `Ant.serve`, WebSocket ping keepalive, cheaper `node:crypto` calls, and `ant completions`.
-
-#### Breaking changes and upgrade notes
-
-- **Bare isolates are sealed.** An `ant:isolate` isolate created without `globals: 'ant'` resolves no modules: static imports, `import`, `require`, and `import.meta.resolve` fail unless the host installs a loader. Embedders install one with `Ant_Module_SetLoader`.
-- **Interrupted scripts throw a 
-
-... (truncated)]]></description>
-    <pubDate>Fri, 11 Dec 2026 21:44:43 GMT</pubDate>
-  </item>
-  <item>
-    <title>[eslint/eslint] v10.17.0</title>
-    <link>https://github.com/eslint/eslint/releases/tag/v10.17.0</link>
-    <guid isPermaLink="true">https://github.com/eslint/eslint/releases/tag/v10.17.0</guid>
-    <description><![CDATA[## Features
-* `290ed4d` feat: skip autofixes for rules suppressed in the suppressions file (#21358) (sethamus)
-* `eb0edf1` feat: handle astral letters in `func-name-matching` (#21498) (sethamus)
-* `0360aa7` feat: report `__proto__` in destructuring patterns in `no-proto` (#21617) (Pixel)
-
-## Bug Fixes
-* `2bfbdbf` fix: upgrade `eslint-scope` to version 9.1.3 (#21666) (Francesco Trotta)
-* `2fbb04e` fix: separate `return` from `super` in `constructor-super` (#21644) (Lê Văn Xuân Hoàn)
-* `3ee1e0c` fix: prevent ASI issues in `arrow-body-style` autofix (#21528) (Valentin)
-* `bb05bb1` fix: capitalized-comments autofix for HTML-like comments (#21648) (Santhosh D)
-* `f1c75b6` fix: support `JSON` callbacks in `no-invalid-this` (#21634) (xbinaryx)
-* `5eb4e48` fix: include --no-inline-config and --quiet in cache validity (#21448) (bhabishnu)
-* `1a62ad4` fix: match AST node type selectors case-insensitively (#21603) (Lê Văn Xuân Hoàn)
-* `305477f` fix: handle AccessorProperty in astUtils (#21609) (S
-
-... (truncated)]]></description>
-    <pubDate>Fri, 11 Dec 2026 19:36:35 GMT</pubDate>
   </item>
 </channel>
 </rss>
