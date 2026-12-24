@@ -5,8 +5,86 @@
   <link>https://github.rkunihiro.dev/</link>
   <description>Recent releases from repositories starred by rkunihiro</description>
   <language>ja</language>
-  <lastBuildDate>Wed, 23 Dec 2026 22:01:19 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 22:01:08 GMT</lastBuildDate>
   <atom:link href="https://github.rkunihiro.dev/feed/github-stars-release.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>[rust-lang/rust] Rust 1.101.0 (1.101.0)</title>
+    <link>https://github.com/rust-lang/rust/releases/tag/1.101.0</link>
+    <guid isPermaLink="true">https://github.com/rust-lang/rust/releases/tag/1.101.0</guid>
+    <description><![CDATA[<a id="1.101.0-Language"></a>
+
+## Language
+
+- [Stabilize the `#[optimize]` attribute], which lets you hint the compiler to optimize an individual function for `size` or `speed`, or to reduce optimizations with `none` (similar to `-Copt-level=0`). The attribute also applies to closures defined inside the annotated function.
+- Allow unary operand types to be inferred later
+- Implement `Fn` traits for safe functions of any ABI
+- Stabilize the WebAssembly `wide-arithmetic` target feature
+- Guarantee that `extern "C"` and `extern "C-unwind"` functions are mutually ABI-compatible
+- Paths to associated types in type parameter defaults that are not fully qualified now get properly resolved
+- Add `let_underscore_drop_guard` lint. It lints against using `let _ = expr;` or `_ = expr` in order to ignore a `DropGuard`.
+
+<a id="1.101.0-Compiler"></a>
+
+## Compiler
+
+- Make inline attributes apply to the generated `poll` in async fn
+- [Allow `#[inline(always)]` together with `#[target_feature(enable = 
+
+... (truncated)]]></description>
+    <pubDate>Thu, 24 Dec 2026 14:03:34 GMT</pubDate>
+  </item>
+  <item>
+    <title>[OpenHands/OpenHands] v1.60.0</title>
+    <link>https://github.com/OpenHands/OpenHands/releases/tag/v1.60.0</link>
+    <guid isPermaLink="true">https://github.com/OpenHands/OpenHands/releases/tag/v1.60.0</guid>
+    <description><![CDATA[## 1.60.0 (2026-12-24)
+
+<!-- Release notes generated using configuration in .github/release.yml at main -->
+
+## What's Changed
+### Features
+* feat(factories): read an installed ratio metric card by @jpshackelford in 
+* feat(factories): save sample cards and group the card picker by @jpshackelford in 
+* feat(factories): sample share-bar cards (1/3 of the sample card stack) by @jpshackelford in 
+* feat(factories): sample change chip on Metric cards (2/3 of the sample card stack) by @jpshackelford in 
+* feat(factories): sample compact table cards (3/3 of the sample card stack) by @jpshackelford in 
+### Bug Fixes
+* fix(factories): save the bucket a charted card reads in by @jpshackelford in 
+* fix(automations): hold Save and Create until agent fields stream in by @enyst in 
+### Maintenance
+* test(factories): give the ratio card read a placementId by @jpshackelford in 
+* chore: bump agent-server to 1.73.1, automation to 2.4.0, extensions to 0.46.0 by @openhands-release-bot[bot] in 
+
+
+**Full
+
+... (truncated)]]></description>
+    <pubDate>Thu, 24 Dec 2026 11:55:30 GMT</pubDate>
+  </item>
+  <item>
+    <title>[Comfy-Org/ComfyUI] v0.50.0</title>
+    <link>https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.50.0</link>
+    <guid isPermaLink="true">https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.50.0</guid>
+    <description><![CDATA[## What's Changed
+* Optimize resident quantized weights for GEMM by @rattus128 in 
+* Fix portable release CI. by @comfyanonymous in 
+* Update workflow templates to v0.11.136 by @comfyui-wiki in 
+* Use comfy-kitchen mesh ops on HIP as well as CUDA by @0xDELUXA in 
+* Support bundled DFlash M8/M16 decoding for Qwen by @rattus128 in 
+* Switch BertTokenizer and ByT5Tokenizer to use tokenizers directly. by @comfyanonymous in 
+* Update workflow templates to v0.11.138 by @comfyui-wiki in 
+* Support Kandinsky ImageSR 2.0 (CORE-742) by @kijai in 
+* Update workflow templates to v0.11.139 by @comfyui-wiki in 
+* Set cudnn attention as the priority for SM90 and SM10X on windows. by @comfyanonymous in 
+* Add node to pass ACE Music audio codes to Yue2. by @comfyanonymous in 
+* Lower solid remesh VRAM by @kijai in 
+* Bump comfyui-frontend-package to 1.62.3 by @DrJKL in 
+* Remove transformers, use tokenizers directly instead. by @comfyanonymous in 
+* Fix issue with last commit. by @comfya
+
+... (truncated)]]></description>
+    <pubDate>Wed, 23 Dec 2026 23:44:35 GMT</pubDate>
+  </item>
   <item>
     <title>[wailsapp/wails] Wails v3.2.0 (v3.2.0)</title>
     <link>https://github.com/wailsapp/wails/releases/tag/v3.2.0</link>
@@ -29,33 +107,6 @@
 
 ... (truncated)]]></description>
     <pubDate>Wed, 23 Dec 2026 20:25:10 GMT</pubDate>
-  </item>
-  <item>
-    <title>[OpenHands/OpenHands] v1.59.0</title>
-    <link>https://github.com/OpenHands/OpenHands/releases/tag/v1.59.0</link>
-    <guid isPermaLink="true">https://github.com/OpenHands/OpenHands/releases/tag/v1.59.0</guid>
-    <description><![CDATA[## 1.59.0 (2026-12-23)
-
-<!-- Release notes generated using configuration in .github/release.yml at main -->
-
-## What's Changed
-### Features
-* feat(chat): queue a message in the browser until the agent finishes by @enyst in 
-* feat(factories): place the same card more than once on a page by @jpshackelford in 
-* feat(factories): save card options per placement by @jpshackelford in 
-* feat(factories): let installed metric cards' declared options be overridden by @jpshackelford in 
-### Bug Fixes
-* fix(chat): enable Send for a programmatically restored composer draft by @SaltGardenia in 
-* fix(ingress): don't reuse upstream sockets for plain-HTTP backends (502 after a 500) by @enyst in 
-* fix(factories): keep table card edit controls inside the card and describe what Save stores by @enyst in 
-### Documentation
-* docs(verify-openhands): map maintenance 2026-12-23 by @enyst in 
-### Maintenance
-* chore(deps): bump vite from 8.4.2 to 8.4.3 by @dependabot[bot] in 
-* chore(deps-dev): bump @types/
-
-... (truncated)]]></description>
-    <pubDate>Wed, 23 Dec 2026 20:16:39 GMT</pubDate>
   </item>
   <item>
     <title>[aws/aws-sdk-js-v3] v3.1197.0</title>
@@ -155,26 +206,6 @@
 
 ... (truncated)]]></description>
     <pubDate>Wed, 23 Dec 2026 18:19:49 GMT</pubDate>
-  </item>
-  <item>
-    <title>[openai/codex] 0.180.0 (rust-v0.180.0)</title>
-    <link>https://github.com/openai/codex/releases/tag/rust-v0.180.0</link>
-    <guid isPermaLink="true">https://github.com/openai/codex/releases/tag/rust-v0.180.0</guid>
-    <description><![CDATA[## New Features
-
-- Set reasoning effort with `--effort` in `codex exec` and `codex review`. Local runs also support `--verbosity` and `--reasoning-summary`. (#68370, #68374, #68378)
-- Control service tier, approval reviewer, web search, and memory reads directly from local `codex exec` commands. (#68914, #68935, #68944, #68947)
-- Eligible `workspace-write` sessions now default to automatic approval review, while respecting explicit reviewer choices and managed policies. (#68884)
-- Codex can follow long-running MCP tasks to completion and display live progress in the TUI and `codex exec`. (#68372, #68972)
-- Start a new session, resume a thread by name or ID, or open settings while a turn is running. (#68939)
-- Open file links from either chat in split view, with local documents and media opening in their desktop apps and source locations staying in the sidebar. (#68566, #68986, #68987)
-
-## Bug Fixes
-
-- Fixed `/export` silently omitting messages when conversation history was only partial
-
-... (truncated)]]></description>
-    <pubDate>Wed, 23 Dec 2026 01:47:07 GMT</pubDate>
   </item>
   <item>
     <title>[sveltejs/kit] @sveltejs/kit@3.7.0</title>
@@ -993,28 +1024,6 @@ Colossal-AI now brings end-to-end **World Model training** and **Ascend 910B NPU
 
 ... (truncated)]]></description>
     <pubDate>Tue, 15 Dec 2026 06:48:25 GMT</pubDate>
-  </item>
-  <item>
-    <title>[Comfy-Org/ComfyUI] v0.49.0</title>
-    <link>https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.0</link>
-    <guid isPermaLink="true">https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.0</guid>
-    <description><![CDATA[## Highlights
-* ACE Music V1 Flash
-* Seemless Tiling nodes that work on many modern models to generate seemless textures. Use the "Seemless Tiling" and "Seemless Tiling (VAE)" nodes. Supported model families: Flux, Ideogram, Krea, MOSS, Qwen Image, Z image, Minimax Image.
-* Spark attention now works on GPUs as old as the 20 and 16 series. If you don't know what spark attention is try the "Model Sparse Attention" node in your favourite video workflow and enjoy the speed boost at the cost of some quality.
-* Various fixes, improvements and optimizations.
-
-## What's Changed
-* Update workflow templates to v0.11.131 by @comfyui-wiki in 
-* Make SaveLoRA report its saved file and fix its file numbering by @guill in 
-* Temporary workaround for turing GPUs crashing in ideogram. by @comfyanonymous in 
-* Fix lint issue. by @comfyanonymous in 
-* Bump comfyui-frontend-package to 1.61.17 by @comfy-pr-bot in 
-* [Partner Nodes] feat(BFL): add FLUX 3.1 Video nodes by @bigcat88 in 
-* [Partne
-
-... (truncated)]]></description>
-    <pubDate>Tue, 15 Dec 2026 01:20:26 GMT</pubDate>
   </item>
   <item>
     <title>[BabylonJS/Babylon.js] 9.40.0</title>
