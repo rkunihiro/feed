@@ -5,8 +5,35 @@
   <link>https://github.rkunihiro.dev/</link>
   <description>Recent releases from repositories starred by rkunihiro</description>
   <language>ja</language>
-  <lastBuildDate>Thu, 24 Dec 2026 22:01:08 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 22:01:11 GMT</lastBuildDate>
   <atom:link href="https://github.rkunihiro.dev/feed/github-stars-release.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>[fastify/fastify-vite] @fastify/vue@2.1.0</title>
+    <link>https://github.com/fastify/fastify-vite/releases/tag/%40fastify/vue%402.1.0</link>
+    <guid isPermaLink="true">https://github.com/fastify/fastify-vite/releases/tag/%40fastify/vue%402.1.0</guid>
+    <description><![CDATA[### Minor Changes
+
+- 5a6e60e: - Upgrade `youch` to v4 and `devalue` to v6
+ - Support `vue-router` v5 in `peerDependencies` (`^4.0.0 || ^5.0.0`)]]></description>
+    <pubDate>Fri, 25 Dec 2026 20:02:20 GMT</pubDate>
+  </item>
+  <item>
+    <title>[pnpm/pnpm] pnpm 12.31 (v12.31.0)</title>
+    <link>https://github.com/pnpm/pnpm/releases/tag/v12.31.0</link>
+    <guid isPermaLink="true">https://github.com/pnpm/pnpm/releases/tag/v12.31.0</guid>
+    <description><![CDATA[This release lets `pnpm fetch --filter` work from the lockfile alone, adds `pnpm permissions check`, removes unused patches and permissions automatically with `unused: prune`, and lowers the peak memory use of `pnpm install`. It carries security fixes, listed first under Patch Changes.
+
+### Minor Changes
+
+- `pnpm fetch --filter` and `--filter-prod` now resolve path and graph selectors such as `{packages/app}...` from `pnpm-lock.yaml` when the workspace uses a shared lockfile. A filtered fetch no longer needs the projects' `package.json` files on disk, so a Docker build can fetch dependencies after copying only the lockfile #16441.
+
+- Added `pnpm permissions check`. It fails when installed dependencies have permissions awaiting approval, so CI can catch new permission requests #19144.
+
+- `patchedDependencies.unused` accepts a new value, `prune`. When a patch matches no installed package, pnpm removes its `patchedDependencies` entry and deletes its patch file. `pnpm update` can n
+
+... (truncated)]]></description>
+    <pubDate>Fri, 25 Dec 2026 01:17:48 GMT</pubDate>
+  </item>
   <item>
     <title>[rust-lang/rust] Rust 1.101.0 (1.101.0)</title>
     <link>https://github.com/rust-lang/rust/releases/tag/1.101.0</link>
@@ -219,15 +246,6 @@
 
 - fix: clear stale issues for `form.for(key)` instances when a preflight schema is set on the remote form function itself (#18095)]]></description>
     <pubDate>Tue, 22 Dec 2026 22:21:45 GMT</pubDate>
-  </item>
-  <item>
-    <title>[fastify/fastify-vite] @fastify/vite@10.2.0</title>
-    <link>https://github.com/fastify/fastify-vite/releases/tag/%40fastify/vite%4010.2.0</link>
-    <guid isPermaLink="true">https://github.com/fastify/fastify-vite/releases/tag/%40fastify/vite%4010.2.0</guid>
-    <description><![CDATA[### Minor Changes
-
-- ea474b3: Allow `reply.html` to fill template placeholders in SPA mode while keeping the app mount point empty.]]></description>
-    <pubDate>Tue, 22 Dec 2026 19:42:14 GMT</pubDate>
   </item>
   <item>
     <title>[bluesky-social/atproto] @atproto/oauth-resolver@0.1.0</title>
@@ -795,21 +813,6 @@ As in previous releases, we've marked many of these changes as breaking out of a
 
 ... (truncated)]]></description>
     <pubDate>Thu, 17 Dec 2026 08:44:52 GMT</pubDate>
-  </item>
-  <item>
-    <title>[pnpm/pnpm] pnpm 12.30 (v12.30.0)</title>
-    <link>https://github.com/pnpm/pnpm/releases/tag/v12.30.0</link>
-    <guid isPermaLink="true">https://github.com/pnpm/pnpm/releases/tag/v12.30.0</guid>
-    <description><![CDATA[This release installs npm packages, runtimes, and `crate:`, `aqua:`, and `gh-release:` tools as tools that link only their commands into `node_modules/.bin`, and adds `pnpm add --save-tool`. A config dependency can now distribute security patches, and `pnpm permissions` accepts `--capability` and `--status`. `pnpm install` now fails on an optional dependency of a project that it cannot resolve. The release also hardens the Python interpreter lookup and the PowerShell command shims.
-
-### Minor Changes
-
-- An npm package in `devDependencies` can be installed as a tool by setting `dependenciesMeta.<name>.tool` to `true`, or with `pnpm add --save-tool <name>`. pnpm links only the tool's commands into `node_modules/.bin`, so the project's code cannot import it, and hoists nothing the tool depends on. Unless `frozenStore` or `symlink: false` is set, the tool and its dependencies are installed into the global virtual store, so projects that use the same tool share one copy #18923.
-
- A ru
-
-... (truncated)]]></description>
-    <pubDate>Wed, 16 Dec 2026 23:43:32 GMT</pubDate>
   </item>
   <item>
     <title>[cli/cli] GitHub CLI 2.108.0 (v2.108.0)</title>
