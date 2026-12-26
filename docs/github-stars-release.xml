@@ -5,8 +5,44 @@
   <link>https://github.rkunihiro.dev/</link>
   <description>Recent releases from repositories starred by rkunihiro</description>
   <language>ja</language>
-  <lastBuildDate>Fri, 25 Dec 2026 22:01:11 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 22:01:15 GMT</lastBuildDate>
   <atom:link href="https://github.rkunihiro.dev/feed/github-stars-release.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>[ajv-validator/ajv] v8.21.0</title>
+    <link>https://github.com/ajv-validator/ajv/releases/tag/v8.21.0</link>
+    <guid isPermaLink="true">https://github.com/ajv-validator/ajv/releases/tag/v8.21.0</guid>
+    <description><![CDATA[Changes and fixes:
+- Keywords after a passing `$dynamicRef` or `$recursiveRef` are applied (#2767).
+- `unevaluatedProperties` and `uniqueItems` handle data keys such as `toString` and `__proto__` (#2766).
+- `uniqueItems`, `enum` and `const` no longer throw on objects with `valueOf` or `toString` data (fast-deep-equal 3.1.5, #2768).
+- JTD: empty forms and empty `properties` (#2762); prototype handling in the parser (#2614).
+- Standalone code: string keys are quoted, and `$id` is encoded in the sourceURL comment (#2752).
+- `coerceTypes: "array"` works with nullable and multi-type schemas (#2772, by Esteve Castells).
+- `ValueScope`, `and`, `or` and `not` are exported from all entry points, for `CodeGen` users (#2770).]]></description>
+    <pubDate>Sat, 26 Dec 2026 15:09:28 GMT</pubDate>
+  </item>
+  <item>
+    <title>[bcherny/json-schema-to-typescript] v17.0.0</title>
+    <link>https://github.com/bcherny/json-schema-to-typescript/releases/tag/v17.0.0</link>
+    <guid isPermaLink="true">https://github.com/bcherny/json-schema-to-typescript/releases/tag/v17.0.0</guid>
+    <description><![CDATA[Version 17 generates more accurate types, so your output will change. It also needs Node.js 22.19 or later.
+
+To upgrade:
+
+1. Update Node.js. If you can't yet, stay on 16: `npm install json-schema-to-typescript@16`.
+2. Regenerate your types and read the diff. "Types that change" below explains the common differences.
+3. Fix imports of generated types that were renamed. Most are numbered copies such as `Address1`, which are now gone.
+
+No option brings back the old types.
+
+### Breaking: requirements and new errors
+
+- **Node.js 22.19 or later is required.** Version 16 is the last to run on Node.js 16, 18 and 20. The new minimum comes from upgrading $RefParser, which resolves `$ref`s, from 11.9 to 16.0 (#842, #890).
+- **`$ref`s to your own network are refused.** This covers HTTP URLs on localhost, private networks (`127.*`, `10.*`, `192.168.*`), internal hosts (`*.internal`, `*.local`) and internal ports (8080, 8443, 5432 and others). If you trust your schemas, allow them with `$refOptions:
+
+... (truncated)]]></description>
+    <pubDate>Fri, 25 Dec 2026 22:03:23 GMT</pubDate>
+  </item>
   <item>
     <title>[fastify/fastify-vite] @fastify/vue@2.1.0</title>
     <link>https://github.com/fastify/fastify-vite/releases/tag/%40fastify/vue%402.1.0</link>
@@ -802,19 +838,6 @@ As in previous releases, we've marked many of these changes as breaking out of a
     <pubDate>Thu, 17 Dec 2026 11:52:58 GMT</pubDate>
   </item>
   <item>
-    <title>[anomalyco/opencode] v2.6.0</title>
-    <link>https://github.com/anomalyco/opencode/releases/tag/v2.6.0</link>
-    <guid isPermaLink="true">https://github.com/anomalyco/opencode/releases/tag/v2.6.0</guid>
-    <description><![CDATA[### Highlights
-
-- **Goodbye Electron: Native Desktop and Web on Rune**: Up to 100× faster, as low as 40 MB CPU / 90 MB GPU in Windows Task Manager, and up to 40% smaller installers. We ditched Electron for Rust on Rune with fluid motion, zero Chromium at launch, automatic v2.5.1 migration, and the same app in your browser. (#70567, #70593)
-- **Experimental Psychoscript GUI Plugins**: Extend OpenCode Desktop with zero-build plain JavaScript (`.js`) plugins and a `plugin.toml` manifest, using the same contract our built-in browser, terminal, and review plugins run on. Install with `opencode plugin add`, approve permissions, and live-reload with `--plugin-hot`. (#70596, #70624)
-- **Automations Workbench and Live Edits**: Manage automations in a full-width workbench showing full scripts and arguments inline, and inspect a session's automations inside the **Details** side panel. Edit automations in place without losing history or state, and set an optional `timeout` now that the 30-second c
-
-... (truncated)]]></description>
-    <pubDate>Thu, 17 Dec 2026 08:44:52 GMT</pubDate>
-  </item>
-  <item>
     <title>[cli/cli] GitHub CLI 2.108.0 (v2.108.0)</title>
     <link>https://github.com/cli/cli/releases/tag/v2.108.0</link>
     <guid isPermaLink="true">https://github.com/cli/cli/releases/tag/v2.108.0</guid>
@@ -1087,37 +1110,6 @@ Colossal-AI now brings end-to-end **World Model training** and **Ascend 910B NPU
 
 ... (truncated)]]></description>
     <pubDate>Sun, 13 Dec 2026 09:29:02 GMT</pubDate>
-  </item>
-  <item>
-    <title>[sindresorhus/eslint-plugin-unicorn] v81.0.0</title>
-    <link>https://github.com/sindresorhus/eslint-plugin-unicorn/releases/tag/v81.0.0</link>
-    <guid isPermaLink="true">https://github.com/sindresorhus/eslint-plugin-unicorn/releases/tag/v81.0.0</guid>
-    <description><![CDATA[## Breaking
-
-- `no-null`: Report the `null` type (#4024) d71eac8e
-	- TypeScript types like `string | null` are now reported, with a suggestion to use `undefined`. You may see new reports.
-
-## New rules
-
-- `no-two-element-array-literal-loop` (#4083) f49e51ed
-- `no-caught-error-message-rewrite` (#4080) dd4d53f3
-- `prefer-map-get` (#4059) 79a239ba
-- `prefer-named-character-references` (#4039) b82aeaac
-- `prefer-string-coercion` (#4038) e34a6a8f
-- `no-adjacent-block-comments` (#4036) 0bfc6c93
-- `no-magic-escape-sequences` (#4030) c0c1432d f2242f76
-
-## Improvements
-
-- Fix duplicate reports when a loader evaluates the plugin's modules more than once (#4079) 893afb79
-- Read `package.json` changes between lint runs, so editors do not need to restart ESLint 471911bf
-- Improve performance
-- `custom-error-definition`: Add `checkNamePlacement` option (#4081) efb8b73a
-- `no-missing-local-resource`: Add `ignore` option, and skip paths outside the project (#4016) a5119851
-- `no-
-
-... (truncated)]]></description>
-    <pubDate>Sat, 12 Dec 2026 22:34:54 GMT</pubDate>
   </item>
 </channel>
 </rss>
