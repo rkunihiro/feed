@@ -5,48 +5,166 @@
   <link>https://github.rkunihiro.dev/</link>
   <description>Recent releases from repositories starred by rkunihiro</description>
   <language>ja</language>
-  <lastBuildDate>Tue, 29 Dec 2026 22:01:16 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 22:01:16 GMT</lastBuildDate>
   <atom:link href="https://github.rkunihiro.dev/feed/github-stars-release.xml" rel="self" type="application/rss+xml" />
   <item>
-    <title>[aws/aws-sdk-js-v3] v3.1199.0</title>
-    <link>https://github.com/aws/aws-sdk-js-v3/releases/tag/v3.1199.0</link>
-    <guid isPermaLink="true">https://github.com/aws/aws-sdk-js-v3/releases/tag/v3.1199.0</guid>
-    <description><![CDATA[#### 3.1199.0(2026-12-29)
+    <title>[bcherny/json-schema-to-typescript] v18.3.0</title>
+    <link>https://github.com/bcherny/json-schema-to-typescript/releases/tag/v18.3.0</link>
+    <guid isPermaLink="true">https://github.com/bcherny/json-schema-to-typescript/releases/tag/v18.3.0</guid>
+    <description><![CDATA[- **Use a generated validator as a tool for an AI model.** Pass `--validators` and `--exportSchema` together, and the AI SDK and version 2 of the MCP TypeScript SDK take `Person` as it is. They tell the model what the input looks like, check it, and know its type. See the docs (#1042).
 
-##### Chores
+ ```sh
+ npx json2ts -i person.json -o person.ts --validators --exportSchema
+ ```
 
-* **core/protocols:** sigv4 and xml codec performance improvements (#8511) (68f7e2e5)
-* **core:** raise bowser minimum to 2.15.0 (#8518) (92228a0f)
+ ```ts
+ import {tool} from 'ai'
+ import {Person} from './person.js'
+
+ const addPerson = tool({
+ inputSchema: Person,
+ execute: async person => `Added ${person.name}` // person is a Person
+ })
+ ```
+
+- **`json2ts` says what it wrote,** such as `Wrote person.d.ts with Person and Address (95 ms)`. Before, it printed nothing. If you don't pass an output path, it still prints only the types (#1035).]]></description>
+    <pubDate>Wed, 30 Dec 2026 20:39:15 GMT</pubDate>
+  </item>
+  <item>
+    <title>[aws/aws-sdk-js-v3] v3.1200.0</title>
+    <link>https://github.com/aws/aws-sdk-js-v3/releases/tag/v3.1200.0</link>
+    <guid isPermaLink="true">https://github.com/aws/aws-sdk-js-v3/releases/tag/v3.1200.0</guid>
+    <description><![CDATA[#### 3.1200.0(2026-12-30)
+
+##### Documentation Changes
+
+* **supplemental-docs:** describe options that reduce CPU time per request (#8529) (90f54f49)
 
 ##### New Features
 
-* **clients:** update client endpoints as of 2026-12-29 (1bcdc9c1)
-* **client-mgn:** AWS Transform for migrations now returns the Availability Zone ID of each subnet in network migration mapper segment constructs, so you can see the zone that a subnet is placed in. (b6dc1c00)
-* **client-mediapackagev2:** This feature adds an option to MediaPackage v2 TS origin endpoints to write the SAMPLE-AES audio setup information and transport stream timestamp in a single ID3 tag in packed audio segments (4c1140cf)
-* **client-neptune-graph:** Adds support for updating replicaCount on provisioned graphs and updates validations for new fields introduced with Graph Sessions. (d2d3edb4)
-* **client-connect:** Amazon Connect custom metrics can now read data from related event sources via RelatedEve
+* **clients:** update client endpoints as of 2026-12-30 (c95d1928)
+* **client-sagemaker:** Adds the SecurityConfig parameter to CreateHub and DescribeHub to encrypt hub content with a customer managed AWS KMS key. Adds the IncludedData parameter to DescribeHubContent. Set it to MetadataOnly to retrieve metadata without decrypt permission on the key (default AllData returns full content). (5ba05724)
+* **client-connect:** Amazon Connect now supports agent proficiency levels from 0 to 10. New SearchTaskTemplates API allows for users to search for task templates based on task template name, task template description, field names, and field descriptions. CreateTaskTemplate now supports tag-on-create capabilities. (8653a223)
+* **client-emr-containers:** This feature adds managedLogs and the S3 log encryptionKeyArn to job te
 
 ... (truncated)]]></description>
-    <pubDate>Tue, 29 Dec 2026 19:50:55 GMT</pubDate>
+    <pubDate>Wed, 30 Dec 2026 19:58:30 GMT</pubDate>
   </item>
   <item>
-    <title>[aws/aws-sdk-go-v2] Release (2026-12-29) (release-2026-12-29)</title>
-    <link>https://github.com/aws/aws-sdk-go-v2/releases/tag/release-2026-12-29</link>
-    <guid isPermaLink="true">https://github.com/aws/aws-sdk-go-v2/releases/tag/release-2026-12-29</guid>
+    <title>[aws/aws-sdk-go-v2] Release (2026-12-30) (release-2026-12-30)</title>
+    <link>https://github.com/aws/aws-sdk-go-v2/releases/tag/release-2026-12-30</link>
+    <guid isPermaLink="true">https://github.com/aws/aws-sdk-go-v2/releases/tag/release-2026-12-30</guid>
     <description><![CDATA[## General Highlights
-* **Dependency Update**: Update to smithy-go v1.33.1.
 * **Dependency Update**: Updated to the latest SDK module versions
 
 ## Module Highlights
-* `github.com/aws/aws-sdk-go-v2`: v1.51.4
- * **Bug Fix**: Stop retrying `InvalidToken` errors. Retry `ExpiredTokenException` as well as `ExpiredToken`, only when the called operation does not model the error.
-* `github.com/aws/aws-sdk-go-v2/service/bedrockagentcore`: [v1.67.0](service/bedrockagentcore/CHANGELOG.md#v1670-2026-12-29)
- * **Feature**: Adds a completionCode parameter to CompleteResourceTokenAuth. Pass back the single-use code that is appended to the authorization redirect, so that completing a session requires having received that redirect rather than only knowing the session URI.
-* `github.com/aws/aws-sdk-go-v2/service/bedrockagentcorecontrol`: [v1.92.0](service/bedrockagentcorecontrol/CHANGELOG.md#v1920-2026-12-29)
- * **Feature**: Amazon Bedrock AgentCore Gateway Lambda targets now support an optional propagat
+* `github.com/aws/aws-sdk-go-v2`: v1.51.5
+ * **Bug Fix**: Measure the adaptive retry mode's request send rate with the monotonic clock, so a step of the system clock no longer holds a client near the minimum send rate of 0.5 requests a second.
+* `github.com/aws/aws-sdk-go-v2/credentials`: [v1.22.6](credentials/CHANGELOG.md#v1226-2026-12-30)
+ * **Bug Fix**: Time out an unanswered STS, SSO, login, or container credential request after one minute when the context has no deadline, so that it no longer blocks all later credential refreshes.
+* `github.com/aws/aws-sdk-go-v2/feature/s3/transfermanager`: [v0.6.13](feature/s3/transfermanager/CHANGELOG.md#v0613-2026-12-30)
+ * **Bug Fix**: Cancel ongoing transfers in `UploadDirectory` and `DownloadDirectory` when the failure policy returns an error.
+ * **Bug Fix**: Multipart uploads of an `*os.File` now upload the size the file had when `
 
 ... (truncated)]]></description>
-    <pubDate>Tue, 29 Dec 2026 19:47:22 GMT</pubDate>
+    <pubDate>Wed, 30 Dec 2026 19:57:05 GMT</pubDate>
+  </item>
+  <item>
+    <title>[aardappel/goose] Goose v2026.8 (v2026.8)</title>
+    <link>https://github.com/aardappel/goose/releases/tag/v2026.8</link>
+    <guid isPermaLink="true">https://github.com/aardappel/goose/releases/tag/v2026.8</guid>
+    <description><![CDATA[Prebuilt compilers with the blessed packages (gfx, audio, ui, physics) compiled in. Unpack anywhere and put the directory on PATH; see "Install a release" in README.md for what each platform needs besides, and for checking a download against SHA256SUMS.
+
+
+## What's Changed
+* perf(typecheck): cache global RootCandidates and HoldsPlainRef by @Lemon4ksan in 
+* Use std::thread for split compile workers by @chenrui333 in 
+* Keep cached array counts in force past a from_bytes verifier by @bgourlie in 
+* Judge a slice's bounds check before stating what its length proves by @Christian-SC26 in 
+* Include <climits> in src/typecheck.h for INT_MAX by @BhardwajBhat in 
+* Pass a root of more than 8 members by its descriptor's address by @faustojc in 
+* Name the first variant where an enum has no default value by @Christian-SC26 in 
+* Document scope-exit cleanup in the C++/Rust migration guide by @Fasky05 in 
+* Recover documentation search after a failed index request by @Fasky05 in 
+* Preserve filen
+
+... (truncated)]]></description>
+    <pubDate>Wed, 30 Dec 2026 19:43:42 GMT</pubDate>
+  </item>
+  <item>
+    <title>[bluesky-social/atproto] @atproto/ozone@0.17.0</title>
+    <link>https://github.com/bluesky-social/atproto/releases/tag/%40atproto/ozone%400.17.0</link>
+    <guid isPermaLink="true">https://github.com/bluesky-social/atproto/releases/tag/%40atproto/ozone%400.17.0</guid>
+    <description><![CDATA[### Minor Changes
+
+- #5767 `a533e38` Thanks @gcwill70! - Accept report targeting when scheduling takedowns. Reports are closed immediately but are reopened if failures occur during execution.
+
+### Patch Changes
+
+- #6242 `6f48ed9` Thanks @blackmichael! - Resume the Ozone verification listener from its latest saved cursor when Jetstream reconnects.
+
+- #6225 `b1d1880` Thanks @rafaeleyng! - Use Ozone’s service token for `app.bsky.labeler.getServices` and `com.atproto.label.queryLabels` requests to AppView.]]></description>
+    <pubDate>Wed, 30 Dec 2026 16:03:17 GMT</pubDate>
+  </item>
+  <item>
+    <title>[sveltejs/svelte] svelte@5.64.0</title>
+    <link>https://github.com/sveltejs/svelte/releases/tag/svelte%405.64.0</link>
+    <guid isPermaLink="true">https://github.com/sveltejs/svelte/releases/tag/svelte%405.64.0</guid>
+    <description><![CDATA[### Minor Changes
+
+- feat: add `$derived.deep.by` (#19947)
+
+### Patch Changes
+
+- fix: remove the `value` attribute of `<progress>`, `<meter>` and `<li>` when the value is null or undefined instead of setting it to `0` (#19923)
+
+- fix: don't crash on out-of-range escape sequences in CSS identifiers (#20174)
+
+- fix: hydrate `{@html ...}` content that contains empty comments (#20077)
+
+- fix: scope keyframes when a tab or newline follows `@keyframes`, or whitespace precedes the colon of an `animation` declaration (#19673)
+
+- fix: recognize capture event handlers in accessibility checks (#20108)
+
+- fix: recognize mixed-case media types in `MediaQuery` (#20176)
+
+- fix: prevent `derived` stores with more than 32 inputs from emitting inconsistent intermediate values (#20167)
+
+- fix: compute CSP script hashes on server runtimes without a global `Buffer` (#19592)
+
+- fix: treat CSS attribute selector `i`/`s` flags case-insensitively (#20093)
+
+- fix: allow comments at the end of `{const ...}` and 
+
+... (truncated)]]></description>
+    <pubDate>Wed, 30 Dec 2026 13:53:45 GMT</pubDate>
+  </item>
+  <item>
+    <title>[web-infra-dev/rspack] v2.4.0</title>
+    <link>https://github.com/web-infra-dev/rspack/releases/tag/v2.4.0</link>
+    <guid isPermaLink="true">https://github.com/web-infra-dev/rspack/releases/tag/v2.4.0</guid>
+    <description><![CDATA[## What's Changed
+
+## 🎉 See Announcing Rspack 2.4 for more details.
+
+### Breaking Changes 🍭
+
+* feat(ids)!: default to compact-hashed chunk and module ids by @LingyuCoder in #17194
+
+### New Features 🎉
+
+* feat(tree-shaking): treat derived classes with a constructor as pure by @hai-x in #17157
+* feat(mf): distinguish shared modules by scope and layer by @ScriptedAlchemy in #12977
+* feat(mf): initialize layered remotes with their declared share scopes by @ScriptedAlchemy in #14911
+* feat(mf): set a layer per container expose by @ScriptedAlchemy in #14912
+* feat(mf): emit layered federation manifest metadata by @ScriptedAlchemy in #14913
+* feat(watcher): add LinkResolver for symlink chain resolution by @stormslowly in #17174
+* feat(core): add ChunkGroup.parentsIterable by @driftwright in #17136
+* feat(watcher): support top-level followSymlinks for files, missing, and directories by @stormslowly in #17146
+* feat(cache): support object config and resource-based keys for l
+
+... (truncated)]]></description>
+    <pubDate>Wed, 30 Dec 2026 10:10:49 GMT</pubDate>
   </item>
   <item>
     <title>[Nano-Collective/nanocoder] nanocoder v1.33.0 (v1.33.0)</title>
@@ -301,28 +419,6 @@ You can read about our versioning strategy and releases on our website.]]></desc
     <pubDate>Sat, 26 Dec 2026 15:09:28 GMT</pubDate>
   </item>
   <item>
-    <title>[bcherny/json-schema-to-typescript] v17.0.0</title>
-    <link>https://github.com/bcherny/json-schema-to-typescript/releases/tag/v17.0.0</link>
-    <guid isPermaLink="true">https://github.com/bcherny/json-schema-to-typescript/releases/tag/v17.0.0</guid>
-    <description><![CDATA[Version 17 generates more accurate types, so your output will change. It also needs Node.js 22.19 or later.
-
-To upgrade:
-
-1. Update Node.js. If you can't yet, stay on 16: `npm install json-schema-to-typescript@16`.
-2. Regenerate your types and read the diff. "Types that change" below explains the common differences.
-3. Fix imports of generated types that were renamed. Most are numbered copies such as `Address1`, which are now gone.
-
-No option brings back the old types.
-
-### Breaking: requirements and new errors
-
-- **Node.js 22.19 or later is required.** Version 16 is the last to run on Node.js 16, 18 and 20. The new minimum comes from upgrading $RefParser, which resolves `$ref`s, from 11.9 to 16.0 (#842, #890).
-- **`$ref`s to your own network are refused.** This covers HTTP URLs on localhost, private networks (`127.*`, `10.*`, `192.168.*`), internal hosts (`*.internal`, `*.local`) and internal ports (8080, 8443, 5432 and others). If you trust your schemas, allow them with `$refOptions:
-
-... (truncated)]]></description>
-    <pubDate>Fri, 25 Dec 2026 22:03:23 GMT</pubDate>
-  </item>
-  <item>
     <title>[fastify/fastify-vite] @fastify/vue@2.1.0</title>
     <link>https://github.com/fastify/fastify-vite/releases/tag/%40fastify/vue%402.1.0</link>
     <guid isPermaLink="true">https://github.com/fastify/fastify-vite/releases/tag/%40fastify/vue%402.1.0</guid>
@@ -528,19 +624,6 @@ No option brings back the old types.
     <pubDate>Tue, 22 Dec 2026 22:21:45 GMT</pubDate>
   </item>
   <item>
-    <title>[bluesky-social/atproto] @atproto/oauth-resolver@0.1.0</title>
-    <link>https://github.com/bluesky-social/atproto/releases/tag/%40atproto/oauth-resolver%400.1.0</link>
-    <guid isPermaLink="true">https://github.com/bluesky-social/atproto/releases/tag/%40atproto/oauth-resolver%400.1.0</guid>
-    <description><![CDATA[### Minor Changes
-
-- #6213 `5987fc8` Thanks @matthieusieben! - **Breaking:** outside of browsers and React Native apps, `safeFetch` is required for requests to hosts chosen by users, and its absence throws: by `@atproto-labs/did-resolver` (`did:web`), `@atproto-labs/handle-resolver` (well-known resolution), `@atproto-labs/identity-resolver` (`createIdentityResolver`), `@atproto/oauth-resolver`, `@atproto/oauth-client`, `@atproto/lex-resolver` (`LexResolver`), `@atproto/lex-server` (`serviceAuth`, unless given a `didResolver`) and `@atproto/lex-space` (`SpaceReader`, `SpaceClient`, `buildSpaceCredentialProvider`).
- 
- `safeFetch` is used for the hosts named by DID documents, handles and OAuth metadata (including the PDS that `LexResolver` fetches a lexicon from, and the PDSes a `SpaceReader` reads from), and `fetch` for the trusted ones (e.g. the PLC directory). `@atproto/lex-space` takes both options. The metadata resolvers of `@atproto/oauth-resolver` and `OAuthSession` take their fetc
-
-... (truncated)]]></description>
-    <pubDate>Tue, 22 Dec 2026 19:36:35 GMT</pubDate>
-  </item>
-  <item>
     <title>[cloudflare/workers-sdk] wrangler@4.177.0</title>
     <link>https://github.com/cloudflare/workers-sdk/releases/tag/wrangler%404.177.0</link>
     <guid isPermaLink="true">https://github.com/cloudflare/workers-sdk/releases/tag/wrangler%404.177.0</guid>
@@ -662,39 +745,6 @@ when this feature is enabled. ([#8745])
 
 ... (truncated)]]></description>
     <pubDate>Sun, 20 Dec 2026 19:47:45 GMT</pubDate>
-  </item>
-  <item>
-    <title>[sveltejs/svelte] svelte@5.63.0</title>
-    <link>https://github.com/sveltejs/svelte/releases/tag/svelte%405.63.0</link>
-    <guid isPermaLink="true">https://github.com/sveltejs/svelte/releases/tag/svelte%405.63.0</guid>
-    <description><![CDATA[### Minor Changes
-
-- feat: warn about autoplaying `<audio>` and `<video>` elements that are not muted (#19871)
-
-- feat: add `$state.deep` and `$derived.deep` for explicitly deep reactive state and derived values (#19750)
-
-### Patch Changes
-
-- fix: analyze block binding defaults and wait for their async dependencies (#19858)
-
-- fix: reject await expressions in synchronous block and derived destructuring patterns (#19852)
-
-- fix: reject uncalled runes passed as function arguments (#19856)
-
-- fix: warn about every string that contains bidirectional control characters (#19887)
-
-- perf: visit each derived once when marking reactions after a write (#19862)
-
-- fix: preserve nullish and async derived overrides during server rendering (#19854)
-
-- fix: check every `<track>` of a `<video>` for captions in `a11y_media_has_caption` (#19876)
-
-- fix: keep form bindings in sync when a control is named `elements` (#19844)
-
-- fix: keep assignments to inherited keys like `toString` on state proxies (#197
-
-... (truncated)]]></description>
-    <pubDate>Sun, 20 Dec 2026 17:08:28 GMT</pubDate>
   </item>
   <item>
     <title>[nanaism/yomiyasu] v3.6.0</title>
@@ -1108,39 +1158,6 @@ Colossal-AI now brings end-to-end **World Model training** and **Ascend 910B NPU
 
 * **bigtable:** wire Cloud Bigtable gRPC services (#965) (a6b2e0b), closes #38]]></description>
     <pubDate>Wed, 16 Dec 2026 02:31:47 GMT</pubDate>
-  </item>
-  <item>
-    <title>[Seldaek/monolog] 3.14.0</title>
-    <link>https://github.com/Seldaek/monolog/releases/tag/3.14.0</link>
-    <guid isPermaLink="true">https://github.com/Seldaek/monolog/releases/tag/3.14.0</guid>
-    <description><![CDATA[* Security: Fixed `DeduplicationHandler`'s default store in the shared temp dir being shared and writable across users of a host: its name now includes the user id, it is skipped (records pass through) when it is a symlink or owned by another user, and planted future-dated entries no longer suppress records (#2109)
- * Security: Fixed `MailHandler` choosing between text/html and text/plain from the first byte of the formatted body, which let a log message starting with `<` turn a plain-text mail into HTML, the content type now comes from the formatter (#2105)
- * Added `useRfc5424Level` to `NormalizerFormatter`-based formatters (JSON, line, Logstash, scalar) and `FluentdFormatter` to write RFC 5424 severities (0-7) instead of Monolog's internal level values, plus `Level::fromRFC5424Level` (#2080)
- * Added IPv6 address support to `SyslogUdpHandler` (#2125)
- * Added support for elasticsearch/elasticsearch and ruflin/elastica 9 (#2129)
- * Added `LineFormatter::getFormat` (#2105)
- * Ad
-
-... (truncated)]]></description>
-    <pubDate>Tue, 15 Dec 2026 21:56:49 GMT</pubDate>
-  </item>
-  <item>
-    <title>[vercel-labs/scriptc] v0.6.0</title>
-    <link>https://github.com/vercel-labs/scriptc/releases/tag/v0.6.0</link>
-    <guid isPermaLink="true">https://github.com/vercel-labs/scriptc/releases/tag/v0.6.0</guid>
-    <description><![CDATA[## 0.6.0
-
-### Highlights
-
-- **Node.js parity:** the global `URLPattern` class, `process.listeners`, `process.listenerCount` and `process.removeAllListeners`, `postMessage` transfer lists, `child_process` diagnostics channel events, `TextEncoder.encodeInto`, `String.prototype.isWellFormed` and `toWellFormed`, and a Unix socket path up to the full `sun_path` length.
-- **TypeScript:** the DOM input event parameter types compile, a generic class's constructor parameters instantiate for each specialization, and an enum declared in a companion declaration file is read from its module.
-- **Runtime speed:** a regular expression over a one-byte subject compiles into a small program, element-wise typed-array updates run as vector loops, and the main heap uses huge pages from 8 MiB.
-- **Build speed:** a program lowers in sharded units that merge in order, repeated compile analyses are computed once per program, and generated code stays off thread-local storage unless a worker can start.
-
-### Feat
-
-... (truncated)]]></description>
-    <pubDate>Tue, 15 Dec 2026 21:34:07 GMT</pubDate>
   </item>
 </channel>
 </rss>
