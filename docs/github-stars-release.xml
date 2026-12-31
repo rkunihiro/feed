@@ -5,30 +5,120 @@
   <link>https://github.rkunihiro.dev/</link>
   <description>Recent releases from repositories starred by rkunihiro</description>
   <language>ja</language>
-  <lastBuildDate>Wed, 30 Dec 2026 22:01:16 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 22:01:13 GMT</lastBuildDate>
   <atom:link href="https://github.rkunihiro.dev/feed/github-stars-release.xml" rel="self" type="application/rss+xml" />
   <item>
-    <title>[bcherny/json-schema-to-typescript] v18.3.0</title>
-    <link>https://github.com/bcherny/json-schema-to-typescript/releases/tag/v18.3.0</link>
-    <guid isPermaLink="true">https://github.com/bcherny/json-schema-to-typescript/releases/tag/v18.3.0</guid>
-    <description><![CDATA[- **Use a generated validator as a tool for an AI model.** Pass `--validators` and `--exportSchema` together, and the AI SDK and version 2 of the MCP TypeScript SDK take `Person` as it is. They tell the model what the input looks like, check it, and know its type. See the docs (#1042).
+    <title>[floci-io/floci-gcp] 0.18.0</title>
+    <link>https://github.com/floci-io/floci-gcp/releases/tag/0.18.0</link>
+    <guid isPermaLink="true">https://github.com/floci-io/floci-gcp/releases/tag/0.18.0</guid>
+    <description><![CDATA[# 0.18.0 (2026-12-31)
+
+
+### Bug Fixes
+
+* **artifactregistry:** let registry requests wait on threads of their own (#1128) (fe81877), closes #1112
+* **bigquery:** accept a multipart upload without uploadType (#1145) (cdd0017), closes #1123
+* **bigquery:** read a declared _field_N through a passed-on column or a correlated subquery like BigQuery (#1095) (ce724b8)
+* **cloudrun:** remove worker pool containers before Docker calls stop working (#1146) (8c9dc69)
+* **datastore:** keep the parents of an entity key (#1150) (be48c83), closes #1144
+* **gcs:** accept a soft delete retention from 3 days (#1117) (4306215), closes #1113
+* **grpc:** keep the caller's credential in blocking work while the interceptors return (#1157) (3d75c9b), closes #1137
+* **iam:** check Secret Manager and Resource Manager in domain-scoped projects (#1136) (79b2674), closes #1134
+* **kafka:** read a cluster's capacityConfig from int64 strings (#1140) (ab2b4dd), closes #1122
+* **kafka:** remove Kafka and Cloud SQL con
+
+... (truncated)]]></description>
+    <pubDate>Thu, 31 Dec 2026 21:55:46 GMT</pubDate>
+  </item>
+  <item>
+    <title>[bcherny/json-schema-to-typescript] v18.4.0</title>
+    <link>https://github.com/bcherny/json-schema-to-typescript/releases/tag/v18.4.0</link>
+    <guid isPermaLink="true">https://github.com/bcherny/json-schema-to-typescript/releases/tag/v18.4.0</guid>
+    <description><![CDATA[Two changes can give you a new error after you upgrade: the fix for types with `additionalProperties: false`, and the stricter `--check`. Both are below, with what to do.
+
+- **Generate validators for many schemas together.** `--validators` now works with one output for all schemas and with `--imports`, also if the files refer to each other in a circle. In code, `compileToOneFile` and `compileFiles` take `validators` too (#1047).
 
  ```sh
- npx json2ts -i person.json -o person.ts --validators --exportSchema
+ npx json2ts -i schemas/ -o types.ts --validators
+ npx json2ts -i schemas/ -o types/ --validators --imports
  ```
 
- ```ts
- import {tool} from 'ai'
- import {Person} from './person.js'
+- **Validators are no longer experimental.** Minor versions don't change how you use `is`, `parse`, `errors` and Standard Schema (#1047).
+- **`json2ts init` turns on `additionalProperties: false` in new config files.** With this option, a typo in a property's name is a type error. The default hasn't changed: without the option, types still accept any extra property (#1045).
+- **`additionalProperties: false` no longer makes types that reject 
 
- const addPerson = tool({
- inputSchema: Person,
- execute: async person => `Added ${person.name}` // person is a Person
- })
- ```
+... (truncated)]]></description>
+    <pubDate>Thu, 31 Dec 2026 17:56:41 GMT</pubDate>
+  </item>
+  <item>
+    <title>[sveltejs/kit] @sveltejs/adapter-bun@1.1.0</title>
+    <link>https://github.com/sveltejs/kit/releases/tag/%40sveltejs/adapter-bun%401.1.0</link>
+    <guid isPermaLink="true">https://github.com/sveltejs/kit/releases/tag/%40sveltejs/adapter-bun%401.1.0</guid>
+    <description><![CDATA[### Minor Changes
 
-- **`json2ts` says what it wrote,** such as `Wrote person.d.ts with Person and Address (95 ms)`. Before, it printed nothing. If you don't pass an output path, it still prints only the types (#1035).]]></description>
-    <pubDate>Wed, 30 Dec 2026 20:39:15 GMT</pubDate>
+- feat: embed precompressed assets in executables when `precompress` is set (#18137)
+
+- feat: accept every `Bun.build` option that the adapter doesn't reserve, such as `dropLabels` and `legalComments` (#18201)
+
+### Patch Changes
+
+- fix: print Bun's warnings when an executable is built successfully (#18201)
+
+- perf: keep static files smaller than 1 MiB in memory once they have been requested, up to 64 MiB in total (#17944)
+
+- fix: reject a `PORT` that is not an integer from `0` through `65535`, instead of using the unprefixed `PORT` when it is empty (#18189)
+- Updated dependencies:
+ - @sveltejs/kit@3.7.1
+ - @sveltejs/adapter-server@0.3.0]]></description>
+    <pubDate>Thu, 31 Dec 2026 09:19:50 GMT</pubDate>
+  </item>
+  <item>
+    <title>[floci-io/floci] 2.8.0</title>
+    <link>https://github.com/floci-io/floci/releases/tag/2.8.0</link>
+    <guid isPermaLink="true">https://github.com/floci-io/floci/releases/tag/2.8.0</guid>
+    <description><![CDATA[# 2.8.0 (2026-12-31)
+
+### Features
+
+* **accessanalyzer:** add archive rules and analyzer tags (#12606) (83eff3c)
+* **account:** add the multi-party approval configuration (#13030) (a286e7f)
+* **account:** serve Regions, primary email updates and GovCloud accounts (#12434) (7eb6e3c)
+* **acm:** search certificates, list domain validations and answer the resource tag operations (#12554) (28bcb63)
+* **amazonmq:** add broker configurations and tags (#12701) (8c8baef)
+* **amplify:** add Hosting apps, branches and tags (#12356) (489f6b8), closes #5414
+* **amplify:** add Hosting manual deployments (#12386) (4d7fdd9), closes #5414
+* **amplify:** add Hosting webhooks and backend environments (#12377) (2c818c8), closes #5414
+* **amplify:** add sign-in to Gen 3 backends (#12843) (e949f83), closes #5414
+* **amplify:** add the Data API of Gen 3 backends (#12825) (3d71cbc), closes #5414
+* **amplify:** add the publishable keys of Gen 3 branches (#12822) (510cad6), closes #5414
+* **amplify:** apply the
+
+... (truncated)]]></description>
+    <pubDate>Thu, 31 Dec 2026 06:43:07 GMT</pubDate>
+  </item>
+  <item>
+    <title>[azat-io/eslint-plugin-perfectionist] v5.15.0</title>
+    <link>https://github.com/azat-io/eslint-plugin-perfectionist/releases/tag/v5.15.0</link>
+    <guid isPermaLink="true">https://github.com/azat-io/eslint-plugin-perfectionist/releases/tag/v5.15.0</guid>
+    <description><![CDATA[### &nbsp;&nbsp;&nbsp;🚀 Features
+
+- Support typescript 7.1 &nbsp;-&nbsp; by @azat-io <samp>(712d9)</samp>
+
+### &nbsp;&nbsp;&nbsp;🐞 Bug Fixes
+
+- Keep non-latin letters when trimming or removing special characters &nbsp;-&nbsp; by @tonycoder-hub <samp>(8360d)</samp>
+- Prevent crash with circular dependencies sharing a name &nbsp;-&nbsp; by @hugop95 <samp>(3ce36)</samp>
+- Move comments with union and intersection type member &nbsp;-&nbsp; by @hugop95 <samp>(134ff)</samp>
+- Fix blank lines in comments not being taken into account &nbsp;-&nbsp; by @hugop95 <samp>(a5bf6)</samp>
+- Move comments on the same line with their node &nbsp;-&nbsp; by @leoschifrin <samp>(93cad)</samp>
+- **sort-classes**:
+ - Detect dependencies behind type assertions and destructuring &nbsp;-&nbsp; by @Kelpy2004 <samp>(8eabc)</samp>
+ - Detect dependencies of called methods and getters &nbsp;-&nbsp; by @Zacharon <samp>(f9d4b)</samp>
+- **sort-enums**:
+ - Detect dependencies on quoted members &nbsp;-&nbsp; by @Kelpy200
+
+... (truncated)]]></description>
+    <pubDate>Thu, 31 Dec 2026 04:32:33 GMT</pubDate>
   </item>
   <item>
     <title>[aws/aws-sdk-js-v3] v3.1200.0</title>
@@ -611,19 +701,6 @@ You can read about our versioning strategy and releases on our website.]]></desc
     <pubDate>Wed, 23 Dec 2026 18:19:49 GMT</pubDate>
   </item>
   <item>
-    <title>[sveltejs/kit] @sveltejs/kit@3.7.0</title>
-    <link>https://github.com/sveltejs/kit/releases/tag/%40sveltejs/kit%403.7.0</link>
-    <guid isPermaLink="true">https://github.com/sveltejs/kit/releases/tag/%40sveltejs/kit%403.7.0</guid>
-    <description><![CDATA[### Minor Changes
-
-- feat: allow `enhance` from `$app/forms` to be used as an attachment (#18090)
-
-### Patch Changes
-
-- fix: clear stale issues for `form.for(key)` instances when a preflight schema is set on the remote form function itself (#18095)]]></description>
-    <pubDate>Tue, 22 Dec 2026 22:21:45 GMT</pubDate>
-  </item>
-  <item>
     <title>[cloudflare/workers-sdk] wrangler@4.177.0</title>
     <link>https://github.com/cloudflare/workers-sdk/releases/tag/wrangler%404.177.0</link>
     <guid isPermaLink="true">https://github.com/cloudflare/workers-sdk/releases/tag/wrangler%404.177.0</guid>
@@ -1096,68 +1173,6 @@ We recommend upgrading, logging out with `gh auth logout`, then logging back in 
 
 ... (truncated)]]></description>
     <pubDate>Wed, 16 Dec 2026 20:03:37 GMT</pubDate>
-  </item>
-  <item>
-    <title>[zed-industries/zed] v1.33.0</title>
-    <link>https://github.com/zed-industries/zed/releases/tag/v1.33.0</link>
-    <guid isPermaLink="true">https://github.com/zed-industries/zed/releases/tag/v1.33.0</guid>
-    <description><![CDATA[This week's release adds experimental controls for when Zed can automatically download npm packages and run npm commands. It also includes macOS Quick Look in the Project Panel, a way to open terminal output in an editor tab, support for more Mermaid diagrams in Markdown preview, and faster editing in multibuffers.
-
-## Features
-
-### AI
-
-- Added the `agent.terminal_output_limit_bytes` setting to control how much output the agent's terminal tool returns. (#62956; thanks lepalepa)
-- Added the `agents sidebar: import threads` command to open the agent thread import dialog. (#67781; thanks seongheum-choi)
-- Improved safeguards for prompts imported via `zed://agent`. Zed now collapses consecutive blank lines and requires you to scroll to the end of long prompts before sending them. (#68235)
-- Improved performance while inline assists stream changes that replace existing lines. (#67832; thanks ptweezy)
-
-### Git
-
-- Improved redraw performance in the Git Panel for large, fully expanded flat lis
-
-... (truncated)]]></description>
-    <pubDate>Wed, 16 Dec 2026 17:49:42 GMT</pubDate>
-  </item>
-  <item>
-    <title>[hpcaitech/ColossalAI] Version v0.6.0 Release Today! (v0.6.0)</title>
-    <link>https://github.com/hpcaitech/ColossalAI/releases/tag/v0.6.0</link>
-    <guid isPermaLink="true">https://github.com/hpcaitech/ColossalAI/releases/tag/v0.6.0</guid>
-    <description><![CDATA[Colossal-AI **v0.6.0** marks a major milestone release as the project resumes active, full-time engineering maintenance (see our [2026 Roadmap & Triage Policy](#6620)). This release modernizes our core training stack to **PyTorch 2.5 – 2.13 (CUDA 13.0)** and **Transformers 5.17.0**, introduces **native Ascend NPU & Cosmos3 World Model training**, adds next-generation **MoE, Diffusion LLM, Looped Transformer, and Muon/OrScale optimizer** support, modernizes our official GPU Docker image, and rebuilds our automated CI, numerical alignment, and benchmarking infrastructure.
-
----
-
-## 🌟 Highlights
-
-### 1. Native Ascend NPU Support & Cosmos3 World Model Training (#6619)
-Colossal-AI now brings end-to-end **World Model training** and **Ascend 910B NPU acceleration** into the upstream repository (#6619):
-- **Cosmos3 Vision+Action SFT (`examples/worldmodel/cosmos3` & `cosmos3_harness`)**:
- - Validated on a full DROID SFT run across **48 Ascend 910B2 NPUs (6 nodes × 8, global batch 8064)** with r
-
-... (truncated)]]></description>
-    <pubDate>Wed, 16 Dec 2026 11:04:42 GMT</pubDate>
-  </item>
-  <item>
-    <title>[floci-io/floci-gcp] 0.16.0</title>
-    <link>https://github.com/floci-io/floci-gcp/releases/tag/0.16.0</link>
-    <guid isPermaLink="true">https://github.com/floci-io/floci-gcp/releases/tag/0.16.0</guid>
-    <description><![CDATA[# 0.16.0 (2026-12-16)
-
-
-### Bug Fixes
-
-* **bigquery:** refuse a nested parameterized cast target and one in a temporary function body like BigQuery (#958) (d551a72)
-* **bigquery:** store an explicit _field_ name at a repeated STRUCT level by position like BigQuery (#932) (89f8cc9)
-* **gcs:** accept folder prefixes and the objectUser role in Credential Access Boundaries (#964) (7d10e1c)
-* **pubsub:** accept the push_config.attributes update mask and return the push attributes (#963) (90d14df)
-* **pubsub:** read proto field names in REST request bodies (#974) (334e759)
-* **storage:** build on floci-core 0.2.0 (#975) (7b979d0)
-
-
-### Features
-
-* **bigtable:** wire Cloud Bigtable gRPC services (#965) (a6b2e0b), closes #38]]></description>
-    <pubDate>Wed, 16 Dec 2026 02:31:47 GMT</pubDate>
   </item>
 </channel>
 </rss>
