@@ -5,8 +5,44 @@
   <link>https://github.rkunihiro.dev/</link>
   <description>Recent releases from repositories starred by rkunihiro</description>
   <language>ja</language>
-  <lastBuildDate>Thu, 31 Dec 2026 22:01:13 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 22:01:08 GMT</lastBuildDate>
   <atom:link href="https://github.rkunihiro.dev/feed/github-stars-release.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>[mflux-community/mflux] Release 0.26.0 (v.0.26.0)</title>
+    <link>https://github.com/mflux-community/mflux/releases/tag/v.0.26.0</link>
+    <guid isPermaLink="true">https://github.com/mflux-community/mflux/releases/tag/v.0.26.0</guid>
+    <description><![CDATA[## 0.26.0
+
+### Breaking
+- `Streamer` names its optional block limit `active_blocks` in place of `stop`. Python code that passes `stop=` must use the new name. `--ssd-stream` runs do not change. (#1068)
+
+### Added
+- Ideogram 4.6 accepts LoRA adapters (`--lora`), including the fused-attention files ComfyUI and ai-toolkit save. DoRA adapters with `dora_scale` now load for every model instead of being rejected. (#1056)
+- `mflux-upscale-kandinsky-imagesr` is a new command that upscales or enhances an image by 1x, 2x or 4x, with no prompt. It runs Kandinsky ImageSR 2.0 (4B) or ImageSR 2.0 Flash (2B). (#1066)
+- Added `--ssd-stream` support to FLUX.2 Klein (`mflux-generate-flux2` and `mflux-generate-flux2-edit`) and extracted shared `SSDStream` validation, weight resolution, and wrapping helpers for layer-by-layer SSD streaming. With `--ssd-stream`, the CLI now keeps `--lora` as runtime layers by default instead of requiring `--no-bake-lora` on commands such as `mflux-generate-z-image-turbo`. 
+
+... (truncated)]]></description>
+    <pubDate>Fri, 01 Jan 2027 07:36:59 GMT</pubDate>
+  </item>
+  <item>
+    <title>[bcherny/json-schema-to-typescript] v18.5.0</title>
+    <link>https://github.com/bcherny/json-schema-to-typescript/releases/tag/v18.5.0</link>
+    <guid isPermaLink="true">https://github.com/bcherny/json-schema-to-typescript/releases/tag/v18.5.0</guid>
+    <description><![CDATA[**Coming from version 17 or older?** Your generated types will change. The upgrade guide lists the type errors you may see, and how to fix each. You need Node.js 22.19. Does this pull request fail because generated files changed? Generate them again on its branch.
+
+Coming from an earlier version 18? This version corrects some types, mostly for OpenAPI files. If you use the option `ignoreMinAndMaxItems`, some lists change too. You may see one of these errors:
+
+- `Type 'unknown' is not assignable to type 'string'`: the schema doesn't say what is in that object. Check the value before you use it, or add the properties to the schema.
+- `This comparison appears to be unintentional`, or a value is `not assignable`: in an Azure API, your code uses a name that the API never sends, such as `'ApplicationEvent'`. Use the one from the new type.
+- `Source has 3 element(s) but target allows only 2`: your code puts more items in a list than the schema allows. Remove them.
+
+**OpenAPI**
+
+- **An object 
+
+... (truncated)]]></description>
+    <pubDate>Fri, 01 Jan 2027 03:59:13 GMT</pubDate>
+  </item>
   <item>
     <title>[floci-io/floci-gcp] 0.18.0</title>
     <link>https://github.com/floci-io/floci-gcp/releases/tag/0.18.0</link>
@@ -29,26 +65,6 @@
 
 ... (truncated)]]></description>
     <pubDate>Thu, 31 Dec 2026 21:55:46 GMT</pubDate>
-  </item>
-  <item>
-    <title>[bcherny/json-schema-to-typescript] v18.4.0</title>
-    <link>https://github.com/bcherny/json-schema-to-typescript/releases/tag/v18.4.0</link>
-    <guid isPermaLink="true">https://github.com/bcherny/json-schema-to-typescript/releases/tag/v18.4.0</guid>
-    <description><![CDATA[Two changes can give you a new error after you upgrade: the fix for types with `additionalProperties: false`, and the stricter `--check`. Both are below, with what to do.
-
-- **Generate validators for many schemas together.** `--validators` now works with one output for all schemas and with `--imports`, also if the files refer to each other in a circle. In code, `compileToOneFile` and `compileFiles` take `validators` too (#1047).
-
- ```sh
- npx json2ts -i schemas/ -o types.ts --validators
- npx json2ts -i schemas/ -o types/ --validators --imports
- ```
-
-- **Validators are no longer experimental.** Minor versions don't change how you use `is`, `parse`, `errors` and Standard Schema (#1047).
-- **`json2ts init` turns on `additionalProperties: false` in new config files.** With this option, a typo in a property's name is a type error. The default hasn't changed: without the option, types still accept any extra property (#1045).
-- **`additionalProperties: false` no longer makes types that reject 
-
-... (truncated)]]></description>
-    <pubDate>Thu, 31 Dec 2026 17:56:41 GMT</pubDate>
   </item>
   <item>
     <title>[sveltejs/kit] @sveltejs/adapter-bun@1.1.0</title>
@@ -946,23 +962,6 @@ Bun is free, open source, and MIT-licensed. We receive a lot of contributions fr
 
 ... (truncated)]]></description>
     <pubDate>Fri, 18 Dec 2026 19:35:12 GMT</pubDate>
-  </item>
-  <item>
-    <title>[mflux-community/mflux] Release 0.25.0 (v.0.25.0)</title>
-    <link>https://github.com/mflux-community/mflux/releases/tag/v.0.25.0</link>
-    <guid isPermaLink="true">https://github.com/mflux-community/mflux/releases/tag/v.0.25.0</guid>
-    <description><![CDATA[## 0.25.0
-
-### Read first
-- Without --quantize, the command line now loads the mflux-community pre-quantized repo that fits your Mac's memory (q3 below 16 GB up to bf16 from 64 GB), unless the upstream weights are already cached. --quantize also takes bf16 and none (upstream weights, unquantized). (#1039)
-- With -q N, built-in models now load the pre-quantized mflux-community/<model>-mflux-q<N> repo instead of downloading the full bf16 weights and quantizing them on every run. Upstream weights that are already fully cached keep being used, and runs with baked LoRAs stay on the upstream weights. Python API calls that pass quantize without a model path are redirected the same way. (#978)
-- Added Ideogram 4.6 dev: text-to-image (`mflux-generate-ideogram4.6`) and editing with reference images (`mflux-generate-ideogram4.6-edit`), 12 steps, with quantization and `mflux-save`. Based on the MLX port by @felix-ab. (#1037)
-
-### Improved
-- Anima: ComfyUI prompt weights such as `(tag:1.3)` now wor
-
-... (truncated)]]></description>
-    <pubDate>Fri, 18 Dec 2026 16:48:43 GMT</pubDate>
   </item>
   <item>
     <title>[mui/base-ui] v1.10.0</title>
